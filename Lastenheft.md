@@ -13,7 +13,8 @@
 ### Historie der Dokumentversionen
 | Version | Datum | Autor | Änderungsgrund/Bemerkungen |
 | --- | --- | --- | --- |
-| 0.2 | 03.11.2019 | Julia Merettig, Friedrich Schmidt | Ersterstellung |
+| 0.1 | 25.10.2019 | Julia Merettig, Friedrich Schmidt | Ersterstellung |
+| 0.2 | 03.11.2019 | Julia Merettig, Friedrich Schmidt | Erweiterungen und Anpassungen|
 ### 1. Einführung
 
 Der Flugbetrieb eines einzelnen Flughafens mittlerer Größe unterliegt heutzutage
