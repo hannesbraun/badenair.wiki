@@ -1,6 +1,19 @@
 **Lastenheft**
 --------------
+| | |
+| --- | --- |
+| **Projektbezeichnung** | BadenAir |
+| **Projektverantwortlicher** | Niklas Studer |
+| **Verantwortlicher Lastenheft** | Julia Merettig, Friedrich Schmidt |
+| **Erstellt am** | 24.10.2019 |
+| **Zuletzt geändert** | 24.10.2019 |
+| **Bearbeitungszustand** | In Bearbeitung |
+| **Dokumentbezeichnung** | Lastenheft.md |
 
+### Historie der Dokumentversionen
+| Version | Datum | Autor | Änderungsgrund/Bemerkungen |
+| --- | --- | --- | --- |
+| 0.1 | 25.10.2019 | Julia Merettig, Friedrich Schmidt | Ersterstellung |
 ### 1. Einführung
 
 Der Flugbetrieb eines einzelnen Flughafens mittlerer Größe unterliegt heutzutage
