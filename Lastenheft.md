@@ -58,8 +58,7 @@ Das Produkt besteht aus mehreren mehreren Webanwendungen, die auf die Bedürfnis
 | FA1.1.2     | Die Dash-Flugzeuge verbinden Baden-Baden mit Flughäfen im Umkreis von 1000 Meilen (Dash-8) und 2500 Meilen                                                                                                                                     |
 | FA1.1.3     | Die Jets verbinden Baden-Baden mit Flughäfen im Umkreis von 2500 Meilen
 |                                                                                                                                     
-| FA1.1.4     | Todo: Plätze in Dashs
-|
+| FA1.1.4     | Todo: Plätze in Dashs|
 | FA1.1.5     | Todo: Plätze in Jets
 |
 | FA1.1.6     | Beide Arten von Flugzeugen verfügen nur über eine Klasse (Economy)
