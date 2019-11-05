@@ -61,8 +61,8 @@ Das Produkt besteht aus mehreren mehreren Webanwendungen, die auf die Bedürfnis
 | FA1.1.4     | Todo: Plätze in Dashs|
 | FA1.1.5     | Todo: Plätze in Jets|
 | FA1.1.6     | Beide Arten von Flugzeugen verfügen nur über eine Klasse (Economy)|
-| FA1.2       | Tracking der Flugzeuge -\> Wo befindet sich das Flugzeug gerade?                                                                                                                                    |
-| FA1.3       | Flugzeug/Motoren Wartung bei Pannen -\> Zustand des Flugzeugs und Reparatur                                                                                                                        |
+| FA1.2       | Tracking der Flugzeuge -\> Wo befindet sich das Flugzeug gerade?|
+| FA1.3       | Flugzeug/Motoren Wartung bei Pannen -\> Zustand des Flugzeugs und Reparatur                                                                                                                      |
 |             | *Verwaltung der Flüge*                                                                                                                                                                             |
 | FA2.1       | Flugplan wird von extern eingespeist                                                                                                                                                       |
 | FA2.2       | Planung der Flugstrecken -\> Startflughafen und Zielflughafen mit welchem Flugzeug?                                                                                                                                                       |
