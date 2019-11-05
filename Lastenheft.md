@@ -67,8 +67,7 @@ Das Produkt besteht aus mehreren mehreren Webanwendungen, die auf die Bedürfnis
 | FA2.2       | Planung der Flugstrecken -\> Startflughafen und Zielflughafen mit welchem Flugzeug?                                                                                                                                                       |
 | FA2.2.1     | Die Flüge sollen bis zu 12 Monate im Voraus geplant werden: Tagesdatum + 12 Monate                                                                                                                 |
 | FA2.3       | Austausch von Flugzeugen, im Pannenfall                                                                                                                                                            |
-| FA2.4       | Um Engpässe zu vermeiden, muss der Flugleiter nach Empfehlungen des Systems in Echtzeit Maßnahmenergreifen können. (neue Reservierungen blockieren, Flugzeuge austauschen, Flugdaten ändern, etc.) 
-|
+| FA2.4       | Um Engpässe zu vermeiden, muss der Flugleiter nach Empfehlungen des Systems in Echtzeit Maßnahmenergreifen können. (neue Reservierungen blockieren, Flugzeuge austauschen, Flugdaten ändern, etc.)|
 |             | *Verwaltung des Personals*                                                                                                                                                             |
 | FA3.1       | Personal: 40 Dash-Piloten, 10-Jet-Piloten, 200 Kabinenpersonal, 30 Techniker, 20 Bodenpersonal                                                                                                                                                                                      |				
 |             | Arbeitszeiten                                                                                                                                                                                      |
