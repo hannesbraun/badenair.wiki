@@ -6,7 +6,7 @@
 | **Projektverantwortlicher** | Niklas Studer |
 | **Verantwortlicher Lastenheft** | Julia Merettig, Friedrich Schmidt |
 | **Erstellt am** | 24.10.2019 |
-| **Zuletzt geändert** | 05.11.2019 |
+| **Zuletzt geändert** | 07.11.2019 |
 | **Bearbeitungszustand** | In Bearbeitung |
 | **Dokumentbezeichnung** | Lastenheft.md |
 
@@ -54,33 +54,26 @@ Das Produkt besteht aus mehreren mehreren Webanwendungen, die auf die Bedürfnis
 |-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |             | *Verwaltung der Flugzeuge und Motoren*                                                                                                                                                             |
 | FA1.1       | Verwaltung der Flugzeuge -\> Welche Flugzeuge sind vorhanden?                                                                                                                                             |
-| FA1.1.1     | Die Fluggesellschaft verfügt über 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets                                                                                                                                                                                          |
-| FA1.1.2     | Die Dash-Flugzeuge verbinden Baden-Baden mit Flughäfen im Umkreis von 1000 Meilen (Dash-8) und 2500 Meilen                                                                                                                                     |
-| FA1.1.3     | Die Jets verbinden Baden-Baden mit Flughäfen im Umkreis von 2500 Meilen|                                                                                                                                     
-| FA1.1.4     | Todo: Plätze in Dashs|
-| FA1.1.5     | Todo: Plätze in Jets|
-| FA1.1.6     | Beide Arten von Flugzeugen verfügen nur über eine Klasse (Economy)|
+| FA1.2     | Die Dash-Flugzeuge verbinden Baden-Baden mit Flughäfen im Umkreis von 1000 Meilen (Dash-8) und 2500 Meilen                                                                                                                                     |
+| FA1.1.3     | Die Jets verbinden Baden-Baden mit Flughäfen im Umkreis von 2500 Meilen|
 | FA1.2       | Tracking der Flugzeuge -\> Wo befindet sich das Flugzeug gerade?|
 | FA1.3       | Flugzeug/Motoren Wartung bei Pannen -\> Zustand des Flugzeugs und Reparatur                                                                                                                      |
 |             | *Verwaltung der Flüge*                                                                                                                                                                             |
 | FA2.1       | Flugplan wird von extern eingespeist                                                                                                                                                       |
 | FA2.2       | Planung der Flugstrecken -\> Startflughafen und Zielflughafen mit welchem Flugzeug?                                                                                                                                                       |
 | FA2.2.1     | Die Flüge sollen bis zu 12 Monate im Voraus geplant werden: Tagesdatum + 12 Monate                                                                                                                 |
-| FA2.3       | Austausch von Flugzeugen, im Pannenfall                                                                                                                                                            |
+| FA2.3       | Notfallkonzept in Krisensituationen (Pannenfall, Unwetter etc.)                                                                                                                                                          |
 | FA2.4       | Um Engpässe zu vermeiden, muss der Flugleiter nach Empfehlungen des Systems in Echtzeit Maßnahmenergreifen können. (neue Reservierungen blockieren, Flugzeuge austauschen, Flugdaten ändern, etc.)|
 |             | *Verwaltung des Personals*                                                                                                                                                             |
-| FA3.1       | Personal: 40 Dash-Piloten, 10-Jet-Piloten, 200 Kabinenpersonal, 30 Techniker, 20 Bodenpersonal                                                                                                                                                                                      |				
+| FA3.1       | Personal ist im System eingespeichert. System kennt alle Mitarbeiter und verwaltet diese.                                                                                                                                                                                     |				
 |             | Arbeitszeiten                                                                                                                                                                                      |
-| FA3.2.1     | Regelarbeitszeit ist 40h/Woche; davon 20h Flugzeit                                                                                                                                                 |
-| FA3.2.2     | Bis zu 20% der Arbeitszeit Überstunden                                                                                                                                                             |
-| FA3.2.3     | 6 Wochen Urlaub -\> 36 Tage                                                                                                                                                                        |
-| FA3.2.4     | Urlaubswünsche bis zum 14. des Monats                                                                                                                                                              |
-| FA3.2.5     | 10% der Arbeitszeit ist Bereitschaftsdienst                                                                                                                                                        |
-| FA3.2.6     | Techniker arbeiten in 3 Schichten 24h 7 Tage die Woche                                                                                                                                             |
+| FA3.2.4     | Urlaubswünsche können bis zum 14. des Monats eingereicht werden                                                                                                                                                             |
+| FA3.2.5     | Schichtplan wird automatisch generiert und ist für Mitarbeiter einsichtlich                                                                                                                                            |
 | FA3.2.7     | Am 10. des Vormonats soll der Einsatzplan des Folgemonats für die Crew verfügbar sein                                                                                                              |
 |             | *Kundenanwendung*                                                                                                                                                                                  |
 | FA4.1       | Vollautomatische Reservierung, ausschließlich per Internet                                                                                                                                         |
 | FA4.2       | Check-In Regelung vor Antritt des Flugs                                                                                                                                                            |
+| FA4.2.1     | Beim Check-In sind Präferenzen bei Sitzplätzen anwählbar (Fenster F, Mitte M, Gang G)                                                                                                                                                          |
 | FA4.3       | Online Gepäckverfolgung                                                                                                                                                                            |
 | FA4.4       | Fakturierung                                                                                                                                                                                       |
 |             | *Flugpreisgestaltung*                                                                                                                                                                              |
@@ -117,7 +110,21 @@ Das Produkt besteht aus mehreren mehreren Webanwendungen, die auf die Bedürfnis
 | Nummer | Anforderungsbeschreibung                                                                             |
 |--------|------------------------------------------------------------------------------------------------------|
 | NA1    | Einfache Oberfläche: Registrierte Kunden sollen mit nur drei Schritten einen Flug reservieren können |
-| NA2    | Glossar                                                                                              |
+| NA2    | Glossar  
+|             | *Eckdaten Flugzeuge*       
+| NA3.1     | Die Fluggesellschaft verfügt über 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets                                                                                                                                                                                          |                                                                                                                                                                                                                                                                                                                               
+| NA3.1.1| Die 5 Dash-8-400er haben ein Fassungsvermögen von maximal 68 Passagieren. Die 3 Dash-8-200er fassen maximal 38 Passagiere |
+| NA3.1.2    | Die zwei Boing737-400er Jets fassen ein Maximum von 188 Passagieren |
+| NA3.2    | Alle drei Arten von Flugzeugen verfügen nur über eine Klasse (Economy)|
+| NA3.3    | Die Sitzplätze im Inneren der Boing737 sind in zwei Dreierreihen an den Seiten gegliedert. Die Dashs hingegen bestehen nur aus Zweierreihen an den Seiten. |                                                                                                                                                            
+|             | *Eckdaten Personal*       
+| NA4.1       | Personal: 40 Dash-Piloten, 10-Jet-Piloten, 200 Kabinenpersonal, 30 Techniker, 20 Bodenpersonal                                                                                                                                                                                      |				
+|             | Arbeitszeiten                                                                                                                                                                                      |
+| NA4.2.1     | Regelarbeitszeit ist 40h/Woche; davon 20h Flugzeit                                                                                                                                                 |
+| NA4.2.2     | Bis zu 20% der Arbeitszeit Überstunden                                                                                                                                                             |
+| NA4.2.3     | 6 Wochen Urlaub -\> 36 Tage                                                                                                                                                                        |                                                                                                                                                                                                                                                       
+| NA4.2.5     | 10% der Arbeitszeit ist Bereitschaftsdienst                                                                                                                                                        |
+| NA4.2.6     | Techniker arbeiten in 3 Schichten 24h 7 Tage die Woche                                                                                                                                             |
 
 #### 3.3 Nice to Have:
 
