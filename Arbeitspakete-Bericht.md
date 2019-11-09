@@ -1,0 +1,66 @@
+# Arbeitspakete Bericht
+
+**Projekt:** BadenAir
+
+**Teamleiter:** Niklas Studer (NS)
+
+**Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
+<br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
+
+**Datum:** 10.11.2019
+
+**Status:** 
+* **Rot:** Kritisch
+* **Gelb:** Teilweise kritisch
+* **Grün:** Planmäßig
+
+<br>
+
+## Team Meetings:
+
+**Datum:** 22.10.2019 19:00-20:00 Uhr
+
+**Anwesenheit:** NS, JM, FS, HB, JS, JK, DB
+
+**Thema:** Allgemeine Besprechung zu der Dokumenten Verwaltung, Besprechung
+der Usecases für die Benutzer. 
+
+<br>
+
+**Datum:** 29.10.2019 19:30-20:15 Uhr
+
+**Anwesenheit:** NS, JM, FS, HB, JS, JK, JH
+
+**Thema:** Besprechung der neuen Aufgaben und welche Technologien geeignet
+sind für das Projekt
+
+<br>
+
+**Datum:** 05.11.2019 18:30-20:45 Uhr
+
+**Anwesenheit:** NS, JM, FS, HB, JK, JH, DB, JS(ab 20:00 Uhr)
+
+**Thema:** Erstellung eines ersten Entwurfes der Storyboards für die Kunden Oberfläche. Später Treffen mit EN über Discord.
+
+<br>
+
+## Laufende Aufgaben:
+
+| Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
+|------|-------|----------|------------|---------|
+| BA-3 | Lastenheft | FS, JM | 27.10.19: 20%<br> 03.11.19: 50%<br> 10.11.19: 60% | Nur noch kleine Änderungen |
+| BA-4 | Glossar | FS, JM | 27.10.19: 10%<br> 03.10.19: 70% | Nur noch kleine Änderungen |
+| BA-6 | Risikoanalyse | JS, JK | 27.10.19: 70% | - | 
+| BA-8.1 | Storyboard Kunde | Alle | 10.11.19: 20% | - |
+| BA-5 | Projektplan | NS | 27.10.19: 20%<br> 03.11.19: 40% | - |
+
+<br>
+
+## Abgeschlossene Aufgaben diese Woche:
+
+| Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
+|------|-------|----------|------------|---------|
+| BA-1 | Project Charter | Alle | 27.10.19: 100% | - | 
+| BA-2 | Usecase Diagramm | HB | 27.10.19: 100% | - |
+| BA-7 | Einrichtung Github | HB | 27.10.19: 100% | - | 
+| BA-5.1 | Projektplan Baseline Analyse | NS | 27.10.19: 50%<br> 03.10.19: 100% | - |
