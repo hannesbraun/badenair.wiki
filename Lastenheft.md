@@ -6,7 +6,7 @@
 | **Projektverantwortlicher** | Niklas Studer |
 | **Verantwortlicher Lastenheft** | Julia Merettig, Friedrich Schmidt |
 | **Erstellt am** | 24.10.2019 |
-| **Zuletzt geändert** | 07.11.2019 |
+| **Zuletzt geändert** | 10.11.2019 |
 | **Bearbeitungszustand** | In Bearbeitung |
 | **Dokumentbezeichnung** | Lastenheft.md |
 
@@ -15,7 +15,7 @@
 | --- | --- | --- | --- |
 | 0.1 | 25.10.2019 | Julia Merettig, Friedrich Schmidt | Ersterstellung |
 | 0.2 | 03.11.2019 | Julia Merettig, Friedrich Schmidt | Erweiterungen und Anpassungen|
-| 0.3 | 05.11.2019 | Julia Merettig | Übernahme Erkenntnisse Teammeeting|
+| 0.3 | 10.11.2019 | Julia Merettig | Übernahme Erkenntnisse Teammeeting|
 ### 1. Einführung
 
 Der Flugbetrieb einer Fluggesellschaft mittlerer Größe unterliegt heutzutage
@@ -54,14 +54,16 @@ Das Produkt besteht aus mehreren mehreren Webanwendungen, die auf die Bedürfnis
 |-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |             | *Verwaltung der Flugzeuge und Motoren*                                                                                                                                                             |
 | FA1.1       | Verwaltung der Flugzeuge -\> Welche Flugzeuge sind vorhanden?                                                                                                                                             |
-| FA1.2     | Die Dash-Flugzeuge verbinden Baden-Baden mit Flughäfen im Umkreis von 1000 Meilen (Dash-8) und 2500 Meilen                                                                                                                                     |
+| FA1.2       | Verwaltung der Flugzeuge -\> Wie viele Flugstunden hat welches Flugzeug bereits jemals zurückgelegt?                                                                                                                                            |
+| FA1.3     | Die Dash-Flugzeuge verbinden Baden-Baden mit Flughäfen im Umkreis von 1000 Meilen (Dash-8) und 2500 Meilen                                                                                                                                     |
 | FA1.1.3     | Die Jets verbinden Baden-Baden mit Flughäfen im Umkreis von 2500 Meilen|
 | FA1.2       | Tracking der Flugzeuge -\> Wo befindet sich das Flugzeug gerade?|
 | FA1.3       | Flugzeug/Motoren Wartung bei Pannen -\> Zustand des Flugzeugs und Reparatur                                                                                                                      |
 |             | *Verwaltung der Flüge*                                                                                                                                                                             |
 | FA2.1       | Flugplan wird von extern eingespeist                                                                                                                                                       |
 | FA2.2       | Planung der Flugstrecken -\> Startflughafen und Zielflughafen mit welchem Flugzeug?                                                                                                                                                       |
-| FA2.2.1     | Die Flüge sollen bis zu 12 Monate im Voraus geplant werden: Tagesdatum + 12 Monate                                                                                                                 |
+| FA2.2.1     | Anhand eines Algorithmus' wird basierend auf der Reichweite und Verfügbarkeit eines Flugzeuges ermittelt, welcher Flughafen von welchem Flugzeug angeflogen wird.                                                                                                                 |
+| FA2.2.2     | Die Flüge sollen bis zu 12 Monate im Voraus geplant werden: Tagesdatum + 12 Monate                                                                                                                 |
 | FA2.3       | Notfallkonzept in Krisensituationen (Pannenfall, Unwetter etc.)                                                                                                                                                          |
 | FA2.4       | Um Engpässe zu vermeiden, muss der Flugleiter nach Empfehlungen des Systems in Echtzeit Maßnahmenergreifen können. (neue Reservierungen blockieren, Flugzeuge austauschen, Flugdaten ändern, etc.)|
 |             | *Verwaltung des Personals*                                                                                                                                                             |
@@ -74,6 +76,7 @@ Das Produkt besteht aus mehreren mehreren Webanwendungen, die auf die Bedürfnis
 | FA4.1       | Vollautomatische Reservierung, ausschließlich per Internet                                                                                                                                         |
 | FA4.2       | Check-In Regelung vor Antritt des Flugs                                                                                                                                                            |
 | FA4.2.1     | Beim Check-In sind Präferenzen bei Sitzplätzen anwählbar (Fenster F, Mitte M, Gang G)                                                                                                                                                          |
+| FA4.2.2      | Eingecheckt kann bis zu 30 Minuten vor Abflug werden                                                                                                                                               |
 | FA4.3       | Online Gepäckverfolgung                                                                                                                                                                            |
 | FA4.4       | Fakturierung                                                                                                                                                                                       |
 |             | *Flugpreisgestaltung*                                                                                                                                                                              |
@@ -100,9 +103,14 @@ Das Produkt besteht aus mehreren mehreren Webanwendungen, die auf die Bedürfnis
 |             | *Buchungen*                                                                                                                                                                                          |
 | FA9.1      | Kunden können angebotene Flüge buchen                                                                                                                                                                         |
 | FA9.2      | Flugbuchungen können bis zu 45 Minuten vor Abflug getätigt werden                                                                                                                                  |
-| FA9.3      | Eingecheckt kann bis zu 30 Minuten vor Abflug werden                                                                                                                                               |
 |             | *System*                                                                                                                                                                                                   |
-| FA10.1      | Jeden Morgen um 04:00 Uhr ist eine volle Tagesstatistik des Vortags(Auslastung, Verfügbarkeit, Rentabilität) und der volle Plan (Wer? Was? Wohin?) des Tages zu erstellen.                         |
+| FA10.1      | Jeden Morgen um 04:00 Uhr ist eine volle Tagesstatistik des Vortags(Auslastung, Verfügbarkeit, Rentabilität) und der volle Plan (Wer? Was? Wohin?) des Tages zu erstellen.|
+|             | *Simulation*                                                                                                                                                                                                   |
+| FA11.1      | Die Simulation soll den Einsatz der Anwendung testen, um auf Funktionalität und Krisenresistenz zu prüfen.                                                                                                                                  |
+| FA11.2      | Es werden Flug-, Passagier-, und Personaldaten erzeugt.                                                                                                                 |
+| FA11.2.1    | Anhand dieser Daten wird das Verhalten der jeweiligen Anwendergruppen simuliert.                                                                                                                                  |
+| FA11.3      | Verhalten in Krisensituationen, wie Stürmen oder Streik wird durch die Simulation ausgelöst.                                                                                                                                  |
+
 
 
 #### 3.2 Nichtfunktionale Anforderungen
@@ -128,8 +136,6 @@ Das Produkt besteht aus mehreren mehreren Webanwendungen, die auf die Bedürfnis
 
 #### 3.3 Nice to Have:
 
-Simulation die Flug-, Passagier-, und Personaldaten erzeugt, und dementsprechend
-das Verhalten der jeweiligen Anwendergruppen simuliert.
 
 ### 4. Lieferumfang
 
