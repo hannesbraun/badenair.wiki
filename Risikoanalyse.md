@@ -14,6 +14,7 @@
 | Version | Datum | Autor | Änderungsgrund/Bemerkungen |
 | --- | --- | --- | --- |
 | 0.1 | 25.10.2019 | Jonas Kienzle, Jan Stürzel | Ersterstellung |
+| 0.2 | 13.11.2019 | Jonas Kienzle, Jan Stürzel | Aufteilung in Projekt- und Produktrisiken; genauere Beschreibungen bei einigen Risiken |
 
 ## Risikoanalyse
 In der Risokoanalyse werden alle vorhandenen Risiken erfasst und mit folgenden Werten bewertet:
@@ -29,8 +30,8 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 - Planung
 - Technik
 
-### Standardrisiken
-#### Ressourcen
+### Projektrisiken
+#### Produktrisiken
 
 | | |
 | --- | --- |
@@ -169,7 +170,7 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 3 |
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 9 |
-| **Behandlung und Kontrolle** | Mehr Zeit einplanen |
+| **Behandlung und Kontrolle** | Viel Testen, um Fehler unwahrscheinlicher zu machen |
 | **Hinweise Status** |  |
 | **Termin/Nächster Schritt** |  |
 
@@ -180,7 +181,7 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 3 |
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 9 |
-| **Behandlung und Kontrolle** | Mehr Zeit einplanen |
+| **Behandlung und Kontrolle** | Frühzeitig mit Systemtests anfangen |
 | **Hinweise Status** |  |
 | **Termin/Nächster Schritt** |  |
 
@@ -209,28 +210,17 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | | |
 | --- | --- |
 | **Nummer** | Tec-05 |
-| **Beschreibung** | Flugzeugplanung |
+| **Beschreibung** | Personalplanung |
 | **Wahrscheinlichkeit** | 2 |
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 6 |
-| **Behandlung und Kontrolle** | Mehr Zeit einplanen |
+| **Behandlung und Kontrolle** | Testen anhand Testdaten aus der Simulation |
 | **Hinweise Status** |  |
 | **Termin/Nächster Schritt** |  |
 
 | | |
 | --- | --- |
 | **Nummer** | Tec-06 |
-| **Beschreibung** | Personalplanung |
-| **Wahrscheinlichkeit** | 2 |
-| **Auswirkung** | 3 |
-| **Resultierendes Risiko** | 6 |
-| **Behandlung und Kontrolle** | Personalbüro hat die Möglichkeit die Planung zu ändern |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
-
-| | |
-| --- | --- |
-| **Nummer** | Tec-07 |
 | **Beschreibung** | Umgang mit Fehlverhalten des Nutzers |
 | **Wahrscheinlichkeit** | 3 |
 | **Auswirkung** | 1 |
@@ -241,22 +231,11 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 
 | | |
 | --- | --- |
-| **Nummer** | Tec-08 |
+| **Nummer** | Tec-07 |
 | **Beschreibung** | Reaktionszeit auf Störung |
 | **Wahrscheinlichkeit** | 3 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 6 |
-| **Behandlung und Kontrolle** | Planung, dass der Algorithmus in angemessener Zeit eine neue Route findet |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
-
-| | |
-| --- | --- |
-| **Nummer** | Tec-09 |
-| **Beschreibung** | Gestaltung der UI |
-| **Wahrscheinlichkeit** | 1 |
-| **Auswirkung** | 2 |
-| **Resultierendes Risiko** | 2 |
-| **Behandlung und Kontrolle** | Planung der UI |
+| **Behandlung und Kontrolle** | Algorithmus unter erschwerten Bedingungen testen, um eine ausreichende Reaktionszeit unter normalen Bedingungen zu garantieren |
 | **Hinweise Status** |  |
 | **Termin/Nächster Schritt** |  |
