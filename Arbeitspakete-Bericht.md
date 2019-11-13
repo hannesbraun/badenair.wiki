@@ -44,6 +44,14 @@ sind für das Projekt
 
 <br>
 
+**Datum:** 12.11.2019 19:30-20:15 Uhr
+
+**Anwesenheit:** NS, JM, FS, HB, JK, DB, JS
+
+**Thema:** Zuteilung der neuen Aufgaben (Storyboards, Pflichtenheft)
+
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
@@ -52,7 +60,12 @@ sind für das Projekt
 | BA-4 | Glossar | FS, JM | 27.10.19: 10%<br> 03.10.19: 70% | Nur noch kleine Änderungen |
 | BA-6 | Risikoanalyse | JS, JK | 27.10.19: 70% | - | 
 | BA-8.1 | Storyboard Kunde | Alle | 10.11.19: 20% | - |
+| BA-8.2 | Storyboard Check-In | HB | 17.11.19: 0%| - |
+| BA-8.3 | Storyboard Urlaubsplanung, Bereitschaftsdienst, Anwesenheit | DB | 17.11.19: 0% | - |
+| BA-8.3 | Storyboard Flugplanung | JS, JK | 17.11.19: 0% | - |
+| BA-8.4 | Storyboard Schichtplanung, Wartungsergebnis, Start/Landung | JH | 17.11.19: 0% | - |
 | BA-5 | Projektplan | NS | 27.10.19: 20%<br> 03.11.19: 40% | - |
+| BA-9 | Pflichtenheft | NS, HB | 17.11.19: 0% | - |
 
 <br>
 
