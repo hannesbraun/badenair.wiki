@@ -18,6 +18,7 @@ Lastenheft
 | 0.2     | 03.11.2019 | Julia Merettig, Friedrich Schmidt | Erweiterungen und Anpassungen                   |
 | 0.3     | 10.11.2019 | Julia Merettig                    | Übernahme Erkenntnisse Teammeeting              |
 | 0.4     | 10.11.2019 | Friedrich Schmidt                 | Erweiterung der Nichtfunktionalen Anforderungen |
+| 1.0     | 17.11.2019 | Julia Merettig, Friedrich Schmidt | Erste Version                                   |
 
 ### 1. Einführung
 
@@ -77,10 +78,10 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 |           | *Arbeitszeiten*                                                                                                                                                                                     |
 | FA3.2.4   | Urlaubswünsche können bis zum 14. des Monats eingereicht werden                                                                                                                                     |
 | FA3.2.5   | Schichtplan wird automatisch generiert und ist für Mitarbeiter einsehbar                                                                                                                            |
-| FA3.2.7   | Am 10. des Vormonats soll der Einsatzplan des Folgemonats für die Crew verfügbar sein                                                                                                               |
+| FA3.2.6   | Am 10. des Vormonats soll der Einsatzplan des Folgemonats für die Crew verfügbar sein                                                                                                               |
 |           | *Buchung und Check-In*                                                                                                                                                                              |
-| FA4.1     | Vollautomatische Reservierung, ausschließlich per Internet                                                                                                                                          |
-| FA.4.2    | Check-In Regelung vor Antritt des Flugs                                                                                                                                                             |
+| FA4.1     | Vollautomatische Sitzplatz-Reservierung                                                                                                                                          |
+| FA4.2    | Check-In Regelung vor Antritt des Flugs                                                                                                                                                             |
 | FA4.3     | Eingecheckt kann bis zu 30 Minuten vor Abflug werden                                                                                                                                                |
 | FA4.4     | Online Gepäckverfolgung                                                                                                                                                                             |
 | FA4.5     | Fakturierung                                                                                                                                                                                        |
