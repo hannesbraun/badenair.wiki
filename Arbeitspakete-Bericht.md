@@ -56,7 +56,7 @@ sind für das Projekt
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
 |------|-------|----------|------------|---------|
-| BA-3 | Lastenheft | FS, JM | 27.10.19: 20%<br> 03.11.19: 50%<br> 10.11.19: 60% | Anmerkungen verbessert |
+| BA-3 | Lastenheft | FS, JM | 27.10.19: 20%<br> 03.11.19: 50%<br> 10.11.19: 60%<br> 17.11.19: 90% | Anmerkungen verbessert |
 | BA-4 | Glossar | FS, JM | 27.10.19: 10%<br> 03.10.19: 70% | Anmerkungen verbessert |
 | BA-6 | Risikoanalyse | JS, JK | 27.10.19: 70%<br> 17.11.19: 80%  | Anmerkungen verbessert | 
 | BA-8.1 | Storyboard Kunde | Alle | 10.11.19: 20% | Erster Entwurf |
