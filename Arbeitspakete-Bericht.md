@@ -52,6 +52,14 @@ sind für das Projekt
 
 <br>
 
+**Datum:** 17.11.2019 17:00-17:35 Uhr
+
+**Anwesenheit:** NS, JM, FS, HB, JK, JH, JS
+
+**Thema:** Besprechung der vorhandenen Storyboards und Rückfragen zum Lastenheft
+
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
