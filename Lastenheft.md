@@ -157,13 +157,13 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 | NA2.2   | Alle drei Arten von Flugzeugen verfügen nur über eine Klasse (Economy)                                                                                     |
 | NA2.3   | Die Sitzplätze im Inneren der Boing737 sind in zwei Dreierreihen an den Seiten gegliedert. Die Dashs hingegen bestehen nur aus Zweierreihen an den Seiten. |
 |         | *Eckdaten Personal*                                                                                                                                        |
-| NA2.1   | Personal: 40 Dash-Piloten, 10-Jet-Piloten, 200 Kabinenpersonal, 30 Techniker, 20 Bodenpersonal                                                             |
+| NA3.1   | Personal: 40 Dash-Piloten, 10-Jet-Piloten, 200 Kabinenpersonal, 30 Techniker, 20 Bodenpersonal                                                             |
 |         | Arbeitszeiten                                                                                                                                              |
-| NA3.1 | Regelarbeitszeit ist 40h/Woche; davon 20h Flugzeit                                                                                                         |
-| NA3.2 | Bis zu 20% der Arbeitszeit Überstunden                                                                                                                     |
-| NA3.3 | 6 Wochen Urlaub -\> 36 Tage                                                                                                                                |
-| NA3.4 | 10% der Arbeitszeit ist Bereitschaftsdienst                                                                                                                |
-| NA3.5 | Techniker arbeiten in 3 Schichten 24h 7 Tage die Woche                                                                                                     |
+| NA3.2.1 | Regelarbeitszeit ist 40h/Woche; davon 20h Flugzeit                                                                                                         |
+| NA3.2.2 | Bis zu 20% der Arbeitszeit Überstunden                                                                                                                     |
+| NA3.2.3 | 6 Wochen Urlaub -\> 36 Tage                                                                                                                                |
+| NA3.2.4 | 10% der Arbeitszeit ist Bereitschaftsdienst                                                                                                                |
+| NA3.2.5 | Techniker arbeiten in 3 Schichten 24h 7 Tage die Woche                                                                                                     |
 |         | *Benutzeranwendung*                                                                                                                                        |
 | NA4.1   | Einheitliches Erscheinungsbild und damit ähnliche Usability aller Benutzeroberflächen                                                                      |
 | NA4.2   | Kurze Response-Time mit Ladeanimation, damit der Benutzer sieht, dass das System im Hintergrund arbeitet.                                                  |
