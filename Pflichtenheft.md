@@ -3,34 +3,23 @@
 
 | **Projektbezeichnung**          | BadenAir                          |
 |---------------------------------|-----------------------------------|
-| **Projektverantwortlicher**     | Niklas Studer                     |
+| **Projektverantwortlicher**     | Niklas Studer |
 | **Verantwortlicher Pflichtenheft** | Niklas Studer, Hannes Braun |
-| **Erstellt am**                 |                        |
-| **Zuletzt geändert**            |                        |
-| **Bearbeitungszustand**         | In Bearbeitung                    |
-| **Dokumentbezeichnung**         | Pflichtenheft.md                     |
+| **Erstellt am**                 | 24.11.2019 |
+| **Zuletzt geändert**            | 24.11.2019 |
+| **Bearbeitungszustand**         | In Bearbeitung |
+| **Dokumentbezeichnung**         | Pflichtenheft.md |
 
 ### Historie der Dokumentversionen
 
 | Version | Datum      | Autor                             | Änderungsgrund/Bemerkungen                      |
 |---------|------------|-----------------------------------|-------------------------------------------------|
-|      |  |  |                               |
+| 0.1 | 24.11.2019 | Niklas Studer, Hannes Braun | Erster Entwurf |
 
 
 #	Zielbestimmung
 
-#### Legende
-
-|Bezeichnung|Beschreibung|
-|-----------|------------|
-|„Musskriterium“|Eine Anforderung welche umgesetzt werden muss.|
-|„Sollkriterium“|Eine Anforderung welche umgesetzt werden sollte, aber kein muss ist.|
-|„Kannkriterium“|Eine Anforderung welche wünschenswert ist.|
-|„Abgrenzungskriterium“|Explizite Angabe nicht umgesetzter Anforderungen|
-
-##	Musskriterien
-
-###	Funktionale Anforderungen
+##	Funktionale Anforderungen
 
 |Nummer|Beschreibung|
 |------|------------|
@@ -57,7 +46,7 @@
 | FA8 | ? |
 | FA9 | ? |
 
-###	Nichtfunktionale Anforderungen
+##	Nichtfunktionale Anforderungen
 
 |Nummer|Beschreibung|
 |------|------------|
