@@ -71,9 +71,9 @@ sind für das Projekt
 | BA-8.2 | Storyboard Check-In | HB | 17.11.19: 60%| Erster Entwurf |
 | BA-8.3 | Storyboard Urlaubsplanung, Bereitschaftsdienst, Anwesenheit | DB | 17.11.19: 60% | Erster Entwurf |
 | BA-8.4 | Storyboard Schichtplanung, Wartungsergebnis, Start/Landung | JH | 17.11.19: 50% | Erster Entwurf |
-| BA-8.5 | Storyboard Flugplanung | JS, JK | 17.11.19: 0% | - |
+| BA-8.5 | Storyboard Flugplanung | JS, JK | 24.11.19: 40% | - |
 | BA-5 | Projektplan | NS | 27.10.19: 20%<br> 03.11.19: 40%<br> 17.11.19: 50% | - |
-| BA-9 | Pflichtenheft | NS, HB | 17.11.19: 0% | - |
+| BA-9 | Pflichtenheft | NS, HB | 24.11.19: 7,5% | Erster Entwurf |
 
 <br>
 
