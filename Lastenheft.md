@@ -12,13 +12,14 @@ Lastenheft
 
 ### Historie der Dokumentversionen
 
-| Version | Datum      | Autor                             | Änderungsgrund/Bemerkungen                      |
-|---------|------------|-----------------------------------|-------------------------------------------------|
-| 0.1     | 25.10.2019 | Julia Merettig, Friedrich Schmidt | Ersterstellung                                  |
-| 0.2     | 03.11.2019 | Julia Merettig, Friedrich Schmidt | Erweiterungen und Anpassungen                   |
-| 0.3     | 10.11.2019 | Julia Merettig                    | Übernahme Erkenntnisse Teammeeting              |
-| 0.4     | 10.11.2019 | Friedrich Schmidt                 | Erweiterung der Nichtfunktionalen Anforderungen |
-| 1.0     | 17.11.2019 | Julia Merettig, Friedrich Schmidt | Erste Version                                   |
+| Version | Datum      | Autor                             | Änderungsgrund/Bemerkungen                                 |
+|---------|------------|-----------------------------------|------------------------------------------------------------|
+| 0.1     | 25.10.2019 | Julia Merettig, Friedrich Schmidt | Ersterstellung                                             |
+| 0.2     | 03.11.2019 | Julia Merettig, Friedrich Schmidt | Erweiterungen und Anpassungen                              |
+| 0.3     | 10.11.2019 | Julia Merettig                    | Übernahme Erkenntnisse Teammeeting                         |
+| 0.4     | 10.11.2019 | Friedrich Schmidt                 | Erweiterung der Nichtfunktionalen Anforderungen            |
+| 1.0     | 17.11.2019 | Julia Merettig, Friedrich Schmidt | Erste Version                                              |
+| 1.1     | 26.11.2019 | Friedrich Schmidt                 | NA4.1, NA4.2, FA6.3.7, FA6.4.5.3 und FA6.4.5.5 hinzugefügt |
 
 ### 1. Einführung
 
@@ -79,71 +80,67 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 | FA3.2.1   | Urlaubswünsche können bis zum 14. des Monats eingereicht werden                                                                                                                                     |
 | FA3.2.2   | Schichtplan wird automatisch generiert und ist für Mitarbeiter einsehbar                                                                                                                            |
 | FA3.2.3   | Am 10. des Vormonats soll der Einsatzplan des Folgemonats für die Crew verfügbar sein                                                                                                               |
-|           | *Buchung und Check-In*                                                                                                                                                                              |
-| FA4.1     | Vollautomatische Sitzplatz-Reservierung                                                                                                                                          |
-| FA4.2    | Check-In Regelung vor Antritt des Flugs                                                                                                                                                             |
-| FA4.3     | Eingecheckt kann bis zu 30 Minuten vor Abflug werden                                                                                                                                                |
-| FA4.4     | Online Gepäckverfolgung                                                                                                                                                                             |
-| FA4.5     | Fakturierung                                                                                                                                                                                        |
 |           | *Flugpreisgestaltung*                                                                                                                                                                               |
-| FA5.1     | Flugpreis wird zweidimensional gestaltet: Nachfrage und Zeit regeln den Preis                                                                                                                       |
-| FA5.1.1   | Leeres Flugzeug bei Buchung -\> niedriger Preis                                                                                                                                                     |
-| FA5.1.2   | Hohe Flugbesetzung bei Buchung -\> hoher Preis                                                                                                                                                      |
-| FA5.1.3   | Abflugtermin in naher Zukunft und Flugzeug zum Großteil leer -\> niedriger Preis                                                                                                                    |
-| FA5.1.4   | Abflugtermin in naher Zukunft und Flugzeug fast voll belegt -\> hoher Preis                                                                                                                         |
-| FA5.2     | Promotion-Programme sind möglich                                                                                                                                                                    |
+| FA4.1     | Flugpreis wird zweidimensional gestaltet: Nachfrage und Zeit regeln den Preis                                                                                                                       |
+| FA4.1.1   | Leeres Flugzeug bei Buchung -\> niedriger Preis                                                                                                                                                     |
+| FA4.1.2   | Hohe Flugbesetzung bei Buchung -\> hoher Preis                                                                                                                                                      |
+| FA4.1.3   | Abflugtermin in naher Zukunft und Flugzeug zum Großteil leer -\> niedriger Preis                                                                                                                    |
+| FA4.1.4   | Abflugtermin in naher Zukunft und Flugzeug fast voll belegt -\> hoher Preis                                                                                                                         |
+| FA4.2     | Promotion-Programme sind möglich                                                                                                                                                                    |
 |           | *Benachrichtigung der Fluggäste*                                                                                                                                                                    |
-| FA6.1     | Fluggäste werden bei Flugänderungen benachrichtigt                                                                                                                                                  |
-| FA6.2     | Die Benachrichtigung erfolgt automatisch                                                                                                                                                            |
+| FA5.1     | Fluggäste werden bei Flugänderungen benachrichtigt                                                                                                                                                  |
+| FA5.2     | Die Benachrichtigung erfolgt automatisch                                                                                                                                                            |
 |           | *Benutzeroberfläche*                                                                                                                                                                                |
-| FA7.1     | Kunde und Personal loggen sich auf derselben Website ein                                                                                                                                            |
-| FA7.2     | Kunde und Personal haben getrennte, auf ihre Bedürfnisse zugeschnittene Benutzeroberflächen.                                                                                                        |
+| FA6.1     | Kunde und Personal loggen sich auf derselben Website ein                                                                                                                                            |
+| FA6.2     | Kunde und Personal haben getrennte, auf ihre Bedürfnisse zugeschnittene Benutzeroberflächen.                                                                                                        |
 |           | *Personal*                                                                                                                                                                                          |
-| FA7.3.1   | Personal kann Urlaub verwalten, Arbeitszeiten und Schichtpläne einsehen                                                                                                                             |
+| FA6.3.1   | Personal kann Urlaub verwalten, Arbeitszeiten und Schichtpläne einsehen                                                                                                                             |
 |           | *Urlaub*                                                                                                                                                                                            |
-| FA7.3.2.1 | Über eine dafür eingerichtete Oberfläche kann das Personal ihren Urlaub planen und einsehen                                                                                                         |
-| FA7.3.2.2 | Hierfür muss der Benutzer Anfang und Ende des Urlaubs eingeben.                                                                                                                                     |
-| FA7.3.2.3 | Sollte der Urlaub zu der eingegebenen Zeit nicht möglich sein, so wird der Benutzer darüber informiert                                                                                              |
+| FA6.3.2.1 | Über eine dafür eingerichtete Oberfläche kann das Personal ihren Urlaub planen und einsehen                                                                                                         |
+| FA6.3.2.2 | Hierfür muss der Benutzer Anfang und Ende des Urlaubs eingeben.                                                                                                                                     |
+| FA6.3.2.3 | Sollte der Urlaub zu der eingegebenen Zeit nicht möglich sein, so wird der Benutzer darüber informiert                                                                                              |
 |           | *Arbeitszeiten*                                                                                                                                                                                     |
-| FA7.3.3   | Das Personal gibt zur Erfassung ihrer Arbeitszeiten Einsatzanfang und -ende über die Benutzeroberfläche ein                                                                                         |
+| FA6.3.3   | Das Personal gibt zur Erfassung ihrer Arbeitszeiten Einsatzanfang und -ende über die Benutzeroberfläche ein                                                                                         |
 |           | *Schichtpläne*                                                                                                                                                                                      |
-| FA7.3.4   | Über eine dafür eingerichtete Oberfläche kann das Personal die Schichtpläne für die aktuelle Woche einsehen.                                                                                        |
+| FA6.3.4   | Über eine dafür eingerichtete Oberfläche kann das Personal die Schichtpläne für die aktuelle Woche einsehen.                                                                                        |
 |           | *Sonstige Oberflächen*                                                                                                                                                                              |
-| FA7.3.5   | Bord-Crew kann dazu auch die eigenen Flüge einsehen                                                                                                                                                 |
-| FA7.3.6   | Piloten geben Start und Landung ihres aktuellen Flugs ein                                                                                                                                           |
-| FA7.3.7   | Flugleiter soll ein visuelles Bild der Betriebssituation haben können                                                                                                                               |
+| FA6.3.5   | Bord-Crew kann dazu auch die eigenen Flüge einsehen                                                                                                                                                 |
+| FA6.3.6   | Piloten geben Start und Landung ihres aktuellen Flugs ein                                                                                                                                           |
+| FA6.3.7   | Piloten können eine Verspätung (in HH:MM) ihres Flugs angeben                                                                                                                                           |
+| FA6.3.8   | Flugleiter soll ein visuelles Bild der Betriebssituation haben können                                                                                                                               |
 |           | *Kunden*                                                                                                                                                                                            |
-| FA7.4.1   | Kunden können sich registrieren, Flüge suchen, buchen, den Check-In tätigen und das Gepäck verfolgen                                                                                                |
+| FA6.4.1   | Kunden können sich registrieren, Flüge suchen, buchen, den Check-In tätigen und das Gepäck verfolgen                                                                                                |
 |           | *Registrierung*                                                                                                                                                                                     |
-| FA7.4.2.1 | Kunden der Fluggesellschaft können sich über ein Registrierungsformular ein Benutzerkonto erstellen                                                                                                 |
-| FA7.4.2.2 | Unter 18-jährige können sich NICHT registrieren                                                                                                                                                     |
-| FA7.4.2.3 | Für das erfolgreiche Anlegen eines Benutzerkontos muss eine gültige Zahlungsmöglichkeit hinterlegt werden.                                                                                          |
+| FA6.4.2.1 | Kunden der Fluggesellschaft können sich über ein Registrierungsformular ein Benutzerkonto erstellen                                                                                                 |
+| FA6.4.2.2 | Unter 18-jährige können sich NICHT registrieren                                                                                                                                                     |
+| FA6.4.2.3 | Für das erfolgreiche Anlegen eines Benutzerkontos muss eine gültige Zahlungsmöglichkeit hinterlegt werden.                                                                                          |
 |           | *Kundenportal*                                                                                                                                                                                      |
-| FA7.4.3.1 | Ein eingeloggter Kunde hat Zugang zu seinem persönlichen Kundenportal                                                                                                                               |
-| FA7.4.3.2 | Hier kann der Kunde seine persönlichen Daten, sowie seine Zahlungsart Verwalten.                                                                                                                    |
-| FA7.4.3.3 | Hat der Kunde eine Buchung getätigt, so kann er diese im Kundenportal einsehen.                                                                                                                     |
-| FA7.4.3.4 | Check-In ist über das Kundenportal möglich                                                                                                                                                          |
-| FA7.4.3.5 | Online-Gepäckverfolgung ist über das Kundenportal erreichbar                                                                                                                                        |
+| FA6.4.3.1 | Ein eingeloggter Kunde hat Zugang zu seinem persönlichen Kundenportal                                                                                                                               |
+| FA6.4.3.2 | Hier kann der Kunde seine persönlichen Daten, sowie seine Zahlungsart Verwalten.                                                                                                                    |
+| FA6.4.3.3 | Hat der Kunde eine Buchung getätigt, so kann er diese im Kundenportal einsehen.                                                                                                                     |
+| FA6.4.3.4 | Check-In ist über das Kundenportal möglich                                                                                                                                                          |
+| FA6.4.3.5 | Online-Gepäckverfolgung ist über das Kundenportal erreichbar                                                                                                                                        |
 |           | *Flugsuche*                                                                                                                                                                                         |
-| FA7.4.4.1 | Über die Hauptseite kann ein Kunde der Fluggesellschaft nach einem Flug suchen                                                                                                                      |
-| FA7.4.4.2 | Der Kunde kann vordefinierte Suchkriterien (Hin- und Rückflug, nur Hinflug, Von -\> Nach, Datum Hinreise, Datum Rückreise) angeben, damit die gewünschten Suchergebnisse angezeigt werden.          |
-| FA7.4.4.3 | Aus den angezeigten Ergebnissen kann der Kunde einen Flug auswählen (Klick auf Ergebnis) und gelangt zur Buchung                                                                                    |
+| FA6.4.4.1 | Über die Hauptseite kann ein Kunde der Fluggesellschaft nach einem Flug suchen                                                                                                                      |
+| FA6.4.4.2 | Der Kunde kann vordefinierte Suchkriterien (Hin- und Rückflug, nur Hinflug, Von -\> Nach, Datum Hinreise, Datum Rückreise) angeben, damit die gewünschten Suchergebnisse angezeigt werden.                                                                                                                                                                                         |
+| FA6.4.4.3 | Aus den angezeigten Ergebnissen kann der Kunde einen Flug auswählen (Klick auf Ergebnis) und gelangt zur Buchung                                                                                                                                                                                         |
 |           | *Buchungen*                                                                                                                                                                                         |
-| FA7.4.5.1 | Kunden können angebotene Flüge buchen                                                                                                                                                               |
-| FA7.4.5.2 | Flugbuchungen können bis zu 45 Minuten vor Abflug getätigt werden                                                                                                                                   |
-| FA7.4.5.3 | Die Buchung eines Flugs soll nach drei (Button-) Klicks für einen eingeloggten Nutzer abgeschlossen sein                                                                                            |
+| FA6.4.5.1 | Kunden können angebotene Flüge buchen                                                                                                                                                               |
+| FA6.4.5.2 | Flugbuchungen können bis zu 45 Minuten vor Abflug getätigt werden                                                                                                                                   |
+| FA6.4.5.3 | Bei der Buchung sind Präferenzen bei Sitzplätzen anwählbar (Fenster F, Mitte M, Gang G)                                                                                             |
+| FA6.4.5.4 | Die Buchung eines Flugs soll nach drei (Button-) Klicks für einen eingeloggten Nutzer abgeschlossen sein                                                                                            |
+| FA6.4.5.5 | Nach der Buchung erhält der Kunde eine Rechnung (Faktuierung) per E-Mail zugeschickt                                                                                             |
 |           | *Check-In*                                                                                                                                                                                          |
-| FA7.4.6.1 | Der Check-In für einen gebuchten Flug soll nach drei (Button-) Klicks abgeschlossen sein                                                                                                            |
-| FA7.4.6.2 | Beim Check-In sind Präferenzen bei Sitzplätzen anwählbar (Fenster F, Mitte M, Gang G)                                                                                                               |
+| FA6.4.6 | Der Check-In für einen gebuchten Flug soll nach drei (Button-) Klicks abgeschlossen sein                                                                                                            |
 |           | *Online Gepäckverfolgung*                                                                                                                                                                           |
-| FA7.4.7   | Der Kunde kann nach Antritt des Fluges sein Gepäck online über das Kundenportal verfolgen.                                                                                                          |
+| FA6.4.7   | Der Kunde kann nach Antritt des Fluges sein Gepäck online über das Kundenportal verfolgen.                                                                                                          |
 |           | *System*                                                                                                                                                                                            |
-| FA8       | Jeden Morgen um 04:00 Uhr ist eine volle Tagesstatistik des Vortags (Auslastung, Verfügbarkeit, Rentabilität) und der volle Plan (Wer? Was? Wohin?) des Tages zu erstellen.                         |
+| FA7       | Jeden Morgen um 04:00 Uhr ist eine volle Tagesstatistik des Vortags (Auslastung, Verfügbarkeit, Rentabilität) und der volle Plan (Wer? Was? Wohin?) des Tages zu erstellen.                         |
 |           | *Simulation*                                                                                                                                                                                        |
-| FA9       | Die Simulation soll den Einsatz der Anwendung testen, um auf Funktionalität und Krisenresistenz zu prüfen.                                                                                          |
-| FA9.1     | Es werden Flug-, Passagier-, und Personaldaten erzeugt.                                                                                                                                             |
-| FA9.2     | Anhand dieser Daten wird das Verhalten der jeweiligen Anwendergruppen simuliert.                                                                                                                    |
-| FA9.3     | Verhalten in Krisensituationen, wie Stürmen oder Streik wird durch die Simulation ausgelöst.                                                                                                        |
+| FA8       | Die Simulation soll den Einsatz der Anwendung testen, um auf Funktionalität und Krisenresistenz zu prüfen.                                                                                          |
+| FA8.1     | Es werden Flug-, Passagier-, und Personaldaten erzeugt.                                                                                                                                             |
+| FA8.2     | Anhand dieser Daten wird das Verhalten der jeweiligen Anwendergruppen simuliert.                                                                                                                    |
+| FA8.3     | Verhalten in Krisensituationen, wie Stürmen oder Streik wird durch die Simulation ausgelöst.                                                                                                        |
 
 #### 3.2 Nichtfunktionale Anforderungen
 
@@ -164,10 +161,13 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 | NA3.2.3 | 6 Wochen Urlaub -\> 36 Tage                                                                                                                                |
 | NA3.2.4 | 10% der Arbeitszeit ist Bereitschaftsdienst                                                                                                                |
 | NA3.2.5 | Techniker arbeiten in 3 Schichten 24h 7 Tage die Woche                                                                                                     |
+|           | *Check-In*                                                                                                                                                                              |
+| NA4.1    | Check-In Regelung vor Antritt des Flugs                                                                                                                                                             |
+| NA4.2     | Eingecheckt kann bis zu 30 Minuten vor Abflug werden                                                                                                                                                |                                                                                                                                                                                       |
 |         | *Benutzeranwendung*                                                                                                                                        |
-| NA4.1   | Einheitliches Erscheinungsbild und damit ähnliche Usability aller Benutzeroberflächen                                                                      |
-| NA4.2   | Kurze Response-Time mit Ladeanimation, damit der Benutzer sieht, dass das System im Hintergrund arbeitet.                                                  |
-| NA4.3   | Update des Betriebssituationsscreens für den Flugleiter alle 2 Minuten                                                                                     |
+| NA5.1   | Einheitliches Erscheinungsbild und damit ähnliche Usability aller Benutzeroberflächen                                                                      |
+| NA5.2   | Kurze Response-Time mit Ladeanimation, damit der Benutzer sieht, dass das System im Hintergrund arbeitet.                                                  |
+| NA5.3   | Update des Betriebssituationsscreens für den Flugleiter alle 2 Minuten                                                                                     |
 
 ### 4. Lieferumfang
 
