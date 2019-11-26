@@ -20,6 +20,8 @@ Lastenheft
 | 0.4     | 10.11.2019 | Friedrich Schmidt                 | Erweiterung der Nichtfunktionalen Anforderungen            |
 | 1.0     | 17.11.2019 | Julia Merettig, Friedrich Schmidt | Erste Version                                              |
 | 1.1     | 26.11.2019 | Friedrich Schmidt                 | NA4.1, NA4.2, FA6.3.7, FA6.4.5.3 und FA6.4.5.5 hinzugefügt |
+| 1.2     | 26.11.2019 | Julia Merettig                 | Korrekturen nach Discordgespräch |
+
 
 ### 1. Einführung
 
@@ -65,7 +67,7 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 | FA1.2     | Verwaltung der Flugzeuge -\> Wie viele Flugstunden hat welches Flugzeug bereits jemals zurückgelegt?                                                                                                |
 | FA1.3     | Die Dash-Flugzeuge verbinden Baden-Baden mit Flughäfen im Umkreis von 1000 Meilen (Dash-8) und 2500 Meilen (Jets)                                                                                   |
 | FA1.4   | Die Jets verbinden Baden-Baden mit Flughäfen im Umkreis von 2500 Meilen                                                                                                                             |
-| FA1.5     | Tracking der Flugzeuge -\> Wo befindet sich das Flugzeug gerade?                                                                                                                                    |
+| FA1.5     | Tracking der Flugzeuge anhand der Flugplandaten in der Datenbank -\> An welchem Flughafen steht das Flugzeug bzw. von wo nach wo ist es unterwegs?                                                                                                                                    |
 | FA1.6     | Flugzeug/Motoren Wartung bei Pannen -\> Zustand des Flugzeugs und Reparatur                                                                                                                         |
 |           | *Verwaltung der Flüge*                                                                                                                                                                              |
 | FA2.1     | Flugplan wird von extern eingespeist                                                                                                                                                                |
@@ -131,7 +133,9 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 | FA6.4.5.4 | Die Buchung eines Flugs soll nach drei (Button-) Klicks für einen eingeloggten Nutzer abgeschlossen sein                                                                                            |
 | FA6.4.5.5 | Nach der Buchung erhält der Kunde eine Rechnung (Faktuierung) per E-Mail zugeschickt                                                                                             |
 |           | *Check-In*                                                                                                                                                                                          |
-| FA6.4.6 | Der Check-In für einen gebuchten Flug soll nach drei (Button-) Klicks abgeschlossen sein                                                                                                            |
+| FA6.4.6.1 | Der Check-In für einen gebuchten Flug soll nach drei (Button-) Klicks abgeschlossen sein                                                                                                            |
+| FA6.4.6.2     | Eingecheckt kann bis zu 30 Minuten vor Abflug werden                                                                                                                                                |
+| FA6.4.6.3    | Check-In Regelung vor Antritt des Flugs                                                                                                                                                             |
 |           | *Online Gepäckverfolgung*                                                                                                                                                                           |
 | FA6.4.7   | Der Kunde kann nach Antritt des Fluges sein Gepäck online über das Kundenportal verfolgen.                                                                                                          |
 |           | *System*                                                                                                                                                                                            |
@@ -141,33 +145,31 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 | FA8.1     | Es werden Flug-, Passagier-, und Personaldaten erzeugt.                                                                                                                                             |
 | FA8.2     | Anhand dieser Daten wird das Verhalten der jeweiligen Anwendergruppen simuliert.                                                                                                                    |
 | FA8.3     | Verhalten in Krisensituationen, wie Stürmen oder Streik wird durch die Simulation ausgelöst.                                                                                                        |
+|         | *Eckdaten Flugzeuge*                                                                                                                                       |
+| FA9.1   | Die Fluggesellschaft verfügt über 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets                                          |
+| FA9.1.1 | Die 5 Dash-8-400er haben ein Fassungsvermögen von maximal 68 Passagieren. Die 3 Dash-8-200er fassen maximal 38 Passagiere                                  |
+| FA9.1.2 | Die zwei Boing737-400er Jets fassen ein Maximum von 188 Passagieren                                                                                        |
+| FA10.2   | Alle drei Arten von Flugzeugen verfügen nur über eine Klasse (Economy)                                                                                     |
+| FA10.3   | Die Sitzplätze im Inneren der Boing737 sind in zwei Dreierreihen an den Seiten gegliedert. Die Dashs hingegen bestehen nur aus Zweierreihen an den Seiten. |
+|         | *Eckdaten Personal*                                                                                                                                        |
+| FA11.1   | Personal: 40 Dash-Piloten, 10-Jet-Piloten, 200 Kabinenpersonal, 30 Techniker, 20 Bodenpersonal                                                             |
+|         | Arbeitszeiten                                                                                                                                              |
+| FA11.2.1 | Regelarbeitszeit ist 40h/Woche; davon 20h Flugzeit                                                                                                         |
+| FA11.2.2 | Bis zu 20% der Arbeitszeit Überstunden                                                                                                                     |
+| FA11.2.3 | 6 Wochen Urlaub -\> 36 Tage                                                                                                                                |
+| FA11.2.4 | 10% der Arbeitszeit ist Bereitschaftsdienst                                                                                                                |
+| FA11.2.5 | Techniker arbeiten in 3 Schichten 24h 7 Tage die Woche                                                                                                     |
+|           | *Benutzeranwendung*                                                                                                                                                                              |
+| FA12.1   | Kurze Response-Time mit Ladeanimation, damit der Benutzer sieht, dass das System im Hintergrund arbeitet.                                                  |
+| FA12.2   | Update des Betriebssituationsscreens für den Flugleiter alle 2 Minuten                                                                                                                                                                                         |
 
 #### 3.2 Nichtfunktionale Anforderungen
 
 | Nummer  | Anforderungsbeschreibung                                                                                                                                   |
 |---------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | NA1     | Glossar                                                                                                                                                    |
-|         | *Eckdaten Flugzeuge*                                                                                                                                       |
-| NA2.1   | Die Fluggesellschaft verfügt über 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets                                          |
-| NA2.1.1 | Die 5 Dash-8-400er haben ein Fassungsvermögen von maximal 68 Passagieren. Die 3 Dash-8-200er fassen maximal 38 Passagiere                                  |
-| NA2.1.2 | Die zwei Boing737-400er Jets fassen ein Maximum von 188 Passagieren                                                                                        |
-| NA2.2   | Alle drei Arten von Flugzeugen verfügen nur über eine Klasse (Economy)                                                                                     |
-| NA2.3   | Die Sitzplätze im Inneren der Boing737 sind in zwei Dreierreihen an den Seiten gegliedert. Die Dashs hingegen bestehen nur aus Zweierreihen an den Seiten. |
-|         | *Eckdaten Personal*                                                                                                                                        |
-| NA3.1   | Personal: 40 Dash-Piloten, 10-Jet-Piloten, 200 Kabinenpersonal, 30 Techniker, 20 Bodenpersonal                                                             |
-|         | Arbeitszeiten                                                                                                                                              |
-| NA3.2.1 | Regelarbeitszeit ist 40h/Woche; davon 20h Flugzeit                                                                                                         |
-| NA3.2.2 | Bis zu 20% der Arbeitszeit Überstunden                                                                                                                     |
-| NA3.2.3 | 6 Wochen Urlaub -\> 36 Tage                                                                                                                                |
-| NA3.2.4 | 10% der Arbeitszeit ist Bereitschaftsdienst                                                                                                                |
-| NA3.2.5 | Techniker arbeiten in 3 Schichten 24h 7 Tage die Woche                                                                                                     |
-|           | *Check-In*                                                                                                                                                                              |
-| NA4.1    | Check-In Regelung vor Antritt des Flugs                                                                                                                                                             |
-| NA4.2     | Eingecheckt kann bis zu 30 Minuten vor Abflug werden                                                                                                                                                |                                                                                                                                                                                       |
 |         | *Benutzeranwendung*                                                                                                                                        |
-| NA5.1   | Einheitliches Erscheinungsbild und damit ähnliche Usability aller Benutzeroberflächen                                                                      |
-| NA5.2   | Kurze Response-Time mit Ladeanimation, damit der Benutzer sieht, dass das System im Hintergrund arbeitet.                                                  |
-| NA5.3   | Update des Betriebssituationsscreens für den Flugleiter alle 2 Minuten                                                                                     |
+| NA2   | Einheitliches Erscheinungsbild und damit ähnliche Usability aller Benutzeroberflächen                                                                                                                                                         |
 
 ### 4. Lieferumfang
 
