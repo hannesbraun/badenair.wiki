@@ -77,7 +77,7 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 |           | *Verwaltung des Personals*                                                                                                                                                                          |
 | FA3.1     | Personal ist im System eingespeichert. System kennt alle Mitarbeiter und verwaltet diese.                                                                                                           |
 |           | *Arbeitszeiten*                                                                                                                                                                                     |
-| FA3.2.1   | Urlaubswünsche können bis zum 14. des Monats eingereicht werden                                                                                                                                     |
+| FA3.2.1   | Urlaubswünsche können bis zum 10. des Monats eingereicht werden                                                                                                                                     |
 | FA3.2.2   | Schichtplan wird automatisch generiert und ist für Mitarbeiter einsehbar                                                                                                                            |
 | FA3.2.3   | Am 10. des Vormonats soll der Einsatzplan des Folgemonats für die Crew verfügbar sein                                                                                                               |
 |           | *Flugpreisgestaltung*                                                                                                                                                                               |
