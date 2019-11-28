@@ -15,6 +15,7 @@
 | --- | --- | --- | --- |
 | 0.1 | 25.10.2019 | Jonas Kienzle, Jan Stürzel | Ersterstellung |
 | 0.2 | 13.11.2019 | Jonas Kienzle, Jan Stürzel | Aufteilung in Projekt- und Produktrisiken; genauere Beschreibungen bei einigen Risiken |
+| 0.3 | 28.11.2019 | Jonas Kienzle, Jan Stürzel | Genauere Spezifizierung der Risiken |
 
 ## Risikoanalyse
 In der Risokoanalyse werden alle vorhandenen Risiken erfasst und mit folgenden Werten bewertet:
@@ -31,7 +32,7 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 - Technik
 
 ### Projektrisiken
-#### Produktrisiken
+#### Projektbezogene Risiken
 
 | | |
 | --- | --- |
@@ -125,7 +126,7 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Hinweise Status** |  |
 | **Termin/Nächster Schritt** |  |
 
-### Projektbezogene Risiken
+### Produktrisiken
 #### Planung
 
 | | |
@@ -166,28 +167,6 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | | |
 | --- | --- |
 | **Nummer** | Tec-01 |
-| **Beschreibung** | Algorithmus zur Routenplanung |
-| **Wahrscheinlichkeit** | 3 |
-| **Auswirkung** | 3 |
-| **Resultierendes Risiko** | 9 |
-| **Behandlung und Kontrolle** | Viel Testen, um Fehler unwahrscheinlicher zu machen |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
-
-| | |
-| --- | --- |
-| **Nummer** | Tec-02 |
-| **Beschreibung** | Kommunikation der Anwendungsteile |
-| **Wahrscheinlichkeit** | 3 |
-| **Auswirkung** | 3 |
-| **Resultierendes Risiko** | 9 |
-| **Behandlung und Kontrolle** | Frühzeitig mit Systemtests anfangen |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
-
-| | |
-| --- | --- |
-| **Nummer** | Tec-03 |
 | **Beschreibung** | Unberechtigter Zugang zum System |
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 3 |
@@ -198,44 +177,353 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 
 | | |
 | --- | --- |
-| **Nummer** | Tec-04 |
-| **Beschreibung** | Datenverlust |
+| **Nummer** | Tec-02 |
+| **Beschreibung** | Flugzeuge können falsch eingetragen werden (werden bei Anschaffung nich t hinzugefügt/ Bei Abschaffung nicht entfernt)
+ |
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 3 |
-| **Behandlung und Kontrolle** | Verlässliche Kommunikationsschnittstelle verwenden |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-03 |
+| **Beschreibung** | FLugstunden werden falsch eingetragen |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 3 |
+| **Resultierendes Risiko** | 3 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-04 |
+| **Beschreibung** | Pilot trägt seine Daten falsch ein (Start/Landung) |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 2 |
+| **Resultierendes Risiko** | 2 |
+| **Behandlung und Kontrolle** |  |
 | **Hinweise Status** |  |
 | **Termin/Nächster Schritt** |  |
 
 | | |
 | --- | --- |
 | **Nummer** | Tec-05 |
-| **Beschreibung** | Personalplanung |
-| **Wahrscheinlichkeit** | 2 |
+| **Beschreibung** | Zustand des Flugzeuges wird falsch eingetragen (Wartung) |
+| **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 3 |
-| **Resultierendes Risiko** | 6 |
-| **Behandlung und Kontrolle** | Testen anhand Testdaten aus der Simulation |
+| **Resultierendes Risiko** | 3 |
+| **Behandlung und Kontrolle** |  |
 | **Hinweise Status** |  |
 | **Termin/Nächster Schritt** |  |
 
 | | |
 | --- | --- |
 | **Nummer** | Tec-06 |
-| **Beschreibung** | Umgang mit Fehlverhalten des Nutzers |
-| **Wahrscheinlichkeit** | 3 |
-| **Auswirkung** | 1 |
-| **Resultierendes Risiko** | 3 |
-| **Behandlung und Kontrolle** | Durchdachte UI |
+| **Beschreibung** | Unmöglicher Lösungsvorschlag bei Krisenfall |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 2 |
+| **Resultierendes Risiko** | 2 |
+| **Behandlung und Kontrolle** |  |
 | **Hinweise Status** |  |
 | **Termin/Nächster Schritt** |  |
 
 | | |
 | --- | --- |
 | **Nummer** | Tec-07 |
-| **Beschreibung** | Reaktionszeit auf Störung |
-| **Wahrscheinlichkeit** | 3 |
+| **Beschreibung** | Planung der Flugstrecken geht schief (Überbenutzung eines Flugzeuges) |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 3 |
+| **Resultierendes Risiko** | 3 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-08 |
+| **Beschreibung** | Algorithmus weist dem Flugzeug einen nicht erreichbaren Flugplatz zu |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 3 |
+| **Resultierendes Risiko** | 3 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-09 |
+| **Beschreibung** | Maßnahmen des Flugleiters werden nicht in den Flugplan übernommen |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 3 |
+| **Resultierendes Risiko** | 3 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-10 |
+| **Beschreibung** | Personal ist nicht richtig im System eingetragen (Neueinstellung/Entlassung) |
+| **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 2 |
+| **Resultierendes Risiko** | 2 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-11 |
+| **Beschreibung** | Urlaubswünsche werden vom System zur Urlaubsplanung nicht registriert |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 1 |
+| **Resultierendes Risiko** | 1 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-12 |
+| **Beschreibung** | System zur Urlaubsplanung erlaubt unmögliche Urlaubswünsche |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 2 |
+| **Resultierendes Risiko** | 2 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-13 |
+| **Beschreibung** | Schichten werden vom System unter/überbesetzt |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 1 |
+| **Resultierendes Risiko** | 1 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-14 |
+| **Beschreibung** | Benachrichtigungen einer Flugänderung kommen bei den Fluggästen nicht an |
+| **Wahrscheinlichkeit** | 2 |
+| **Auswirkung** | 2 |
+| **Resultierendes Risiko** | 4 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-15 |
+| **Beschreibung** | Kunde hat Zugriff auf das System des Personals durch falsche Zuordnung in der Datenbank |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 3 |
+| **Resultierendes Risiko** | 3 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-16 |
+| **Beschreibung** | Arbeitszeiten werden falsch eingetragen |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 1 |
+| **Resultierendes Risiko** | 1 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-17 |
+| **Beschreibung** | Piloten geben den Start/Landezeitpunkt des Flugzeuges nicht, bzw. falsch an |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 2 |
+| **Resultierendes Risiko** | 2 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-18 |
+| **Beschreibung** | Visuelles Bild des Flugleiters repräsentiert die falsche Situation |
+| **Wahrscheinlichkeit** | 2 |
+| **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 6 |
-| **Behandlung und Kontrolle** | Algorithmus unter erschwerten Bedingungen testen, um eine ausreichende Reaktionszeit unter normalen Bedingungen zu garantieren |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-19 |
+| **Beschreibung** | Kunde kann sich nicht registrieren |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 1 |
+| **Resultierendes Risiko** | 1 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-20 |
+| **Beschreibung** | Registrierung des Kunden geht verloren |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 1 |
+| **Resultierendes Risiko** | 1 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-21 |
+| **Beschreibung** | Die Flugsuche zeigt nicht alle verfügbaren Flüge an |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 2 |
+| **Resultierendes Risiko** | 2 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-22 |
+| **Beschreibung** | Gepäckstücke werden falsch zugeordnet |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 2 |
+| **Resultierendes Risiko** | 2 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-23 |
+| **Beschreibung** | Kunde kann sich registrieren obwohl dieser nicht 18 Jahre alt ist |
+| **Wahrscheinlichkeit** | 3 |
+| **Auswirkung** | 1 |
+| **Resultierendes Risiko** | 3 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-24 |
+| **Beschreibung** | Änderung der persönlichen Daten eines Kunden werden nicht übernommen |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 1 |
+| **Resultierendes Risiko** | 1 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-25 |
+| **Beschreibung** | Buchung des Kunden sind nicht einsehbar |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 1 |
+| **Resultierendes Risiko** | 1 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-26 |
+| **Beschreibung** | Check-In ist nicht über das Kundenportal möglich |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 1 |
+| **Resultierendes Risiko** | 1 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-27 |
+| **Beschreibung** | Suchkriterien werden bei der Suche nicht beachtet |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 1 |
+| **Resultierendes Risiko** | 1 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-28 |
+| **Beschreibung** | Buchung kann nicht getätigt werden  |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 2 |
+| **Resultierendes Risiko** | 2 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-29 |
+| **Beschreibung** | Flugbuchungen sind auch noch nach 45 Minuten vor Flugbeginn möglich |
+| **Wahrscheinlichkeit** | 2 |
+| **Auswirkung** | 1 |
+| **Resultierendes Risiko** | 1 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-30 |
+| **Beschreibung** | Sitzplatzpräferenz wird nicht übernommen |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 1 |
+| **Resultierendes Risiko** | 1 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-31 |
+| **Beschreibung** | Rechnung wird nicht versendet  |
+| **Wahrscheinlichkeit** | 2 |
+| **Auswirkung** | 2 |
+| **Resultierendes Risiko** | 4 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-32 |
+| **Beschreibung** | Check in wird nicht ins System aufgenommen |
+| **Wahrscheinlichkeit** | 2 |
+| **Auswirkung** | 2 |
+| **Resultierendes Risiko** | 4 |
+| **Behandlung und Kontrolle** |  |
+| **Hinweise Status** |  |
+| **Termin/Nächster Schritt** |  |
+
+| | |
+| --- | --- |
+| **Nummer** | Tec-33 |
+| **Beschreibung** | Tagesplan wird nicht nicht erstellt |
+| **Wahrscheinlichkeit** | 1 |
+| **Auswirkung** | 3 |
+| **Resultierendes Risiko** | 3 |
+| **Behandlung und Kontrolle** |  |
 | **Hinweise Status** |  |
 | **Termin/Nächster Schritt** |  |
