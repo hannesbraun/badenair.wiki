@@ -60,6 +60,14 @@ sind für das Projekt
 
 <br>
 
+**Datum:** 26.11.2019 19:30-21:00 Uhr
+
+**Anwesenheit:** NS, JM, FS, HB, JS, DB
+
+**Thema:** Besprechung Lastenheft, Risikoanalyse mit EN
+
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
@@ -68,11 +76,10 @@ sind für das Projekt
 | BA-4 | Glossar | FS, JM | 27.10.19: 10%<br> 03.10.19: 70%<br> 17.11.19: 90% | Anmerkungen verbessert |
 | BA-6 | Risikoanalyse | JS, JK | 27.10.19: 70%<br> 17.11.19: 80%  | Anmerkungen verbessert | 
 | BA-8.1 | Storyboard Kunde | Alle | 10.11.19: 20% | Erster Entwurf |
-| BA-8.2 | Storyboard Check-In | HB | 17.11.19: 60%| Erster Entwurf |
 | BA-8.3 | Storyboard Urlaubsplanung, Bereitschaftsdienst, Anwesenheit | DB | 17.11.19: 60% | Erster Entwurf |
 | BA-8.4 | Storyboard Schichtplanung, Wartungsergebnis, Start/Landung | JH | 17.11.19: 50% | Erster Entwurf |
 | BA-8.5 | Storyboard Flugplanung | JS, JK | 24.11.19: 40% | - |
-| BA-5 | Projektplan | NS | 27.10.19: 20%<br> 03.11.19: 40%<br> 17.11.19: 50% | - |
+| BA-5 | Projektplan | NS | 27.10.19: 20%<br> 03.11.19: 40%<br> 17.11.19: 50%<br> 0112.19: 60% | Anpassung an Ist Zustand |
 | BA-9 | Pflichtenheft | NS, HB | 24.11.19: 7,5% | Erster Entwurf |
 
 <br>
@@ -85,3 +92,4 @@ sind für das Projekt
 | BA-2 | Usecase Diagramm | HB | 27.10.19: 100% | - |
 | BA-7 | Einrichtung Github | HB | 27.10.19: 100% | - | 
 | BA-5.1 | Projektplan Baseline Analyse | NS | 27.10.19: 50%<br> 03.10.19: 100% | - |
+| BA-8.2 | Storyboard Check-In | HB | 17.11.19: 60%<br> 01.12.19: 100%| Kommentare hinzugefügt |
