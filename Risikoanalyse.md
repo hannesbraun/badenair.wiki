@@ -16,6 +16,7 @@
 | 0.1 | 25.10.2019 | Jonas Kienzle, Jan Stürzel | Ersterstellung |
 | 0.2 | 13.11.2019 | Jonas Kienzle, Jan Stürzel | Aufteilung in Projekt- und Produktrisiken; genauere Beschreibungen bei einigen Risiken |
 | 0.3 | 28.11.2019 | Jonas Kienzle, Jan Stürzel | Genauere Spezifizierung der Risiken |
+| 0.4 | 05.12.2019 | Jonas Kienzle, Jan Stürzel | Hinzufügen von Behandlung und Kontrolle der Risiken |
 
 ## Risikoanalyse
 In der Risokoanalyse werden alle vorhandenen Risiken erfasst und mit folgenden Werten bewertet:
@@ -42,8 +43,8 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 9 |
 | **Behandlung und Kontrolle** | Längere Arbeitszeiten pro Person |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+
+
 
 | | |
 | --- | --- |
@@ -53,8 +54,8 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 6 |
 | **Behandlung und Kontrolle** | Lastverteilung auf andere Teammitglieder |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+
+
 
 | | |
 | --- | --- |
@@ -64,8 +65,8 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 3 |
 | **Behandlung und Kontrolle** | Anwendung von Softskills |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+
+
 
 #### Planung
 
@@ -77,8 +78,8 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 6 |
 | **Behandlung und Kontrolle** | Nachschätzung durch Projektleiter |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+
+
 
 | | |
 | --- | --- |
@@ -88,8 +89,8 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 4 |
 | **Behandlung und Kontrolle** | Übergreifende Analysephase |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+
+
 
 | | |
 | --- | --- |
@@ -99,8 +100,8 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 3 |
 | **Behandlung und Kontrolle** | Gut strukturierte Analysephase |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+
+
 
 | | |
 | --- | --- |
@@ -110,8 +111,8 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 2 |
 | **Behandlung und Kontrolle** | Genaue Einhaltung des Zeitplans |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+
+
 
 #### Kunde
 
@@ -123,8 +124,8 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 4 |
 | **Behandlung und Kontrolle** | Viele verteilte Kundenmettings |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+
+
 
 ### Produktrisiken
 #### Planung
@@ -137,8 +138,8 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 6 |
 | **Behandlung und Kontrolle** | Selbstständig Marktanforderungen definieren |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+
+
 
 | | |
 | --- | --- |
@@ -148,8 +149,8 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 6 |
 | **Behandlung und Kontrolle** | Produktanforderungen verfeinern |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+
+
 
 | | |
 | --- | --- |
@@ -159,8 +160,8 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 3 |
 | **Behandlung und Kontrolle** | Frühzeitige Erstellung der Dokumente und regelmäßige Kontrolle durch den Projektleiter |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+
+
 
 #### Technik
 
@@ -172,20 +173,17 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 3 |
 | **Behandlung und Kontrolle** | Passwortvorgaben und Sicherheitsstandards einhalten |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
 
 | | |
 | --- | --- |
 | **Nummer** | Tec-02 |
-| **Beschreibung** | Flugzeuge können falsch eingetragen werden (werden bei Anschaffung nich t hinzugefügt/ Bei Abschaffung nicht entfernt)
- |
+| **Beschreibung** | Flugzeuge können falsch eingetragen werden (werden bei Anschaffung nicht hinzugefügt/ Bei Abschaffung nicht entfernt) |
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 3 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
+
+
 
 | | |
 | --- | --- |
@@ -194,9 +192,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 3 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
+
+
 
 | | |
 | --- | --- |
@@ -205,9 +203,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 2 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
+
+
 
 | | |
 | --- | --- |
@@ -216,9 +214,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 3 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
+
+
 
 | | |
 | --- | --- |
@@ -227,9 +225,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 2 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Flugleiter muss die Möglichkeit haben den Vorschalg abzulehnen |
+
+
 
 | | |
 | --- | --- |
@@ -238,9 +236,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 3 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Flugleiter muss manuell planen |
+
+
 
 | | |
 | --- | --- |
@@ -249,9 +247,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 3 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Flugleiter muss manuell planen |
+
+
 
 | | |
 | --- | --- |
@@ -260,9 +258,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 3 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Flugleiter muss die Piloten direkt informieren (über Telefon) |
+
+
 
 | | |
 | --- | --- |
@@ -271,9 +269,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 2 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
+
+
 
 | | |
 | --- | --- |
@@ -282,9 +280,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 1 |
 | **Resultierendes Risiko** | 1 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Die Urlaubwünsche müssen der Personalabteilung per E-Mail mitgeteilt werden |
+
+
 
 | | |
 | --- | --- |
@@ -293,9 +291,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 2 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Schichtplan wird von Personalabteilung geprüft und wird bei Bedarf abgeändert |
+
+
 
 | | |
 | --- | --- |
@@ -304,9 +302,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 1 |
 | **Resultierendes Risiko** | 1 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Schichtplan wird von Personalabteilung geprüft und wird bei Bedarf abgeändert |
+
+
 
 | | |
 | --- | --- |
@@ -315,9 +313,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 2 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 4 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Fluggäste müssen über andere wege (z.B. Lautsprecherdurchsagen) informiert werden |
+
+
 
 | | |
 | --- | --- |
@@ -326,20 +324,20 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 3 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Account des Nutzers wird gelöscht und Schaden durch den Admin behoben |
+
+
 
 | | |
 | --- | --- |
 | **Nummer** | Tec-16 |
 | **Beschreibung** | Arbeitszeiten werden falsch eingetragen |
-| **Wahrscheinlichkeit** | 1 |
+| **Wahrscheinlichkeit** | 2 |
 | **Auswirkung** | 1 |
-| **Resultierendes Risiko** | 1 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Resultierendes Risiko** | 2 |
+| **Behandlung und Kontrolle** | Die Personalabteilung muss die Möglichkeit haben dies zu korrigieren |
+
+
 
 | | |
 | --- | --- |
@@ -348,9 +346,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 2 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | 10 Minuten nach geplantem Start/Landezeitpunkt wird bei Nichtangabe der Informationen bei dem Piloten direkt nachgefragt |
+
+
 
 | | |
 | --- | --- |
@@ -359,9 +357,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 2 |
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 6 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Flugleiter hat die Möglichkeit die Start/Landezeitpunkte der Piloten einzusehen |
+
+
 
 | | |
 | --- | --- |
@@ -370,9 +368,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 1 |
 | **Resultierendes Risiko** | 1 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Kunde muss über Telefongespäch Buchung vornehmen |
+
+
 
 | | |
 | --- | --- |
@@ -381,9 +379,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 1 |
 | **Resultierendes Risiko** | 1 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Kunde muss sich neu Registrieren |
+
+
 
 | | |
 | --- | --- |
@@ -392,9 +390,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 2 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Admin wird benachrichtigt falls Flüge ungewöhnlich leer (2 Tage vor Abflug und 20% der Plätze sind gebucht) sind |
+
+
 
 | | |
 | --- | --- |
@@ -403,9 +401,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 2 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Bodenpersonal muss den Kuden helfen ihr Gepäck wiederzufinden |
+
+
 
 | | |
 | --- | --- |
@@ -414,9 +412,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 3 |
 | **Auswirkung** | 1 |
 | **Resultierendes Risiko** | 3 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Account wird bei Ausweißkontrolle am Flughafen gesperrt |
+
+
 
 | | |
 | --- | --- |
@@ -425,20 +423,20 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 1 |
 | **Resultierendes Risiko** | 1 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Kunde muss bei Flughafen anfragen ob diese die Daten direkt ändern können |
+
+
 
 | | |
 | --- | --- |
 | **Nummer** | Tec-25 |
-| **Beschreibung** | Buchung des Kunden sind nicht einsehbar |
+| **Beschreibung** | Buchungen des Kunden sind nicht einsehbar |
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 1 |
 | **Resultierendes Risiko** | 1 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Kunde kann beim Flughafenpersonal nachfragen |
+
+
 
 | | |
 | --- | --- |
@@ -447,9 +445,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 1 |
 | **Resultierendes Risiko** | 1 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Check-In wird offline am Flughafen durchgeführt |
+
+
 
 | | |
 | --- | --- |
@@ -458,9 +456,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 1 |
 | **Resultierendes Risiko** | 1 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Kunde muss alle Flüge selbständig durchsuchen |
+
+
 
 | | |
 | --- | --- |
@@ -469,9 +467,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 2 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Buchung muss direkt über den Flughafen getätigt werden |
+
+
 
 | | |
 | --- | --- |
@@ -480,9 +478,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 2 |
 | **Auswirkung** | 1 |
 | **Resultierendes Risiko** | 1 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Buchungen werden automatisch vom System storniert |
+
+
 
 | | |
 | --- | --- |
@@ -491,9 +489,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 1 |
 | **Resultierendes Risiko** | 1 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Kunde muss anderen PLatz annehmen |
+
+
 
 | | |
 | --- | --- |
@@ -502,9 +500,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 2 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 4 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Kann auf Nachfrage des Kunden ernuert versendet werden |
+
+
 
 | | |
 | --- | --- |
@@ -513,9 +511,9 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 2 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 4 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Check in muss am Flughafen durchgeführt werden |
+
+
 
 | | |
 | --- | --- |
@@ -524,6 +522,5 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 3 |
-| **Behandlung und Kontrolle** |  |
-| **Hinweise Status** |  |
-| **Termin/Nächster Schritt** |  |
+| **Behandlung und Kontrolle** | Erstellung des Tagesplans muss manuell angestoßen werden |
+
