@@ -3,7 +3,7 @@
 | Projektbezeichnung| BadenAir |
 | --- | --- |
 | **Projektverantwortlicher** | Niklas Studer |
-| **Verantwortlicher Storyboards ** | Alle |
+| **Verantwortlicher Storyboards** | Alle |
 | **Erstellt am** | 06.12.2019 |
 | **Zuletzt geändert** | 06.12.2019 |
 | **Bearbeitungszustand** | In Bearbeitung |
@@ -62,7 +62,7 @@
 
 ## Eintragung Start/Landung für Piloten
 **Autor:** Janes Heuberger
-![Storyboard: Eingabe der Start- und Landezeit eines Fluges für Piloten](storyboards/shart_landing.png "Start- und Landezeit eintragen")
+![Storyboard: Eingabe der Start- und Landezeit eines Fluges für Piloten](storyboards/start_landing.png "Start- und Landezeit eintragen")
 
 ## Anwesenheitsplanung
 
