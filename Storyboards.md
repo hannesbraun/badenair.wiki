@@ -1,0 +1,87 @@
+# Storyboards
+
+| Projektbezeichnung| BadenAir |
+| --- | --- |
+| **Projektverantwortlicher** | Niklas Studer |
+| **Verantwortlicher Storyboards ** | Alle |
+| **Erstellt am** | 06.12.2019 |
+| **Zuletzt geändert** | 06.12.2019 |
+| **Bearbeitungszustand** | In Bearbeitung |
+| **Dokumentbezeichnung** | Storyboards.md |
+
+## Historie der Dokumentversionen
+| Version | Datum | Autor | Änderungsgrund/Bemerkungen |
+| --- | --- | --- | --- |
+| 0.1 | 06.12.2019 | Hannes Braun | Initiale Erstellung |
+
+## Benutzerkonto
+
+### Registrieren
+
+### Login
+
+### Accounteinstellungen
+
+## Buchung
+
+### Flugsuche
+**Autor:** Hannes Braun
+![Storyboard: Flugsuche](storyboards/booking_search.png "Flugsuche")
+
+### Auswahl der Flüge
+
+### Passagierdaten eingeben
+**Autor:** Hannes Braun
+![Storyboard: Eingabe der Passagierdaten](storyboards/booking_passengers.png "Passagierdaten")
+
+### Buchung bestätigen
+
+### Buchung erfolgreich
+
+## Übersicht über gebuchte Flüge
+**Autor:** Hannes Braun
+![Storyboard: Übersicht über gebuchte Flüge für angemeldete Nutzer](storyboards/booked_flights.png "Gebuchte Flüge")
+
+## Check-In
+
+### Auswahl der einzucheckenden Passagiere
+**Autor:** Hannes Braun
+![Storyboard: Auswahl der Passagiere beim Check-In](storyboards/checkin_passengers.png "Einzucheckende Passagiere")
+
+### Check-In erfolgreich/Bordkarten ausdrucken
+**Autor:** Hannes Braun
+![Storyboard: Check-In erflogreich, Bordkarten ausdrucken](storyboards/checkin_success.png "Check-In erflogreich")
+
+## Gepäckstatus aktualisieren
+**Autor:** Hannes Braun
+![Storyboard: Aktualisieren der Daten für ein Gepäckstück für die Gepächverfolgung](storyboards/luggage_tracing_updater.png "Gepäckstatus aktualisieren")
+
+## Flugübersicht (Flugleiter)
+**Autor:** Jonas Kienzle, Jan Stürzel
+![Storyboard: Flugübersicht für den Flugleiter](storyboards/flight_control_main.png "Flugübersicht")
+
+## Eintragung Start/Landung für Piloten
+**Autor:** Janes Heuberger
+![Storyboard: Eingabe der Start- und Landezeit eines Fluges für Piloten](storyboards/shart_landing.png "Start- und Landezeit eintragen")
+
+## Anwesenheitsplanung
+
+### Stempeluhr
+**Autor:** Denis Block
+![Storyboard: Stempeluhr](storyboards/time_clock.png "Stempeluhr")
+
+### Schichtplan
+**Autor:** Janes Heuberger
+![Storyboard: Schichtplan](storyboards/shift_plan.png "Schichtplan")
+
+### Bereitschaftsdienstplan
+**Autor:** Denis Block
+![Storyboard: Bereitschaftsdienstplan](storyboards/on_call_duty.png "Bereitschaftsdienstplan")
+
+### Urlaubsplanung
+**Autor:** Denis Block
+![Storyboard: Urlaubsplanung](storyboards/holiday_plan.png "Urlaubsplanung")
+
+## Wartungsergebnisse eintragen (Techniker)
+**Autor:** Janes Heuberger
+![Storyboard: Wartungsergebnisse der Flugzeugwartung eintragen](storyboards/maintenance_result.png "Wartungsergebnisse")
