@@ -29,7 +29,7 @@
 ![Storyboard: Flugsuche](storyboards/booking_search.png "Flugsuche")
 
 ### Auswahl der Flüge
-
+**Autor:** Niklas Studer
 ![Storyboard: Flugauswahl](storyboards/Flugauswahl.png "Flugauswahl")
 
 ### Passagierdaten eingeben
