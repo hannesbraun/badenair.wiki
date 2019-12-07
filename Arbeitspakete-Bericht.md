@@ -68,14 +68,23 @@ sind für das Projekt
 
 <br>
 
+**Datum:** 02.12.2019 19:00-20:30 Uhr
+
+**Anwesenheit:** NS, JM, FS, HB, DB, JH, JK
+
+**Thema:** Weiter arbeiten an den Storyboards für die Kundenoberfläche
+
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
 |------|-------|----------|------------|---------|
 | BA-3 | Lastenheft | FS, JM | 27.10.19: 20%<br> 03.11.19: 50%<br> 10.11.19: 60%<br> 17.11.19: 90% | Anmerkungen verbessert |
 | BA-4 | Glossar | FS, JM | 27.10.19: 10%<br> 03.10.19: 70%<br> 17.11.19: 90% | Anmerkungen verbessert |
-| BA-6 | Risikoanalyse | JS, JK | 27.10.19: 70%<br> 17.11.19: 80%  | Anmerkungen verbessert | 
-| BA-8.1 | Storyboard Kunde | Alle | 10.11.19: 20% | Erster Entwurf |
+| BA-6 | Risikoanalyse | JS, JK | 27.10.19: 70%<br> 17.11.19: 80%  | Anmerkungen verbessert |
+| BA-8 | Storyboard Dokument | HB, Alle | 08.12.19: 50% | Zusammenführen der Einzelnen Storyboards |
+| BA-8.1 | Storyboard Kunde | Alle | 10.11.19: 20%<br> 08.12.19: 60% | - |
 | BA-8.3 | Storyboard Urlaubsplanung, Bereitschaftsdienst, Anwesenheit | DB | 17.11.19: 60% | Erster Entwurf |
 | BA-8.4 | Storyboard Schichtplanung, Wartungsergebnis, Start/Landung | JH | 17.11.19: 50% | Erster Entwurf |
 | BA-8.5 | Storyboard Flugplanung | JS, JK | 24.11.19: 40% | - |
@@ -88,8 +97,8 @@ sind für das Projekt
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
 |------|-------|----------|------------|---------|
-| BA-1 | Project Charter | Alle | 27.10.19: 100% | - | 
+| BA-1 | Project Charter | Alle | 27.10.19: 100% | - |
 | BA-2 | Usecase Diagramm | HB | 27.10.19: 100% | - |
-| BA-7 | Einrichtung Github | HB | 27.10.19: 100% | - | 
+| BA-7 | Einrichtung Github | HB | 27.10.19: 100% | - |
 | BA-5.1 | Projektplan Baseline Analyse | NS | 27.10.19: 50%<br> 03.10.19: 100% | - |
 | BA-8.2 | Storyboard Check-In | HB | 17.11.19: 60%<br> 01.12.19: 100%| Kommentare hinzugefügt |
