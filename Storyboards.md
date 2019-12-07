@@ -30,6 +30,8 @@
 
 ### Auswahl der Flüge
 
+![Storyboard: Flugauswahl](storyboards/Flugauswahl.png "Flugauswahl")
+
 ### Passagierdaten eingeben
 **Autor:** Hannes Braun
 ![Storyboard: Eingabe der Passagierdaten](storyboards/booking_passengers.png "Passagierdaten")
