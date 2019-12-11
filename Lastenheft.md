@@ -75,7 +75,7 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 | FA2.2.1   | Anhand eines Algorithmus' wird basierend auf der Reichweite und Verfügbarkeit eines Flugzeuges ermittelt, welcher Flughafen von welchem Flugzeug angeflogen wird, sofern der Flugplan nicht mehr eingehalten werden kann.                                   |
 | FA2.2.2   | Die Flüge sollen bis zu 12 Monate im Voraus geplant werden: Tagesdatum + 12 Monate                                                                                                                  |
 | FA2.3     | Sollte eine Ausnahmesituation bestehen (Flughafen ist nicht erreichbar; eine Route kann durch beispielsweise einen Sturm nicht geflogen werden; Flugzeug ist kaputt; Personal fehlt) werden von dem Algorithmus Alternativen angeboten. Diese Alternativen sind: den Flug ausfallen lassen; eine Verspätung akzeptieren; Flug mit einem Reserveflugzeug durchführen; Personal im Bereitschaftsdienst einsetzen.                                                                                                                                     |
-| FA2.4     | Um Engpässe zu vermeiden, muss der Flugleiter nach Empfehlungen des Systems in Echtzeit Maßnahmen ergreifen können. Die möglichen Aktionen, um solche Engpässe zu vermeiden sind unter FA2.3 aufgeführt. |
+| FA2.4     | Um Engpässe zu vermeiden, muss der Flugleiter nach Empfehlungen des Systems in Echtzeit Maßnahmen ergreifen können. Die möglichen Aktionen, um solche Engpässe zu vermeiden sind unter FA2.3 aufgeführt. 
 |
 | FA2.5     | Sollte ein Flug ausfallen sperrt das System automatisch neue Buchungen.
 |
