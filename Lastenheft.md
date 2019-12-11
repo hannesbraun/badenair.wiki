@@ -87,8 +87,7 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 | FA4.1     | Flugpreis wird zweidimensional gestaltet: Nachfrage und Zeit regeln den Preis                                                                                                                       |
 | FA4.1.1   | Leeres Flugzeug bei Buchung -\> niedriger Preis.                                                                                                                                                    |
 | FA4.1.2   | Hohe Flugbesetzung bei Buchung -\> hoher Preis                                                                                                                                                      |
-| FA4.1.3   | Der Buchungspreis wird also um folgenden Faktor erweitert: (1 + 0.5 * (1 - exp(-3 * Anzahl Buchungen / Mögliche Buchungen))).
-|
+| FA4.1.3   | Der Buchungspreis wird also um folgenden Faktor erweitert: (1 + 0.5 * (1 - exp(-3 * Anzahl Buchungen / Mögliche Buchungen))).|
 | FA4.1.4   | Abflugtermin in ferner Zukunft -\> niedriger Preis                                                                                                                    |
 | FA4.1.5   | Abflugtermin in naher Zukunft  -\> hoher Preis                                                                                                                         |
 | FA4.1.6   | Der Buchungspreis wird also um folgenden Faktor erweitert: (1 + 0.5 * (1 - exp(-3 * t / T))). Hierbei ist T ein Zeitraum von einer Woche und t der Zeitraum von einer Woche vor dem Flug bis zur aktuellen Zeit. Wenn t vor T liegt soll der Faktor 1 sein.|
