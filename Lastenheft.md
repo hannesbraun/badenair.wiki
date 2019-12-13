@@ -21,6 +21,7 @@ Lastenheft
 | 1.0     | 17.11.2019 | Julia Merettig, Friedrich Schmidt | Erste Version                                              |
 | 1.1     | 26.11.2019 | Friedrich Schmidt                 | NA4.1, NA4.2, FA6.3.7, FA6.4.5.3 und FA6.4.5.5 hinzugefügt |
 | 1.2     | 26.11.2019 | Julia Merettig                 | Korrekturen nach Discordgespräch |
+| 1.3     | 13.12.2019 | Jonas Kienzle                  | genauere Formulierungen bei einigen Punkten eingefügt         |
 
 
 ### 1. Einführung
