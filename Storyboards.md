@@ -13,6 +13,11 @@
 | Version | Datum | Autor | Änderungsgrund/Bemerkungen |
 | --- | --- | --- | --- |
 | 0.1 | 06.12.2019 | Hannes Braun | Initiale Erstellung |
+| 0.2 | 14.12.2019 | Hannes Braun | Sitemap für Kundenansicht (erstellt von Julia Merettig) hinzugefügt |
+
+## Sitemap (Kundenansicht)
+**Autor:** Julia Merettig
+![Sitemap: Kunden](customer_sitemap.png "Sitemap")
 
 ## Benutzerkonto
 
