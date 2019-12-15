@@ -14,6 +14,7 @@
 | --- | --- | --- | --- |
 | 0.1 | 06.12.2019 | Hannes Braun | Initiale Erstellung |
 | 0.2 | 14.12.2019 | Hannes Braun | Sitemap für Kundenansicht (erstellt von Julia Merettig) hinzugefügt |
+| 0.3 | 15.12.2019 | Hannes Braun | Storyboards von Friedrich Schmidt hinzugefügt |
 
 ## Sitemap (Kundenansicht)
 **Autor:** Julia Merettig
@@ -21,11 +22,19 @@
 
 ## Benutzerkonto
 
-### Registrieren
+### Registrierung
+**Autor:** Friedrich Schmidt
+![Storyboard: Registrierung](storyboards/registration.png "Registrierung")
 
 ### Login
 
 ### Accounteinstellungen
+**Autor:** Friedrich Schmidt
+![Storyboard: Accounteinstellungen](storyboards/account_settings.png "Accouneinstellungen")
+
+### Passwort ändern
+**Autor:** Friedrich Schmidt
+![Storyboard: Passwort ändern](storyboards/password.png "Passwort ändern")
 
 ## Buchung
 
