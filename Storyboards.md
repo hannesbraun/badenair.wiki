@@ -24,16 +24,19 @@
 
 ### Registrierung
 **Autor:** Friedrich Schmidt
+
 ![Storyboard: Registrierung](storyboards/registration.png "Registrierung")
 
 ### Login
 
 ### Accounteinstellungen
 **Autor:** Friedrich Schmidt
+
 ![Storyboard: Accounteinstellungen](storyboards/account_settings.png "Accouneinstellungen")
 
 ### Passwort ändern
 **Autor:** Friedrich Schmidt
+
 ![Storyboard: Passwort ändern](storyboards/password.png "Passwort ändern")
 
 ## Buchung
