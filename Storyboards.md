@@ -15,6 +15,7 @@
 | 0.1 | 06.12.2019 | Hannes Braun | Initiale Erstellung |
 | 0.2 | 14.12.2019 | Hannes Braun | Sitemap für Kundenansicht (erstellt von Julia Merettig) hinzugefügt |
 | 0.3 | 15.12.2019 | Hannes Braun | Storyboards von Friedrich Schmidt hinzugefügt |
+| 0.4 | 16.12.2019 | Hannes Braun | Flugsuche aktualisiert |
 
 ## Sitemap (Kundenansicht)
 **Autor:** Julia Merettig
