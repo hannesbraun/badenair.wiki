@@ -43,7 +43,7 @@
 ## Buchung
 
 ### Flugsuche
-**Autor:** Hannes Braun
+**Autor:** Hannes Braun, Julia Merettig
 ![Storyboard: Flugsuche](storyboards/booking_search.png "Flugsuche")
 
 ### Auswahl der Flüge
