@@ -16,6 +16,7 @@
 | 0.2 | 14.12.2019 | Hannes Braun | Sitemap für Kundenansicht (erstellt von Julia Merettig) hinzugefügt |
 | 0.3 | 15.12.2019 | Hannes Braun | Storyboards von Friedrich Schmidt hinzugefügt |
 | 0.4 | 16.12.2019 | Hannes Braun | Flugsuche aktualisiert |
+| 0.5 | 17.12.2019 | Julia Merettig | Kommentierte Storyboards hinzugefügt |
 
 ## Sitemap (Kundenansicht)
 **Autor:** Julia Merettig
@@ -24,7 +25,7 @@
 ## Benutzerkonto
 
 ### Registrierung
-**Autor:** Friedrich Schmidt
+**Autor:** Friedrich Schmidt, Julia Merettig
 
 ![Storyboard: Registrierung](storyboards/registration.png "Registrierung")
 
