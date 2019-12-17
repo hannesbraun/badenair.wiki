@@ -6,7 +6,7 @@ Lastenheft
 | **Projektverantwortlicher**     | Niklas Studer                     |
 | **Verantwortlicher Lastenheft** | Julia Merettig, Friedrich Schmidt |
 | **Erstellt am**                 | 24.10.2019                        |
-| **Zuletzt geändert**            | 26.11.2019                        |
+| **Zuletzt geändert**            | 13.12.2019                        |
 | **Bearbeitungszustand**         | In Bearbeitung                    |
 | **Dokumentbezeichnung**         | Lastenheft.md                     |
 
