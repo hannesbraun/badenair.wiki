@@ -5,7 +5,7 @@
 | **Projektverantwortlicher** | Niklas Studer |
 | **Verantwortlicher Storyboards** | Alle |
 | **Erstellt am** | 06.12.2019 |
-| **Zuletzt geändert** | 06.12.2019 |
+| **Zuletzt geändert** | 17.12.2019 |
 | **Bearbeitungszustand** | In Bearbeitung |
 | **Dokumentbezeichnung** | Storyboards.md |
 
@@ -31,12 +31,12 @@
 ### Login
 
 ### Accounteinstellungen
-**Autor:** Friedrich Schmidt
+**Autor:** Friedrich Schmidt, Julia Merettig
 
 ![Storyboard: Accounteinstellungen](storyboards/account_settings.png "Accouneinstellungen")
 
 ### Passwort ändern
-**Autor:** Friedrich Schmidt
+**Autor:** Friedrich Schmidt, Julia Merettig
 
 ![Storyboard: Passwort ändern](storyboards/password.png "Passwort ändern")
 
@@ -99,7 +99,7 @@
 ![Storyboard: Bereitschaftsdienstplan](storyboards/on_call_duty.png "Bereitschaftsdienstplan")
 
 ### Urlaubsplanung
-**Autor:** Denis Block
+**Autor:** Denis Block, Julia Merettig
 ![Storyboard: Urlaubsplanung](storyboards/holiday_plan.png "Urlaubsplanung")
 
 ## Wartungsergebnisse eintragen (Techniker)
