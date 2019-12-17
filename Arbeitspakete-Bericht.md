@@ -76,6 +76,14 @@ sind für das Projekt
 
 <br>
 
+**Datum:** 09.12.2019 19:00-20:00 Uhr
+
+**Anwesenheit:** JK, JS, JM, HB
+
+**Thema:** Besprechnung Lastenheft, Storyboards
+
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
