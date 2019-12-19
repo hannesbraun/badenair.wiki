@@ -5,7 +5,7 @@
 | **Projektverantwortlicher** | Niklas Studer |
 | **Verantwortlicher Storyboards** | Alle |
 | **Erstellt am** | 06.12.2019 |
-| **Zuletzt geändert** | 17.12.2019 |
+| **Zuletzt geändert** | 19.12.2019 |
 | **Bearbeitungszustand** | In Bearbeitung |
 | **Dokumentbezeichnung** | Storyboards.md |
 
@@ -17,6 +17,7 @@
 | 0.3 | 15.12.2019 | Hannes Braun | Storyboards von Friedrich Schmidt hinzugefügt |
 | 0.4 | 16.12.2019 | Hannes Braun | Flugsuche aktualisiert |
 | 0.5 | 17.12.2019 | Julia Merettig | Kommentierte Storyboards hinzugefügt |
+| 0.6 | 19.12.2019 | Julia Merettig | Kommentiertes Storyboard hinzugefügt |
 
 ## Sitemap (Kundenansicht)
 **Autor:** Julia Merettig
@@ -52,7 +53,7 @@
 ![Storyboard: Flugauswahl](storyboards/Flugauswahl.png "Flugauswahl")
 
 ### Passagierdaten eingeben
-**Autor:** Hannes Braun
+**Autor:** Hannes Braun, Julia Merettig
 ![Storyboard: Eingabe der Passagierdaten](storyboards/booking_passengers.png "Passagierdaten")
 
 ### Buchung bestätigen
