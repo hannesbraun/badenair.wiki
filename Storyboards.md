@@ -17,7 +17,7 @@
 | 0.3 | 15.12.2019 | Hannes Braun | Storyboards von Friedrich Schmidt hinzugefügt |
 | 0.4 | 16.12.2019 | Hannes Braun | Flugsuche aktualisiert |
 | 0.5 | 17.12.2019 | Julia Merettig | Kommentierte Storyboards hinzugefügt |
-| 0.6 | 19.12.2019 | Julia Merettig | Kommentiertes Storyboard hinzugefügt |
+| 0.6 | 19.12.2019 | Julia Merettig | Kommentierte Storyboards hinzugefügt |
 
 ## Sitemap (Kundenansicht)
 **Autor:** Julia Merettig
@@ -97,7 +97,7 @@
 ![Storyboard: Schichtplan](storyboards/shift_plan.png "Schichtplan")
 
 ### Bereitschaftsdienstplan
-**Autor:** Denis Block
+**Autor:** Denis Block, Julia Merettig
 ![Storyboard: Bereitschaftsdienstplan](storyboards/on_call_duty.png "Bereitschaftsdienstplan")
 
 ### Urlaubsplanung
