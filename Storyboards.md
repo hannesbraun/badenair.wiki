@@ -5,7 +5,7 @@
 | **Projektverantwortlicher** | Niklas Studer |
 | **Verantwortlicher Storyboards** | Alle |
 | **Erstellt am** | 06.12.2019 |
-| **Zuletzt geändert** | 19.12.2019 |
+| **Zuletzt geändert** | 20.12.2019 |
 | **Bearbeitungszustand** | In Bearbeitung |
 | **Dokumentbezeichnung** | Storyboards.md |
 
