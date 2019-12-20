@@ -33,7 +33,7 @@
 
 ### Login
 **Autor:** Hannes Braun
-![Storyboard: Login](storyboard/login.png "Login")
+![Storyboard: Login](storyboards/login.png "Login")
 
 ### Accounteinstellungen
 **Autor:** Friedrich Schmidt, Julia Merettig
