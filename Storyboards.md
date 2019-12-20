@@ -18,6 +18,7 @@
 | 0.4 | 16.12.2019 | Hannes Braun | Flugsuche aktualisiert |
 | 0.5 | 17.12.2019 | Julia Merettig | Kommentierte Storyboards hinzugefügt |
 | 0.6 | 19.12.2019 | Julia Merettig | Kommentierte Storyboards hinzugefügt |
+| 0.7 | 20.12.2019 | Hannes Braun | Login hinzugefügt |
 
 ## Sitemap (Kundenansicht)
 **Autor:** Julia Merettig
@@ -31,6 +32,8 @@
 ![Storyboard: Registrierung](storyboards/registration.png "Registrierung")
 
 ### Login
+**Autor:** Hannes Braun
+![Storyboard: Login](storyboard/login.png "Login")
 
 ### Accounteinstellungen
 **Autor:** Friedrich Schmidt, Julia Merettig
