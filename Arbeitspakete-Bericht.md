@@ -115,8 +115,10 @@ sind für das Projekt
 | BA-8.2 | Storyboard Check-In | HB | 17.11.19: 60%<br> 01.12.19: 100%| Kommentare hinzugefügt |
 | BA-3 | Lastenheft | FS, JM | 27.10.19: 20%<br> 03.11.19: 50%<br> 10.11.19: 60%<br> 17.11.19: 90%<br> 22.12.19: 100% | - |
 | BA-4 | Glossar | FS, JM | 27.10.19: 10%<br> 03.10.19: 70%<br> 17.11.19: 90%<br> 22.12.19: 100% | - |
-| BA-6 | Risikoanalyse | JS, JK | 27.10.19: 70%<br> 17.11.19: 80%<b> 22.12.19: 100% | - |
+| BA-6 | Risikoanalyse | JS, JK | 27.10.19: 70%<br> 17.11.19: 80%<br> 22.12.19: 100% | - |
 | BA-10 | Akzeptanztests | JH, DB | 08.12.19: 30%<br> 15.12.19: 70%<br> 22.12.19: 100% | - |
 | BA-8.3 | Storyboard Urlaubsplanung, Bereitschaftsdienst, Anwesenheit | DB, JM | 17.11.19: 60%<br> 22.12.19: 100% | - |
 | BA-8.4 | Storyboard Schichtplanung, Wartungsergebnis, Start/Landung | JH | 17.11.19: 50%<br> 22.12.19: 100% | - |
 | BA-8.6 | Storyboard Registrierung, Accounteinstellungen, Password ändern | FS, JM | 15.12.19: 50%<br> 22.12.19: 100% | - |
+| BA-8.7 | Storyboard Login | HB | 22.12.19: 100% | - |
+| BA-8.8 | Storyboard Sitemap (Kundenansicht) | JM | 22.12.19: 100% | - |
