@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 15.12.2019
+**Datum:** 22.12.2019
 
 **Status:** 
 * **Rot:** Kritisch
@@ -84,16 +84,21 @@ sind für das Projekt
 
 <br>
 
+**Datum:** 17.12.2019 19:30-20:30 Uhr
+
+**Anwesenheit:** NS, JK, JS, HB, DB, JH, JM, FS + EN
+
+**Thema:** Abnahme Lastenheft, Risikoanalyse, Akzeptanztests. Besprechung Storyboards.
+
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
 |------|-------|----------|------------|---------|
 | BA-8 | Storyboard Dokument | HB, Alle | 08.12.19: 50%<br> 15.12.19: 60% | einzelne Storyboards hinzugefügt |
 | BA-8.1 | Storyboard Kunde | Alle | 10.11.19: 20%<br> 08.12.19: 60% | - |
-| BA-8.3 | Storyboard Urlaubsplanung, Bereitschaftsdienst, Anwesenheit | DB | 17.11.19: 60% | Erster Entwurf |
-| BA-8.4 | Storyboard Schichtplanung, Wartungsergebnis, Start/Landung | JH | 17.11.19: 50% | Erster Entwurf |
 | BA-8.5 | Storyboard Flugplanung | JS, JK | 24.11.19: 40% | - |
-| BA-8.6 | Storyboard Registrierung, Accounteinstellungen, Password ändern | FS | 15.12.19: 50% | Erster Entwurf |
 | BA-5 | Projektplan | NS | 27.10.19: 20%<br> 03.11.19: 40%<br> 17.11.19: 50%<br> 01.12.19: 60% | Anpassung an Ist Zustand |
 | BA-9 | Pflichtenheft | NS, HB | 24.11.19: 7,5% | Erster Entwurf |
 
@@ -105,10 +110,13 @@ sind für das Projekt
 |------|-------|----------|------------|---------|
 | BA-1 | Project Charter | Alle | 27.10.19: 100% | - |
 | BA-2 | Usecase Diagramm | HB | 27.10.19: 100% | - |
-| BA-7 | Einrichtung Github | HB | 27.10.19: 100% | - |
+| BA-7 | Einrichtung Github | HB | 27.10.19: 100% | - |Erster Entwurf
 | BA-5.1 | Projektplan Baseline Analyse | NS | 27.10.19: 50%<br> 03.10.19: 100% | - |
 | BA-8.2 | Storyboard Check-In | HB | 17.11.19: 60%<br> 01.12.19: 100%| Kommentare hinzugefügt |
 | BA-3 | Lastenheft | FS, JM | 27.10.19: 20%<br> 03.11.19: 50%<br> 10.11.19: 60%<br> 17.11.19: 90%<br> 22.12.19: 100% | - |
 | BA-4 | Glossar | FS, JM | 27.10.19: 10%<br> 03.10.19: 70%<br> 17.11.19: 90%<br> 22.12.19: 100% | - |
 | BA-6 | Risikoanalyse | JS, JK | 27.10.19: 70%<br> 17.11.19: 80%<b> 22.12.19: 100% | - |
 | BA-10 | Akzeptanztests | JH, DB | 08.12.19: 30%<br> 15.12.19: 70%<br> 22.12.19: 100% | - |
+| BA-8.3 | Storyboard Urlaubsplanung, Bereitschaftsdienst, Anwesenheit | DB, JM | 17.11.19: 60%<br> 22.12.19: 100% | - |
+| BA-8.4 | Storyboard Schichtplanung, Wartungsergebnis, Start/Landung | JH | 17.11.19: 50%<br> 22.12.19: 100% | - |
+| BA-8.6 | Storyboard Registrierung, Accounteinstellungen, Password ändern | FS, JM | 15.12.19: 50%<br> 22.12.19: 100% | - |
