@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 22.12.2019
+**Datum:** 29.12.2019
 
 **Status:** 
 * **Rot:** Kritisch
@@ -122,3 +122,4 @@ sind für das Projekt
 | BA-8.6 | Storyboard Registrierung, Accounteinstellungen, Password ändern | FS, JM | 15.12.19: 50%<br> 22.12.19: 100% | - |
 | BA-8.7 | Storyboard Login | HB | 22.12.19: 100% | - |
 | BA-8.8 | Storyboard Sitemap (Kundenansicht) | JM | 22.12.19: 100% | - |
+| BA-11.1 | GUI Prototype Projekt aufsetzen | NS | 29.12.19: 100% | - |
