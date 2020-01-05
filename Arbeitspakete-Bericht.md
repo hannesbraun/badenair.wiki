@@ -92,6 +92,14 @@ sind für das Projekt
 
 <br>
 
+**Datum:** 05.01.2020 18:30-29:30 Uhr
+
+**Anwesenheit:** NS,
+
+**Thema:** 
+
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
@@ -101,6 +109,7 @@ sind für das Projekt
 | BA-8.5 | Storyboard Flugplanung | JS, JK | 24.11.19: 40% | - |
 | BA-5 | Projektplan | NS | 27.10.19: 20%<br> 03.11.19: 40%<br> 17.11.19: 50%<br> 01.12.19: 60% | Anpassung an Ist Zustand |
 | BA-9 | Pflichtenheft | NS, HB | 24.11.19: 7,5% | Erster Entwurf |
+| BA-11 | GUI Prototype | NS | 05.01.20: 10% | - |
 
 <br>
 
@@ -123,3 +132,5 @@ sind für das Projekt
 | BA-8.7 | Storyboard Login | HB | 22.12.19: 100% | - |
 | BA-8.8 | Storyboard Sitemap (Kundenansicht) | JM | 22.12.19: 100% | - |
 | BA-11.1 | GUI Prototype Projekt aufsetzen | NS | 29.12.19: 100% | - |
+| BA-11.2 | GUI Prototype Navigation Kunden Website | NS | 05.01.20: 100% | - |
+| BA-11.4 | GUI Prototype Flugsuche | NS | 05.01.20: 100% | - |
