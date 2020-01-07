@@ -31,19 +31,19 @@
 | FA2.4 | ? |
 | FA3.1 | ? |
 | FA3.2 | ? |
-| FA4.1 | Die Flugpreise werden dynamisch durch eine Formel berechnent, in Abhänigkeit zur Nachfrage des Fluges und der verbleibenden Zeit bis zum Flugstart |
-| FA4.1.1 | Bei niedriger Flugbesetztung ist der Preis geringer als bei einer hohen Flugbesetztung |
-| FA4.1.2 | Der Buchungs Preis in Abhängigkeit zur Nachfrage wird durch folgende Formel berechnet:<br>(1 + 0.5 * (1 - exp(-3 * Anzahl Buchungen / Mögliche Buchungen)))|
-| FA4.1.3 | Liegt der Abflug Termin in ferner Zukumpft ist der Preis niedriger. Der Preis steigt an bis zum Abflugtermin |
-| FA4.1.4 | Der Buchungs Preis in Abhänigkeit zur Zeit wird durch folgende Formel berechnet:<br>(1 + 0.5 * (1 - exp(-3 * t / T)))<br>T stellt den Zeitraum von einer Woche da und t der Zeitraum von einer Woche vor dem Flug bis zur aktuellen Zeit. Sollte t vor T liegen ist der Faktor 1 |
-| FA4.2 | Es werden Promotions-Programme auf der eigegenen Website angezeigt für eigene Flüge |
+| FA4.1 | Die Flugpreise werden dynamisch durch eine Formel berechnet, in Abhängigkeit zur Nachfrage des Fluges und der verbleibenden Zeit bis zum Flugstart |
+| FA4.1.1 | Bei niedriger Flugbesetzung ist der Preis geringer als bei einer hohen Flugbesetzung |
+| FA4.1.2 | Der Buchungspreis in Abhängigkeit zur Nachfrage wird durch folgende Formel berechnet:<br>(1 + 0.5 * (1 - exp(-3 * Anzahl Buchungen / Mögliche Buchungen)))|
+| FA4.1.3 | Liegt der Abflug Termin in ferner Zukumft ist der Preis niedriger. Der Preis steigt an bis zum Abflugtermin |
+| FA4.1.4 | Der Buchungspreis in Abhängigkeit zurzeit wird durch folgende Formel berechnet:<br>(1 + 0.5 * (1 - exp(-3 * t / T)))<br>T stellt den Zeitraum von einer Woche da und t der Zeitraum von einer Woche vor dem Flug bis zur aktuellen Zeit. Sollte t vor T liegen ist der Faktor 1 |
+| FA4.2 | Es werden Promotions-Programme auf der eigenen Website angezeigt für eigene Flüge |
 | FA5.1 | Bei Flugänderungen werden dei Fluggäse per E-Mail benachrichtigt |
 | FA5.2 | Die Benachrichtigung erfolgt automatisch durch das System sollte sich der gebuchte Flug verzögern |
 | FA6.1 | Kunde und Personal loggen sich auf der gleichen Website ein, die Logins sind allerdings getrennt durch verschiedene Subdomains. |
 | FA6.2 | Personal und Kunden haben eine getrennte Weboberfäche. Das Personal hat auf die jeweiligen Benutzergruppen angepasste Oberflächen. Der weitere Aufbau der Website wird in den Storyboards beschrieben |
 | FA6.3.1 | Das Personal kann den Urlaub verwalten, die Arbeitspläne und Schichtpläne einsehen |
 | FA6.3.2.1 | Das Personal kann in der Weboberfläche Urlaub anfordern und einsehn wie viel Urlaub dem Mitarbeiter noch zur Verfügung steht, sowie die schon eingetragenen Urlaubstage |
-| FA6.3.2.2 | Der Beutzer kann das Start- und Enddatum seines Urlaubs eintragen um Urlaub anzufordern |
+| FA6.3.2.2 | Der Benutzer kann das Start- und Enddatum seines Urlaubs eintragen, um Urlaub anzufordern |
 | FA6.3.2.3 | Sollte der Urlaubswusch an einem bestimmten Tag nicht möglich sein, benachrichtigt das System den Benutzer und es wird kein Eintrag erstellt |
 | FA6.3. | Zur Zeiterfassung wird von dem Mitarbeiter die Start und Endzeit der Schicht eingetragen |
 | FA6.3.4 | Das Personal kann über die Weboberfläche die Schichtplän für die aktuelle Woche einsehen |
@@ -51,32 +51,32 @@
 | FA6.3.6 | Die Piloten können die Startzeit und die Landezeit eintragen |
 | FA6.3.7 | Die Piloten könne die geschätzte Verzögerung ihres Fluges in (HH:MM) eintragen |
 | FA6.3.8.1 | Der Flugleiter verfügt über den aktuellen Flugplan und kann bei Problemen in Echtzeit reagieren | 
-| FA6.3.8.2 | Der Flugplan enthält alle vorhandenen flugzeige und den aktuell Status dieser, sowie die Start und Landezeiten der Flüge an diesem Tag |
+| FA6.3.8.2 | Der Flugplan enthält alle vorhandenen Flugzeuge und den aktuell Status dieser, sowie die Start- und Landezeiten der Flüge an diesem Tag |
 | FA6.4.1 | Kunden können sich registrieren, Flüge suchen, buchen, den Check-In tätigen und sehen, ob das Gepäck unterwegs ist oder an welchem Flughafen es sich befindet |
-| FA6.4.2.1 | Ein kunde kann sich über das Registrierungsformular Einen Account anlegen. Das Formular muss den Name, Geburtsdatum, Anschrift, Zahlungsinformationen und Anmeldedaten enthalten |
+| FA6.4.2.1 | Ein Kunde kann sich über das Registrierungsformular Einen Account anlegen. Das Formular muss den Namen, Geburtsdatum, Anschrift, Zahlungsinformationen und Anmeldedaten enthalten |
 | FA6.4.2.2 | Kunden unter 18 Jahren können sich nicht im Kundenportal registrieren. Die Überprüfung erfolgt durch das Geburtsdatum. |
-| FA6.4.3.1 | Ein eingeloggter Kunde kann seine Persönlichen Daten einsehen und ändern |
+| FA6.4.3.1 | Ein eingeloggter Kunde kann seine persönlichen Daten einsehen und ändern |
 | FA6.4.3.2 | Ein eingeloggter Kunde kann seine getätigten Überweisungen im Kundeportal einsehen |
 | FA6.4.3.4 | Der Check-In ist direkt über das Kundenportal möglich | 
 | FA6.4.3.5 | Der Kunde kann sein Gepäck über das Kundenportal verfolgen |
 | FA6.4.4.1 | Auf der Startseite kann ein Kunde nach Flügen suchen | 
-| FA6.4.4.2 | Der Kunde kann bei der Flugsuche zwischen Hin- und Rückflug und nur Hinflug  auswählen, sowie das Hinreise und Abreise Datum angeben |  
+| FA6.4.4.2 | Der Kunde kann bei der Flugsuche zwischen Hin- und Rückflug und nur Hinflug  auswählen, sowie das Hinreise- und Abreise Datum angeben |  
 | FA6.4.4.3 | Der Kunde kann aus den angezeigten ergebnis den Hin und Rückflug auswählen. Dannach wir er zu Buchung weitergeleitet |
 | FA6.4.5.1 | Die Kunden können die angebotenen Flüge buchen |
 | FA6.4.5.2 | Eine Flugbuchung ist bis 45 Minuten vor dem Abflug möglich |
 | FA6.4.5.3 | Bei der Buchung kann der Kunde auswählen, ob man am Fenster, am Mittelgang oder zwischen Fenster und Mittelgang sitzen möchte. Daraufhin wird dem Kunden automatisch ein passender Sitzplatz nach Möglichkeit zugewiesen. |
-| FA6.4.5.4 | Die Buchung soll für einen eingeloggten Benutzer inerhalb von 3 Schritten möglich sein |
+| FA6.4.5.4 | Die Buchung soll für einen eingeloggten Benutzer innerhalb von 3 Schritten möglich sein |
 | FA6.4.5.5 | Nach der Buchung wird dem Kunden automatisch eine Rechnung per Mail zugestellt. |
 | FA6.4.6.1 | Der Check-In soll in 3 Schritten möglich sein |
 | FA6.4.6.2 | Der Check-In ist bis zu 30 Minuten vor dem Abflug möglich |
 | FA6.4.6.3 | Beim Check-In kann für jeden Flug ausgewählt werden, welcher Passagier eingecheckt wird. (Hin- und Rückflug wird einzeln aufgelistet) |
 | FA6.4.6.4 | Jeder Passagier erhält nach dem Check-In pro Flug eine Bordkarte |
-| FA6.4.7 | Der Kunde kann nach Antritt des Fluges sein Gepäck online über das Kundenportal verfolgen. Es werden der aktuele Standort des Gepäcks angezeigt |
-| FA7.1 | Jeden Mogen um 4:00 Uhr wird eine Tagesstatistik des Vortags erstellt und ein Plan für den aktuellen Tag |
-| FA7.2 | Die Tagesstatistik enthält die Auslastung, Verfügbarkeit und Rentabilität des Beriebes |
-| FA7.3 | Der Tagesplan enthält die Ansich des Flugleiters, also alle Flugzeuge und die Abflug und Landezeiten der Flugzeuge |
+| FA6.4.7 | Der Kunde kann nach Antritt des Fluges sein Gepäck online über das Kundenportal verfolgen. Es werden der aktuelle Standort des Gepäcks angezeigt |
+| FA7.1 | Jeden Morgen um 4:00 Uhr wird eine Tagesstatistik des Vortags erstellt und ein Plan für den aktuellen Tag |
+| FA7.2 | Die Tagesstatistik enthält die Auslastung, Verfügbarkeit und Rentabilität des Betriebes |
+| FA7.3 | Der Tagesplan enthält die Ansicht des Flugleiters, also alle Flugzeuge und die Abflug und Landezeiten der Flugzeuge |
 | FA8 | Die Simulation soll den Einsatz der Anwendung testen, um auf Funktionalität und Krisenresistenz zu prüfen. Dies erfolgt, indem zufällig Flughäfen oder Routen gesperrt werden. Außerdem kann der Ausfall von Personal oder Flugzeugen simuliert werden. |
-| FA8.1 | Die Simulation erzeugt Flug-, Passagier-, und Personaldaten|
+| FA8.1 | Die Simulation erzeugt Flug-, Passagier- und Personaldaten|
 | FA8.2 | Anhand dieser Daten wird das Verhalten der jeweiligen Anwendergruppen simuliert. So kann der Flughafenbetrieb nachgestellt werden |
 | FA8.3 | Durch die Simulation soll das Verhalten der Software im Ausnahmezustand getestet werden. Dazu werden die in Punkt FA8 genannten Möglichkeiten benutzt, um Streiks oder Stürme nachzustellen |
 | FA9 | ? |
