@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 29.12.2019
+**Datum:** 12.01.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -134,3 +134,4 @@ sind für das Projekt
 | BA-11.1 | GUI Prototype Projekt aufsetzen | NS | 29.12.19: 100% | - |
 | BA-11.2 | GUI Prototype Navigation Kunden Website | NS | 05.01.20: 100% | - |
 | BA-11.4 | GUI Prototype Flugsuche | NS | 05.01.20: 100% | - |
+| BA-11.7 | GUI Prototype Flugübersicht | JS 12.01.20: 100% |
