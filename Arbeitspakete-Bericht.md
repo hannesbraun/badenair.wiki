@@ -92,11 +92,11 @@ sind für das Projekt
 
 <br>
 
-**Datum:** 05.01.2020 18:30-29:30 Uhr
+**Datum:** 06.01.2020 18:30-19:30 Uhr
 
-**Anwesenheit:** NS,
+**Anwesenheit:** NS, JS, JH, JM, FS, DB, JK
 
-**Thema:** 
+**Thema:** Verteilung Aufgaben (Pflichtenheft, Traceabillity Map)
 
 <br>
 
@@ -108,7 +108,7 @@ sind für das Projekt
 | BA-8.1 | Storyboard Kunde | Alle | 10.11.19: 20%<br> 08.12.19: 60% | - |
 | BA-8.5 | Storyboard Flugplanung | JS, JK | 24.11.19: 40% | - |
 | BA-5 | Projektplan | NS | 27.10.19: 20%<br> 03.11.19: 40%<br> 17.11.19: 50%<br> 01.12.19: 60% | Anpassung an Ist Zustand |
-| BA-9 | Pflichtenheft | NS, HB | 24.11.19: 7,5% | Erster Entwurf |
+| BA-9 | Pflichtenheft | NS, HB | 24.11.19: 7,5%, 12.01.20: 20%  | - |
 | BA-11 | GUI Prototype | NS | 05.01.20: 10% | - |
 
 <br>
