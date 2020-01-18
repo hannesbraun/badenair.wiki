@@ -15,7 +15,8 @@
 | Version | Datum      | Autor                             | Änderungsgrund/Bemerkungen                      |
 |---------|------------|-----------------------------------|-------------------------------------------------|
 | 0.1 | 24.11.2019 | Niklas Studer, Hannes Braun | Erster Entwurf |
-| 0.2 | 07.01.2020 | Niklas Studer | Ergenzug FA4.* - FA8.* |
+| 0.2 | 07.01.2020 | Niklas Studer | Ergänzung FA4.* - FA8.* |
+| 0.3 | 18.01.2020 | Friedrich Schmidt | Ergänzung FA9.* - FA12.* |
 
 
 #	Zielbestimmung
@@ -79,10 +80,17 @@
 | FA8.1 | Die Simulation erzeugt Flug-, Passagier- und Personaldaten|
 | FA8.2 | Anhand dieser Daten wird das Verhalten der jeweiligen Anwendergruppen simuliert. So kann der Flughafenbetrieb nachgestellt werden |
 | FA8.3 | Durch die Simulation soll das Verhalten der Software im Ausnahmezustand getestet werden. Dazu werden die in Punkt FA8 genannten Möglichkeiten benutzt, um Streiks oder Stürme nachzustellen |
-| FA9 | ? |
-| FA10 | ? |
-| FA11| ? |
-| FA12 | ? |
+| FA9 | Die Fluggesellschaft verfügt über 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets. Alle angegebenen Fugzeuge unter FA9 werden in der visuellen Darstellung des Flugleiters getrackt |
+| FA10.1 | Alle drei Arten von Flugzeugen verfügen nur über eine Klasse (Economy) |
+| FA10.2 | Die Sitzplätze im Inneren der Boing737 sind in zwei Dreierreihen an den Seiten gegliedert. Die Dashs hingegen bestehen nur aus Zweierreihen an den Seiten. Für jeden Flugzeugtyp wird dem Kunden angeboten, Präferenzen bei den Sitzplätzen (siehe FA6.4.5.3) anzugeben |
+| FA11.1 | Personal: 40 Dash-Piloten, 10-Jet-Piloten, 200 Kabinenpersonal, 30 Techniker, 20 Bodenpersonal |
+| FA11.2.1 | Regelarbeitszeit ist 40h/Woche; davon 20h Flugzeit |
+| FA11.2.2 | Bis zu 20% der Arbeitszeit Überstunden |
+| FA11.2.3 | Das gesamte Personal hat 36 Tage Urlaub im Jahr zur Verfüging |
+| FA11.2.4 | 10% der Arbeitszeit ist Bereitschaftsdienst |
+| FA11.2.5 | Die Techniker arbeiten in 3 Schichten 24h, 7 Tage die Woche |
+| FA12.1 | Kurze Response-Time mit Ladeanimation, damit der Benutzer sieht, dass das System im Hintergrund arbeitet. |
+| FA12.2 | Update des Betriebssituationsscreens für den Flugleiter alle 2 Minuten |
 
 ##	Nichtfunktionale Anforderungen
 
