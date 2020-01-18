@@ -20,9 +20,9 @@ Lastenheft
 | 0.4     | 10.11.2019 | Friedrich Schmidt                 | Erweiterung der Nichtfunktionalen Anforderungen            |
 | 1.0     | 17.11.2019 | Julia Merettig, Friedrich Schmidt | Erste Version                                              |
 | 1.1     | 26.11.2019 | Friedrich Schmidt                 | NA4.1, NA4.2, FA6.3.7, FA6.4.5.3 und FA6.4.5.5 hinzugefügt |
-| 1.2     | 26.11.2019 | Julia Merettig                 | Korrekturen nach Discordgespräch |
-| 1.3     | 13.12.2019 | Jonas Kienzle                  | genauere Formulierungen bei einigen Punkten eingefügt         |
-
+| 1.2     | 26.11.2019 | Julia Merettig                    | Korrekturen nach Discordgespräch |
+| 1.3     | 13.12.2019 | Jonas Kienzle                     | genauere Formulierungen bei einigen Punkten eingefügt         |
+| 1.3     | 18.01.2020 | Friedrich Schmidt                 | Nummerierung der Unterpunkte bei FA10 korregiert |
 
 ### 1. Einführung
 
@@ -153,8 +153,8 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 | FA9.1   | Die Fluggesellschaft verfügt über 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets                                          |
 | FA9.1.1 | Die 5 Dash-8-400er haben ein Fassungsvermögen von maximal 68 Passagieren. Die 3 Dash-8-200er fassen maximal 38 Passagiere                                  |
 | FA9.1.2 | Die zwei Boing737-400er Jets fassen ein Maximum von 188 Passagieren                                                                                        |
-| FA10.2   | Alle drei Arten von Flugzeugen verfügen nur über eine Klasse (Economy)                                                                                     |
-| FA10.3   | Die Sitzplätze im Inneren der Boing737 sind in zwei Dreierreihen an den Seiten gegliedert. Die Dashs hingegen bestehen nur aus Zweierreihen an den Seiten. |
+| FA10.1   | Alle drei Arten von Flugzeugen verfügen nur über eine Klasse (Economy)                                                                                     |
+| FA10.2   | Die Sitzplätze im Inneren der Boing737 sind in zwei Dreierreihen an den Seiten gegliedert. Die Dashs hingegen bestehen nur aus Zweierreihen an den Seiten. |
 |         | *Eckdaten Personal*                                                                                                                                        |
 | FA11.1   | Personal: 40 Dash-Piloten, 10-Jet-Piloten, 200 Kabinenpersonal, 30 Techniker, 20 Bodenpersonal                                                             |
 |         | Arbeitszeiten                                                                                                                                              |
