@@ -112,9 +112,7 @@ sind für das Projekt
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
 |------|-------|----------|------------|---------|
-| BA-8 | Storyboard Dokument | HB, Alle | 08.12.19: 50%<br> 15.12.19: 60% | einzelne Storyboards hinzugefügt |
-| BA-8.1 | Storyboard Kunde | Alle | 10.11.19: 20%<br> 08.12.19: 60% | - |
-| BA-8.5 | Storyboard Flugplanung | JS, JK | 24.11.19: 40% | - |
+| BA-8 | Storyboard Dokument | HB, Alle | 08.12.19: 50%<br> 15.12.19: 60%<br> 19.01.20 | Abnahme Bereit |
 | BA-5 | Projektplan | NS | 27.10.19: 20%<br> 03.11.19: 40%<br> 17.11.19: 50%<br> 01.12.19: 60%<br> 19.01.20: 70% | Anpassung an Ist Zustand |
 | BA-9 | Pflichtenheft | NS, HB, FS, JH | 24.11.19: 7,5%<br> 12.01.20: 20%<br> 19.01.20: 70% | Abnahme Bereit |
 | BA-11 | GUI Prototype | NS | 05.01.20: 10% | - |
@@ -144,3 +142,5 @@ sind für das Projekt
 | BA-11.2 | GUI Prototype Navigation Kunden Website | NS | 05.01.20: 100% | - |
 | BA-11.4 | GUI Prototype Flugsuche | NS | 05.01.20: 100% | - |
 | BA-11.7 | GUI Prototype Flugübersicht | JS | 12.01.20: 100% |
+| BA-8.1 | Storyboard Kunde | Alle | 10.11.19: 20%<br> 08.12.19: 60%<br> 19.01.20. 100%| - |
+| BA-8.5 | Storyboard Flugplanung | JS, JK | 24.11.19: 40%<br> 19.01.20: 100% | - |
