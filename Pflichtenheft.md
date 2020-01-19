@@ -4,9 +4,9 @@
 | **Projektbezeichnung**          | BadenAir                          |
 |---------------------------------|-----------------------------------|
 | **Projektverantwortlicher**     | Niklas Studer |
-| **Verantwortlicher Pflichtenheft** | Niklas Studer, Hannes Braun |
+| **Verantwortlicher Pflichtenheft** | Niklas Studer, Hannes Braun, Friedrich Schmidt, Janes Heuberger |
 | **Erstellt am**                 | 24.11.2019 |
-| **Zuletzt geändert**            | 07.01.2020 |
+| **Zuletzt geändert**            | 18.01.2020 |
 | **Bearbeitungszustand**         | In Bearbeitung |
 | **Dokumentbezeichnung**         | Pflichtenheft.md |
 
@@ -17,6 +17,7 @@
 | 0.1 | 24.11.2019 | Niklas Studer, Hannes Braun | Erster Entwurf |
 | 0.2 | 07.01.2020 | Niklas Studer | Ergänzung FA4.* - FA8.* |
 | 0.3 | 18.01.2020 | Friedrich Schmidt | Ergänzung FA9.* - FA12.* |
+| 0.4 | 18.01.2020 | Janes Heuberger | Ergänzung FA1.*, FA2.4 - FA3.* |
 
 
 #	Zielbestimmung
@@ -25,13 +26,18 @@
 
 |Nummer|Beschreibung|
 |------|------------|
-| FA1 | ? |
+| FA1.1 | In der Anwendung kann eingesehen werden welche Flugzeuge vorhanden sind. |
+| FA1.2 | In der Anwendung kann der Zustand jedes Flugzeuges abgerufen werden. |
+| FA1.3 | Die Dash-Flugzeuge fliegen Ziele im Umkreis von 1000 Meilen an, Jets Ziele bis zu 2500 Meilen. |
+| FA1.5 | Flugzeuge können anhand der Flugpläne in der Datenbank verfolgt werden. |
+| FA1.6 | Für Flugzeuge die defekt sind oder bei denen eine Wartung nötig ist, wird die nötige Maßnahme angeordnet. |
 | FA2.1 | Der Flugplan wird beim Systemstart manuell eingelesen. |
 | FA2.2 | Die Planung der Flugstrecken wird von einem Algorithmus übernommen. Dieser plant auch die benötigten Flugzeuge ein. |
 | FA2.3 | In einem Notfall macht der Algorithmus einen Vorschlag für eine alternative Nutzung der Ressourcen. |
-| FA2.4 | ? |
-| FA3.1 | ? |
-| FA3.2 | ? |
+| FA2.4 | Dem Flugleiter wird in Notfall-Situationen eine Lösung vorgeschlagen, die den reibungslosen Flugverkehr so wenig wie möglich beeinflusst. |
+| FA3.1 | Die Daten von allen Mitarbeitern werden im System gehalten und verwaltet. |
+| FA3.2.1 | Um Urlaub zu beantragen muss ein Mitarbeiter sich zwischen 1. und 10. des Monats vor Urlaubsbeginn dafür im System eintragen. |
+| FA3.2.3 | Der automatisch generierte Schichtplan steht den Mitarbeitern am 10. des Monats vor Schichtbeginn zur Verfügung. |
 | FA4.1 | Die Flugpreise werden dynamisch durch eine Formel berechnet, in Abhängigkeit zur Nachfrage des Fluges und der verbleibenden Zeit bis zum Flugstart |
 | FA4.1.1 | Bei niedriger Flugbesetzung ist der Preis geringer als bei einer hohen Flugbesetzung |
 | FA4.1.2 | Der Buchungspreis in Abhängigkeit zur Nachfrage wird durch folgende Formel berechnet:<br>(1 + 0.5 * (1 - exp(-3 * Anzahl Buchungen / Mögliche Buchungen)))|
@@ -92,13 +98,6 @@
 | FA12.1 | Kurze Response-Time mit Ladeanimation, damit der Benutzer sieht, dass das System im Hintergrund arbeitet. |
 | FA12.2 | Update des Betriebssituationsscreens für den Flugleiter alle 2 Minuten |
 
-##	Nichtfunktionale Anforderungen
-
-|Nummer|Beschreibung|
-|------|------------|
-|  |  |
-
-
 #	Produkteinsatz
 ##	Anwendungsbereiche
 Die Anwendung wird für eine kleine Fluggesellschaft am Flughafen Karlsruhe/Baden-Baden eingesetzt.
@@ -143,4 +142,4 @@ Das Personal soll die Anwendung nutzen können für den internen Datenaustausch.
 - Java 11
 - Angular 8
 - Spring
-- MySQL (oder SQLite?)
+- MySQL
