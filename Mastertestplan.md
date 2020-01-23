@@ -6,15 +6,19 @@ Mastertestplan
 | **Projektverantwortlicher**     | Niklas Studer                     |
 | **Verantwortlicher Mastertestplan** | Julia Merettig |
 | **Erstellt am**                 | 14.01.2020                        |
-| **Zuletzt geändert**            | 14.01.2020                         |
+| **Zuletzt geändert**            | 23.01.2020                         |
 | **Bearbeitungszustand**         | In Bearbeitung                    |
 | **Dokumentbezeichnung**         | Mastertestplan.md                     |
+### Historie der Dokumentversionen
+
+| Version | Datum      | Autor                             | Änderungsgrund/Bemerkungen                                 |
+|---------|------------|-----------------------------------|------------------------------------------------------------|
+| 0.1     | 14.01.2020 | Julia Merettig | Ersterstellung                                             |
+| 0.2     | 23.01.2020 | Julia Merettig | Erste Inhalte                                             |
+
 
 ### Einleitung
 Das Dokument analysiert auf Basis der Risikoanalyse Art und Umfang des benötigten Testens. Aufgrund der im Dokument Risikoanalyse festgelegten technischen Produktrisikofaktoren werden verschiedene Testvorgehensweisen erarbeitet und aufgeführt. Dieses Vorgehen soll die Risiken minimieren und einen Leitfaden für die spätere Testphase bieten.
-
-### Skalierung
-Der Umfang des Testens 
 
 ### Produktrisiken
 Das Kapitel beschäftigt sich mit den in ermittelten Produktrisiken der Risikoanalyse. Auf jeden Punkt wird einzeln eingegangen. Begonnen wird mit einer kurzen Übersicht über die ermittelten Risiken, woraus Schlüsse für den Testvorgang gezogen werden.
