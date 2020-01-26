@@ -15,6 +15,7 @@ Mastertestplan
 |---------|------------|-----------------------------------|------------------------------------------------------------|
 | 0.1     | 14.01.2020 | Julia Merettig | Ersterstellung                                             |
 | 0.2     | 23.01.2020 | Julia Merettig | Erste Inhalte                                             |
+| 0.3     | 26.01.2020 | Julia Merettig | Inhalte hinzugefügt                                             |
 
 
 ### Einleitung
@@ -84,7 +85,7 @@ Wiederholtes manuelles Testen.
 | --- | --- |
 | **Nummer** | Tec-06 |
 | **Beschreibung** | Unmöglicher Lösungsvorschlag bei Krisenfall |
-| **Risiko** | 3 |
+| **Risiko** | 2 |
 | **Behandlung und Kontrolle** | Flugleiter muss die Möglichkeit haben den Vorschalg abzulehnen |
 ##### Testvorgehen
 Wiederholtes manuelles Testen.
@@ -128,7 +129,7 @@ Manuelles Testen
 | --- | --- |
 | **Nummer** | Tec-10 |
 | **Beschreibung** | Personal ist nicht richtig im System eingetragen (Neueinstellung/Entlassung) |
-| **Risiko** | 3 |
+| **Risiko** | 2 |
 | **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
 ##### Testvorgehen
 Manuelles Testen.
@@ -139,11 +140,109 @@ Manuelles Testen.
 | --- | --- |
 | **Nummer** | Tec-11 |
 | **Beschreibung** | Urlaubswünsche werden vom System zur Urlaubsplanung nicht registriert |
-| **Risiko** | 3 |
+| **Risiko** | 1 |
 | **Behandlung und Kontrolle** | Die Urlaubwünsche müssen der Personalabteilung per E-Mail mitgeteilt werden |
 ##### Testvorgehen
-Manuelles Testen un Integrationstests von Urlaubsplanung bis Urlaubsbewilligung.
+Manuelles Testen und Integrationstests von Urlaubsplanung bis Urlaubsbewilligung.
 
+#### Tec-12
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-12 |
+| **Beschreibung** | System zur Urlaubsplanung erlaubt unmögliche Urlaubswünsche |
+| **Risiko** | 2 |
+| **Behandlung und Kontrolle** | Schichtplan wird von Personalabteilung geprüft und wird bei Bedarf abgeändert |
+##### Testvorgehen
+Manuelles Testen.
+
+#### Tec-13
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-13 |
+| **Beschreibung** | Schichten werden vom System unter/überbesetzt |
+| **Risiko** | 1 |
+| **Behandlung und Kontrolle** | Schichtplan wird von Personalabteilung geprüft und wird bei Bedarf abgeändert |
+##### Testvorgehen
+Manuelles Testen.
+
+#### Tec-14
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-14 |
+| **Beschreibung** | Benachrichtigungen einer Flugänderung kommen bei den Fluggästen nicht an |
+| **Risiko** | 4 |
+| **Behandlung und Kontrolle** | Fluggäste müssen über andere Wege (z.B. Lautsprecherdurchsagen) informiert werden |
+##### Testvorgehen
+Integrationstests und Stresstest bei Simulation einer Krisensituation von mehreren Flugänderungen.
+
+#### Tec-15
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-15 |
+| **Beschreibung** | Kunde hat Zugriff auf das System des Personals durch falsche Zuordnung in der Datenbank |
+| **Risiko** | 3 |
+| **Behandlung und Kontrolle** | Account des Nutzers wird gelöscht und Schaden durch den Admin behoben |
+##### Testvorgehen
+Stresstest bei viel Belastung.
+
+#### Tec-16
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-16 |
+| **Beschreibung** | Arbeitszeiten werden falsch eingetragen |
+| **Risiko** | 2 |
+| **Behandlung und Kontrolle** | Die Personalabteilung muss die Möglichkeit haben dies zu korrigieren |
+##### Testvorgehen
+Menschliches Versagen/Unehrlichkeit, kann durch Testen nicht behoben oder eingeschränkt werden.
+
+#### Tec-17
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-17 |
+| **Beschreibung** | Piloten geben den Start/Landezeitpunkt des Flugzeuges nicht, bzw. falsch an |
+| **Risiko** | 2 |
+| **Behandlung und Kontrolle** | 10 Minuten nach geplantem Start/Landezeitpunkt wird bei Nichtangabe der Informationen bei dem Piloten direkt nachgefragt |
+##### Testvorgehen
+Menschliches Versagen, kann durch Testen nicht behoben oder eingeschränkt werden.
+
+#### Tec-18
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-18 |
+| **Beschreibung** | Visuelles Bild des Flugleiters repräsentiert die falsche Situation |
+| **Risiko** | 6 |
+| **Behandlung und Kontrolle** | Flugleiter hat die Möglichkeit die Start/Landezeitpunkte der Piloten einzusehen |
+##### Testvorgehen
+Manuelles Testen.
+
+#### Tec-19
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-19 |
+| **Beschreibung** | Kunde kann sich nicht registrieren |
+| **Risiko** | 1 |
+| **Behandlung und Kontrolle** | Kunde muss über Telefongespäch Buchung vornehmen |
+##### Testvorgehen
+Stresstest bei Hochbetrieb.
+
+#### Tec-20
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-20 |
+| **Beschreibung** | Registrierung des Kunden geht verloren |
+| **Risiko** | 1 |
+| **Behandlung und Kontrolle** | Kunde muss sich neu Registrieren |
+##### Testvorgehen
+Stresstest bei Hochbetrieb.
 
 ### Übersicht
 |Nummer   	|Manuelles Testen|Unit Test|Integrationstest|Stresstest|
@@ -159,13 +258,13 @@ Manuelles Testen un Integrationstests von Urlaubsplanung bis Urlaubsbewilligung.
 |Tec-09   	|X   	|   	|   	|   	|
 |Tec-10   	|X   	|   	|   	|   	|
 |Tec-11   	|X   	|   	|X   	|   	|
-|Tec-12   	|   	|   	|   	|   	|
-|Tec-13   	|   	|   	|   	|   	|
-|Tec-14   	|   	|   	|   	|   	|
-|Tec-15   	|   	|   	|   	|   	|
+|Tec-12   	|X   	|   	|   	|   	|
+|Tec-13   	|X   	|   	|   	|   	|
+|Tec-14   	|   	|   	|X   	|X   	|
+|Tec-15   	|   	|   	|   	|X   	|
 |Tec-16   	|   	|   	|   	|   	|
 |Tec-17   	|   	|   	|   	|   	|
-|Tec-18   	|   	|   	|   	|   	|
-|Tec-19   	|   	|   	|   	|   	|
-|Tec-20   	|   	|   	|   	|   	|
+|Tec-18   	|X   	|   	|   	|   	|
+|Tec-19   	|   	|   	|   	|X   	|
+|Tec-20   	|   	|   	|   	|X   	|
 
