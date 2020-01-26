@@ -6,7 +6,7 @@
 | **Projektverantwortlicher** | Niklas Studer |
 | **Verantwortlicher Risikoanalyse** | Jonas Kienzle, Jan Stürzel |
 | **Erstellt am** | 25.10.2019 |
-| **Zuletzt geändert** | 25.10.2019 |
+| **Zuletzt geändert** | 26.01.2020 |
 | **Bearbeitungszustand** | In Bearbeitung |
 | **Dokumentbezeichnung** | Risikonanalyse.md |
 
