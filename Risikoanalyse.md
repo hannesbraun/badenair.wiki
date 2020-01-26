@@ -123,7 +123,7 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 2 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 4 |
-| **Behandlung und Kontrolle** | Viele verteilte Kundenmettings |
+| **Behandlung und Kontrolle** | Viele verteilte Kundenmeetings |
 
 
 
@@ -188,7 +188,7 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | | |
 | --- | --- |
 | **Nummer** | Tec-03 |
-| **Beschreibung** | FLugstunden werden falsch eingetragen |
+| **Beschreibung** | Flugstunden werden falsch eingetragen |
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 3 |
@@ -225,7 +225,7 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 2 |
-| **Behandlung und Kontrolle** | Flugleiter muss die Möglichkeit haben den Vorschalg abzulehnen |
+| **Behandlung und Kontrolle** | Flugleiter muss die Möglichkeit haben, den Vorschalg abzulehnen |
 
 
 
@@ -313,7 +313,7 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 2 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 4 |
-| **Behandlung und Kontrolle** | Fluggäste müssen über andere wege (z.B. Lautsprecherdurchsagen) informiert werden |
+| **Behandlung und Kontrolle** | Fluggäste müssen über andere Wege (z.B. Lautsprecherdurchsagen) informiert werden |
 
 
 
@@ -379,7 +379,7 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 1 |
 | **Resultierendes Risiko** | 1 |
-| **Behandlung und Kontrolle** | Kunde muss sich neu Registrieren |
+| **Behandlung und Kontrolle** | Kunde muss sich neu registrieren |
 
 
 
@@ -390,7 +390,7 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 2 |
 | **Resultierendes Risiko** | 2 |
-| **Behandlung und Kontrolle** | Admin wird benachrichtigt falls Flüge ungewöhnlich leer (2 Tage vor Abflug und 20% der Plätze sind gebucht) sind |
+| **Behandlung und Kontrolle** | Admin wird benachrichtigt, falls Flüge ungewöhnlich leer (2 Tage vor Abflug und 20% der Plätze sind gebucht) sind |
 
 
 
@@ -408,18 +408,18 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | | |
 | --- | --- |
 | **Nummer** | Tec-23 |
-| **Beschreibung** | Kunde kann sich registrieren obwohl dieser nicht 18 Jahre alt ist |
+| **Beschreibung** | Kunde kann sich registrieren, obwohl dieser unter 18 Jahren alt ist |
 | **Wahrscheinlichkeit** | 3 |
 | **Auswirkung** | 1 |
 | **Resultierendes Risiko** | 3 |
-| **Behandlung und Kontrolle** | Account wird bei Ausweißkontrolle am Flughafen gesperrt |
+| **Behandlung und Kontrolle** | Account wird bei Ausweiskontrolle am Flughafen gesperrt |
 
 
 
 | | |
 | --- | --- |
 | **Nummer** | Tec-24 |
-| **Beschreibung** | Änderung der persönlichen Daten eines Kunden werden nicht übernommen |
+| **Beschreibung** | Änderungen der persönlichen Daten eines Kunden werden nicht übernommen |
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 1 |
 | **Resultierendes Risiko** | 1 |
@@ -489,7 +489,7 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 1 |
 | **Resultierendes Risiko** | 1 |
-| **Behandlung und Kontrolle** | Kunde muss anderen PLatz annehmen |
+| **Behandlung und Kontrolle** | Kunde wird auf anderen Platz gesetzt |
 
 
 
@@ -518,7 +518,7 @@ Die Risiken sind durchnummeriert und in folgende Kategorien eingeordnet:
 | | |
 | --- | --- |
 | **Nummer** | Tec-33 |
-| **Beschreibung** | Tagesplan wird nicht nicht erstellt |
+| **Beschreibung** | Tagesplan wird nicht erstellt |
 | **Wahrscheinlichkeit** | 1 |
 | **Auswirkung** | 3 |
 | **Resultierendes Risiko** | 3 |
