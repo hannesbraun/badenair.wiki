@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 19.01.2020
+**Datum:** 26.01.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -108,15 +108,25 @@ sind für das Projekt
 
 <br>
 
+**Datum:** 21.01.2020 19:30-20:30 Uhr
+
+**Anwesenheit:** Alle + EN
+
+**Thema:** Besprechung Pflichtenheft, Storyboards
+
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
 |------|-------|----------|------------|---------|
 | BA-8 | Storyboard Dokument | HB, Alle | 08.12.19: 50%<br> 15.12.19: 60%<br> 19.01.20 | Abnahme Bereit |
 | BA-5 | Projektplan | NS | 27.10.19: 20%<br> 03.11.19: 40%<br> 17.11.19: 50%<br> 01.12.19: 60%<br> 19.01.20: 70% | Anpassung an Ist Zustand |
-| BA-9 | Pflichtenheft | NS, HB, FS, JH | 24.11.19: 7,5%<br> 12.01.20: 20%<br> 19.01.20: 70% | Abnahme Bereit |
-| BA-11 | GUI Prototype | NS | 05.01.20: 10% | - |
+| BA-9 | Pflichtenheft | NS, HB, FS, JH | 24.11.19: 7,5%<br> 12.01.20: 20%<br> 19.01.20: 70% | - |
+| BA-9.2 | Pflichtenheft Datenmodell | HB | 26.01.20: 20% | - |
+| BA-11 | GUI Prototype | NS, JS | 05.01.20: 10%<br> 21.01.20: 20% | - |
 | BA-12 | Traceabillity Map | JK | 19.01.20: 20% | - |
+| BA-13 | Mastertestplan | JM | 26.01.20: 20% | - |
 
 <br>
 
@@ -144,3 +154,6 @@ sind für das Projekt
 | BA-11.7 | GUI Prototype Flugübersicht | JS | 12.01.20: 100% |
 | BA-8.1 | Storyboard Kunde | Alle | 10.11.19: 20%<br> 08.12.19: 60%<br> 19.01.20. 100%| - |
 | BA-8.5 | Storyboard Flugplanung | JS, JK | 24.11.19: 40%<br> 19.01.20: 100% | - |
+| BA-11.3 | GUI Prototype Navigation Mitarbeiter Website | NS | 26.01.20: 100% | - |
+| BA-11.5 | GUI Prototype Account Registrierung Kunden Website | JS | 26.01.20: 100% |
+| BA-11.8 | GUI Prototype Account Einstellungen | JS | 26.01.20: 100% |
