@@ -16,6 +16,7 @@ Mastertestplan
 | 0.1     | 14.01.2020 | Julia Merettig | Ersterstellung                                             |
 | 0.2     | 23.01.2020 | Julia Merettig | Erste Inhalte                                             |
 | 0.3     | 26.01.2020 | Julia Merettig | Inhalte hinzugefügt                                             |
+| 0.4     | 28.01.2020 | Julia Merettig | Inhalte hinzugefügt                                             |
 
 
 ### Einleitung
@@ -244,6 +245,39 @@ Stresstest bei Hochbetrieb.
 ##### Testvorgehen
 Stresstest bei Hochbetrieb.
 
+#### Tec-21
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-21 |
+| **Beschreibung** | Die Flugsuche zeigt nicht alle verfügbaren Flüge an |
+| **Risiko** | 2 |
+| **Behandlung und Kontrolle** | Admin wird benachrichtigt, falls Flüge ungewöhnlich leer (2 Tage vor Abflug und 20% der Plätze sind gebucht) sind |
+##### Testvorgehen
+Manuelles Testen.
+
+#### Tec-22
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-22 |
+| **Beschreibung** | Gepäckstücke werden falsch zugeordnet |
+| **Risiko** | 2 |
+| **Behandlung und Kontrolle** | Bodenpersonal muss den Kuden helfen ihr Gepäck wiederzufinden |
+##### Testvorgehen
+Manuelles Testen.
+
+#### Tec-23
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-23 |
+| **Beschreibung** | Kunde kann sich registrieren, obwohl dieser unter 18 Jahren alt ist |
+| **Risiko** | 3 |
+| **Behandlung und Kontrolle** | Account wird bei Ausweiskontrolle am Flughafen gesperrt |
+##### Testvorgehen
+Manuelles Testen, Unit Tests, Integrationstest für gesamte Registrierung.
+
 ### Übersicht
 |Nummer   	|Manuelles Testen|Unit Test|Integrationstest|Stresstest|
 |---		|:-:	|:-:	|:-:	|:-:	|
@@ -267,4 +301,15 @@ Stresstest bei Hochbetrieb.
 |Tec-18   	|X   	|   	|   	|   	|
 |Tec-19   	|   	|   	|   	|X   	|
 |Tec-20   	|   	|   	|   	|X   	|
+|Tec-21   	|X   	|   	|   	|   	|
+|Tec-22   	|X   	|   	|   	|   	|
+|Tec-23   	|X   	|X   	|X   	|   	|
+|Tec-24   	|   	|   	|   	|   	|
+|Tec-25   	|   	|   	|   	|   	|
+|Tec-26   	|   	|   	|   	|   	|
+|Tec-27   	|   	|   	|   	|   	|
+|Tec-28   	|   	|   	|   	|  	|
+|Tec-29   	|   	|   	|   	|   	|
+|Tec-30   	|   	|   	|   	|   	|
+|Tec-31   	|   	|   	|   	|   	|
 
