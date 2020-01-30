@@ -32,17 +32,30 @@
 | FA1.5 | Flugzeuge können anhand der Flugpläne in der Datenbank verfolgt werden. |
 | FA1.6 | Für Flugzeuge die defekt sind oder bei denen eine Wartung nötig ist, wird die nötige Maßnahme angeordnet. |
 | FA2.1 | Der Flugplan wird beim Systemstart manuell eingelesen. |
-| FA2.2 | Die Planung der Flugstrecken wird von einem Algorithmus übernommen. Dieser plant auch die benötigten Flugzeuge ein. |
+| FA2.2 | Die Planung der Flugstrecken wird von einem Algorithmus übernommen. Dieser plant ausschließlich, welches Flugzeug welche Route fliegt und wie das Personal eingeteilt wird. Die existierenden Flugrouten werden nach FA2.1 von einem Mitarbeiter des Flughafens festgelegt. |
 | FA2.3 | In einem Notfall macht der Algorithmus einen Vorschlag für eine alternative Nutzung der Ressourcen. |
+| FA2.3.1 | Ein Notfall ist, wenn ein Flughafen nicht erreichbar ist. |
+| FA2.3.2 | Ein Notfall ist, wenn eine Flugstrecke nicht beflogen werden kann. |
+| FA2.3.3 | Ein Notfall ist, wenn ein Flugzeug durch technischen Defekt ausfällt und daher nicht fliegen kann. |
+| FA2.3.4 | Ein Notfall ist, wenn ein Flugzeug nicht Starten kann, weil nicht genügend Personal verfügbar ist. |
+| FA2.3.5 | Der Algorithmus kann nur auf diese Ereignisse reagieren. Sollte es zu schwerwiegenderen Ausnahmesituationen kommen, ist nicht einen Algorithmus über das weitere Vorgehen entscheiden zu lassen. |
 | FA2.4 | Dem Flugleiter wird in Notfall-Situationen eine Lösung vorgeschlagen, die den reibungslosen Flugverkehr so wenig wie möglich beeinflusst. |
+| FA2.4.1 | Dem Flugleiter kann vorgeschlagen werden, den betroffenen Flug ausfallen zu lassen. |
+| FA2.4.2 | Dem Flugleiter kann vorgeschlagen werden, die Verspätung des betroffenen Fluges zu akzeptieren und nichts weiter zu tun. |
+| FA2.4.3 | Dem Flugleiter kann vorgeschlagen werden, den betroffenen Flug durch ein Reserveflugzeug ausführen zu lassen. Im Falle einer Verspätung kann vorgeschlagen werden, den folgenden Flug durch ein Ersatzflugzeug durchzuführen. |
+| FA2.4.4 | Dem Flugleiter kann vorgeschlagen werden, Personal, welches sich im Bereitschaftsdienst befindet einzusetzen. |
+| FA2.4.5 | Der Algorithmus kann nur die hier genannten Lösungsvorschläge an der Flugleiter weitergeben. |
+| FA2.5 | Der Algorithmus plant die Verteilung der Flugzeuge und die Verteilung des Personal über einen Zeitraum bis zu mindestens einem Jahr in der Zukunft. |
+| FA2.6 | Wenn sicher ist, dass ein Flug ausfällt werden neue Buchungen des betroffenen Fluges nicht möglich sein, da sie durch das System blockiert werden. |
 | FA3.1 | Die Daten von allen Mitarbeitern werden im System gehalten und verwaltet. |
-| FA3.2.1 | Um Urlaub zu beantragen muss ein Mitarbeiter sich zwischen 1. und 10. des Monats vor Urlaubsbeginn dafür im System eintragen. |
-| FA3.2.3 | Der automatisch generierte Schichtplan steht den Mitarbeitern am 10. des Monats vor Schichtbeginn zur Verfügung. |
+| FA3.2.1 | Um Urlaub zu beantragen muss ein Mitarbeiter sich spätestens zum 10. des Monats vor Urlaubsbeginn dafür im System eintragen. |
+| FA3.2.3 | Der automatisch generierte Schichtplan steht den Mitarbeitern am 10. des Vormonats vor Schichtbeginn zur Verfügung. |
 | FA4.1 | Die Flugpreise werden dynamisch durch eine Formel berechnet, in Abhängigkeit zur Nachfrage des Fluges und der verbleibenden Zeit bis zum Flugstart |
 | FA4.1.1 | Bei niedriger Flugbesetzung ist der Preis geringer als bei einer hohen Flugbesetzung |
 | FA4.1.2 | Der Buchungspreis in Abhängigkeit zur Nachfrage wird durch folgende Formel berechnet:<br>(1 + 0.5 * (1 - exp(-3 * Anzahl Buchungen / Mögliche Buchungen)))|
 | FA4.1.3 | Liegt der Abflug Termin in ferner Zukumft ist der Preis niedriger. Der Preis steigt an bis zum Abflugtermin |
 | FA4.1.4 | Der Buchungspreis in Abhängigkeit zurzeit wird durch folgende Formel berechnet:<br>(1 + 0.5 * (1 - exp(-3 * t / T)))<br>T stellt den Zeitraum von einer Woche da und t der Zeitraum von einer Woche vor dem Flug bis zur aktuellen Zeit. Sollte t vor T liegen ist der Faktor 1 |
+| FA4.1.5 | Die in FA4.1.2 und FA4.1.4 beschriebenen Formeln ergeben einen Faktor, der mit dem originalen Flugpreis multipliziert wird. |
 | FA4.2 | Es werden Promotions-Programme auf der eigenen Website angezeigt für eigene Flüge |
 | FA5.1 | Bei Flugänderungen werden dei Fluggäse per E-Mail benachrichtigt |
 | FA5.2 | Die Benachrichtigung erfolgt automatisch durch das System sollte sich der gebuchte Flug verzögern |
