@@ -6,7 +6,7 @@ Mastertestplan
 | **Projektverantwortlicher**     | Niklas Studer                     |
 | **Verantwortlicher Mastertestplan** | Julia Merettig |
 | **Erstellt am**                 | 14.01.2020                        |
-| **Zuletzt geändert**            | 23.01.2020                         |
+| **Zuletzt geändert**            | 30.01.2020                         |
 | **Bearbeitungszustand**         | In Bearbeitung                    |
 | **Dokumentbezeichnung**         | Mastertestplan.md                     |
 ### Historie der Dokumentversionen
@@ -17,6 +17,7 @@ Mastertestplan
 | 0.2     | 23.01.2020 | Julia Merettig | Erste Inhalte                                             |
 | 0.3     | 26.01.2020 | Julia Merettig | Inhalte hinzugefügt                                             |
 | 0.4     | 28.01.2020 | Julia Merettig | Inhalte hinzugefügt                                             |
+| 0.5     | 30.01.2020 | Julia Merettig | Inhalte hinzugefügt                                             |
 
 
 ### Einleitung
@@ -278,6 +279,116 @@ Manuelles Testen.
 ##### Testvorgehen
 Manuelles Testen, Unit Tests, Integrationstest für gesamte Registrierung.
 
+#### Tec-24
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-24 |
+| **Beschreibung** | Änderungen der persönlichen Daten eines Kunden werden nicht übernommen |
+| **Risiko** | 1 |
+| **Behandlung und Kontrolle** | Kunde muss bei Flughafen anfragen, ob diese die Daten direkt ändern können |
+##### Testvorgehen
+Manuelles Testen.
+
+#### Tec-25
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-25 |
+| **Beschreibung** | Buchungen des Kunden sind nicht einsehbar |
+| **Risiko** | 1 |
+| **Behandlung und Kontrolle** | Kunde kann beim Flughafenpersonal nachfragen |
+##### Testvorgehen
+Manuelles Testen.
+
+#### Tec-26
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-26 |
+| **Beschreibung** | Check-In ist nicht über das Kundenportal möglich |
+| **Risiko** | 1 |
+| **Behandlung und Kontrolle** | Account wird bei Ausweiskontrolle am Flughafen gesperrt |
+##### Testvorgehen
+Manuelles Testen.
+
+#### Tec-27
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-27 |
+| **Beschreibung** | Suchkriterien werden bei der Suche nicht beachtet |
+| **Risiko** | 3 |
+| **Behandlung und Kontrolle** | Kunde muss alle Flüge selbständig durchsuchen |
+##### Testvorgehen
+Manuelles Testen.
+
+#### Tec-28
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-28 |
+| **Beschreibung** | Buchung kann nicht getätigt werden |
+| **Risiko** | 2 |
+| **Behandlung und Kontrolle** | Buchung muss direkt über den Flughafen getätigt werden |
+##### Testvorgehen
+Manuelles Testen, Stresstest.
+
+#### Tec-29
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-29 |
+| **Beschreibung** | Flugbuchungen sind auch noch nach 45 Minuten vor Flugbeginn möglich |
+| **Risiko** | 1 |
+| **Behandlung und Kontrolle** | Buchungen werden automatisch vom System storniert |
+##### Testvorgehen
+Manuelles Testen.
+
+#### Tec-30
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-30 |
+| **Beschreibung** | Sitzplatzpräferenz wird nicht übernommen |
+| **Risiko** | 1 |
+| **Behandlung und Kontrolle** | Kunde wird auf anderen Platz gesetzt |
+##### Testvorgehen
+Manuelles Testen.
+
+#### Tec-31
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-31 |
+| **Beschreibung** | Rechnung wird nicht versendet |
+| **Risiko** | 4 |
+| **Behandlung und Kontrolle** | Kann auf Nachfrage des Kunden ernuert versendet werden |
+##### Testvorgehen
+Manuelles Testen.
+
+#### Tec-32
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-32 |
+| **Beschreibung** | Check in wird nicht ins System aufgenommen |
+| **Risiko** | 4 |
+| **Behandlung und Kontrolle** | Check in muss am Flughafen durchgeführt werden |
+##### Testvorgehen
+Manuelles Testen.
+
+#### Tec-33
+##### Risiko
+| | |
+| --- | --- |
+| **Nummer** | Tec-33 |
+| **Beschreibung** | Tagesplan wird nicht erstellt |
+| **Risiko** | 3 |
+| **Behandlung und Kontrolle** | Erstellung des Tagesplans muss manuell angestoßen werden |
+##### Testvorgehen
+Manuelles Testen.
+
 ### Übersicht
 |Nummer   	|Manuelles Testen|Unit Test|Integrationstest|Stresstest|
 |---		|:-:	|:-:	|:-:	|:-:	|
@@ -304,12 +415,14 @@ Manuelles Testen, Unit Tests, Integrationstest für gesamte Registrierung.
 |Tec-21   	|X   	|   	|   	|   	|
 |Tec-22   	|X   	|   	|   	|   	|
 |Tec-23   	|X   	|X   	|X   	|   	|
-|Tec-24   	|   	|   	|   	|   	|
-|Tec-25   	|   	|   	|   	|   	|
-|Tec-26   	|   	|   	|   	|   	|
-|Tec-27   	|   	|   	|   	|   	|
-|Tec-28   	|   	|   	|   	|  	|
-|Tec-29   	|   	|   	|   	|   	|
-|Tec-30   	|   	|   	|   	|   	|
-|Tec-31   	|   	|   	|   	|   	|
+|Tec-24   	|X   	|   	|   	|   	|
+|Tec-25   	|X   	|   	|   	|   	|
+|Tec-26   	|X   	|   	|   	|   	|
+|Tec-27   	|X   	|   	|   	|   	|
+|Tec-28   	|X   	|   	|   	|X  	|
+|Tec-29   	|X   	|   	|   	|   	|
+|Tec-30   	|X   	|   	|   	|   	|
+|Tec-31   	|X   	|   	|   	|   	|
+|Tec-32   	|X   	|   	|   	|   	|
+|Tec-33   	|X   	|   	|   	|   	|
 
