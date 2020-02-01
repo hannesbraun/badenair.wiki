@@ -18,6 +18,7 @@
 | 0.2 | 07.01.2020 | Niklas Studer | Ergänzung FA4.* - FA8.* |
 | 0.3 | 18.01.2020 | Friedrich Schmidt | Ergänzung FA9.* - FA12.* |
 | 0.4 | 18.01.2020 | Janes Heuberger | Ergänzung FA1.*, FA2.4 - FA3.* |
+| 0.5 | 31.01.2020 | Jonas Kienzle | Genauere Formulierungen (FA2.2; FA2.3.*; FA2.4.*; FA4.1.5) |
 
 
 #	Zielbestimmung
