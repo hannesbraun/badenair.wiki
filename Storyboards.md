@@ -84,6 +84,7 @@
 ## Flugübersicht (Flugleiter)
 **Autor:** Jonas Kienzle, Jan Stürzel
 ![Storyboard: Flugübersicht für den Flugleiter](storyboards/flight_control_main.png "Flugübersicht")
+Die Flugübersicht soll dem Flugleiter einen Überblick über die aktuelle Situation der Flugzeuge und deren Flüge geben. Es wird angezeigt ob zurzeit eine Störung vorliegt oder alles in Ordnung ist (Spalte Störung). Im Fall einer Störung wird der Flugleiter durch ein Icon darauf aufmerksam gemacht. Auf dieses Icon kann der Flugleiter klicken um mögliche Lösungen auszuwählen. Die nächsten zwei Spalten sind die Bezeichnung des Flugzeuges und dessen Status. Mögliche Statuswerte können z.B. sein: Im Flug, Wartend, In Reperatur. In der letzten Spalte werden die Flüge angezeigt. Für jeden Flug wird durch einen blauen Balken angezeigt wie weit dieser schon fortgeschritten ist. Weiterhin kann der Flugleiter auf einen Flug klicken um mehr Informationen über diesen zu erhalten.
 
 ## Eintragung Start/Landung für Piloten
 **Autor:** Janes Heuberger
