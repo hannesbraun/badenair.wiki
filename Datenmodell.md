@@ -44,6 +44,8 @@ Die folgenden Daten werden über einen Mitreisenden erhoben:
 * **Vorname**
 * **Nachname**
 * **Gepäckstücke**: wieviele Gepäckstücke und das jeweils maximal zulässige Gewicht
+* **Eingecheckt**: Ja/Nein
+  * Wenn ja: **Bordkarte** als PDF
 
 ### Mitarbeiter
 
@@ -52,4 +54,44 @@ Folgende Daten werden zu einen Mitarbeiter gespeichert:
 * **Nachname**
 * **E-Mail** (*für Login*)
 * **Passwort** (*für Login*)
-* **Arbeitszeit**
+* **Arbeitszeit** *anwesend*
+* **Bereitschaft**
+* **Urlaub**
+* **Abteilung/Beruf/Typ**
+
+## Flug
+
+Über einen Flug gibt es folgende Daten:
+* **Startflughafen**
+* **Zielflughafen**
+* **Passagiere**
+* **Datum & Zeit: Start**: geplant und tatsächlich
+* **Datum & Zeit: Landung**: geplant und tatsächlich
+* **Gepäckstücke** an Bord
+
+## Buchung
+
+Eine Buchung ist quasi ein Flug, ergänzt mit einigen zusätzlichen Informationen:
+* **Flug**
+* **Mitreisende**
+* **Preis**
+
+## Gepäckstück
+
+Ein Gepäckstück existiert für einen Flug und ist genau einem Mitreisenden zuzuordnen. Über ein Gepäckstück gibt es folgenden Informationen:
+* **Zugehöriger Flug**
+* **Zugehöriger Mitreisender**
+* **Gepäckstücknummer** zur eindeutigen Identifikation (*wird generiert bei der Buchung*)
+* **Status**: Beim Mitreisenden, Auf dem Gepäckband, In der Gepäckhalle, Auf dem Gepäckwagen zum Flugzeug, Im Flugzeug, Auf dem Ausgabeband
+
+## Flugzeug
+
+Zu einem Flugzeug gibt es folgende Daten:
+* **Status**: Im Flug, Wartend, In Reparatur
+* **Geplante Flüge**
+* **Flugzeugtyp**
+
+## Schichtplan
+
+**To Do**
+*Oder bereits in geplanter Arbeitszeit bei Mitarbeiter enthalten?*
