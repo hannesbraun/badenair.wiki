@@ -5,7 +5,7 @@
 | **Projektverantwortlicher** | Niklas Studer |
 | **Verantwortlicher Storyboards** | Alle |
 | **Erstellt am** | 06.12.2019 |
-| **Zuletzt geändert** | 20.12.2019 |
+| **Zuletzt geändert** | 01.02.2020 |
 | **Bearbeitungszustand** | In Bearbeitung |
 | **Dokumentbezeichnung** | Storyboards.md |
 
@@ -19,6 +19,7 @@
 | 0.5 | 17.12.2019 | Julia Merettig | Kommentierte Storyboards hinzugefügt |
 | 0.6 | 19.12.2019 | Julia Merettig | Kommentierte Storyboards hinzugefügt |
 | 0.7 | 20.12.2019 | Hannes Braun | Login hinzugefügt |
+| 0.8 | 01.02.2020 | alle | Überarbeitung der Storyboards bzw. User Stories |
 
 ## Sitemap (Kundenansicht)
 **Autor:** Julia Merettig
