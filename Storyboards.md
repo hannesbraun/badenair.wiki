@@ -60,10 +60,6 @@
 **Autor:** Hannes Braun, Julia Merettig
 ![Storyboard: Eingabe der Passagierdaten](storyboards/booking_passengers.png "Passagierdaten")
 
-### Buchung bestätigen
-
-### Buchung erfolgreich
-
 ## Übersicht über gebuchte Flüge
 **Autor:** Hannes Braun
 ![Storyboard: Übersicht über gebuchte Flüge für angemeldete Nutzer](storyboards/booked_flights.png "Gebuchte Flüge")
