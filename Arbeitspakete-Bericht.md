@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 26.01.2020
+**Datum:** 02.02.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -116,17 +116,25 @@ sind für das Projekt
 
 <br>
 
+**Datum:** 28.01.2020 19:00-20:00 Uhr
+
+**Anwesenheit:** NS, JS, HB, JM, 
+**Thema:** Besprechung Pflichtenheft, Storyboards
+, Datenmodell und Verteilung weiterer Aufgaben
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
 |------|-------|----------|------------|---------|
-| BA-8 | Storyboard Dokument | HB, Alle | 08.12.19: 50%<br> 15.12.19: 60%<br> 19.01.20 | Abnahme Bereit |
+| BA-8 | Storyboard Dokument | Alle | 08.12.19: 50%<br> 15.12.19: 60%<br> 19.01.20 | - |
+| BA-8.1 | Storyboard Dokument User Storys hinzufügen | Alle | 02.02.20: 30% | - |
 | BA-5 | Projektplan | NS | 27.10.19: 20%<br> 03.11.19: 40%<br> 17.11.19: 50%<br> 01.12.19: 60%<br> 19.01.20: 70% | Anpassung an Ist Zustand |
-| BA-9 | Pflichtenheft | NS, HB, FS, JH | 24.11.19: 7,5%<br> 12.01.20: 20%<br> 19.01.20: 70% | - |
-| BA-9.2 | Pflichtenheft Datenmodell | HB | 26.01.20: 20% | - |
+| BA-9 | Pflichtenheft | NS, HB, FS, JH, JK | 24.11.19: 7,5%<br> 12.01.20: 20%<br> 19.01.20: 70%<br> 02.02.20: 75% | - |
+| BA-9.2 | Pflichtenheft Datenmodell | HB | 26.01.20: 20%<br> 02.02.20: 50% | - |
 | BA-11 | GUI Prototype | NS, JS | 05.01.20: 10%<br> 21.01.20: 20% | - |
-| BA-12 | Traceabillity Map | JK | 19.01.20: 20% | - |
-| BA-13 | Mastertestplan | JM | 26.01.20: 20% | - |
+| BA-12 | Traceabillity Map | JK | 19.01.20: 20%<br> 02.02.20: 40% | - |
+| BA-13 | Mastertestplan | JM | 26.01.20: 20%<br> 02.02.20: 40% | - |
 
 <br>
 
@@ -136,7 +144,7 @@ sind für das Projekt
 |------|-------|----------|------------|---------|
 | BA-1 | Project Charter | Alle | 27.10.19: 100% | - |
 | BA-2 | Usecase Diagramm | HB | 27.10.19: 100% | - |
-| BA-7 | Einrichtung Github | HB | 27.10.19: 100% | - |Erster Entwurf
+| BA-7 | Einrichtung Github | HB | 27.10.19: 100% | - | Erster Entwurf |
 | BA-5.1 | Projektplan Baseline Analyse | NS | 27.10.19: 50%<br> 03.10.19: 100% | - |
 | BA-8.2 | Storyboard Check-In | HB | 17.11.19: 60%<br> 01.12.19: 100%| Kommentare hinzugefügt |
 | BA-3 | Lastenheft | FS, JM | 27.10.19: 20%<br> 03.11.19: 50%<br> 10.11.19: 60%<br> 17.11.19: 90%<br> 22.12.19: 100% | - |
@@ -157,3 +165,4 @@ sind für das Projekt
 | BA-11.3 | GUI Prototype Navigation Mitarbeiter Website | NS | 26.01.20: 100% | - |
 | BA-11.5 | GUI Prototype Account Registrierung Kunden Website | JS | 26.01.20: 100% |
 | BA-11.8 | GUI Prototype Account Einstellungen | JS | 26.01.20: 100% |
+| BA-11.9 | GUI Prototype Zeiterfassung hinzufügen | NS | 02.02.20: 100% |
