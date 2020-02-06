@@ -5,7 +5,7 @@
 | **Projektverantwortlicher** | Niklas Studer |
 | **Verantwortlicher Storyboards** | Alle |
 | **Erstellt am** | 06.12.2019 |
-| **Zuletzt geändert** | 01.02.2020 |
+| **Zuletzt geändert** | 06.02.2020 |
 | **Bearbeitungszustand** | In Bearbeitung |
 | **Dokumentbezeichnung** | Storyboards.md |
 
@@ -20,6 +20,11 @@
 | 0.6 | 19.12.2019 | Julia Merettig | Kommentierte Storyboards hinzugefügt |
 | 0.7 | 20.12.2019 | Hannes Braun | Login hinzugefügt |
 | 0.8 | 01.02.2020 | alle | Überarbeitung der Storyboards bzw. User Stories |
+| 0.8.1 | 06.02.2020 | Hannes Braun | Hinweis bzgl. Fehlermeldungen hinzugefügt |
+
+**Wichtiger Hinweis für alle Benutzeroberflächen:** grundsätzlich wird versucht unsinnige Eingaben der Benutzer möglichst zu verhindern. Dies kann zum Beispiel durch rotes Markieren der Felder mit falschem Inhalt oder Anzeige einer Fehlermeldung passieren. Ein Beispiel wäre die Eingabe einer E-Mail-Adresse, welche kein @-Zeichen beinhaltet.
+Hierzu zählen neben unsinnigen Benutzereingaben auch Fehlermeldungen des Systems, die nicht schon direkt aus der GUI hearus ersichtlich sind. Hierfür wäre ein Beispiel die falsche Eingabe des Passworts beim Login.
+Im Folgenden wurde aus Gründen der Redundanz darauf verzichtet diese Information in jedes Storyboard zu übernehmen.
 
 ## Sitemap (Kundenansicht)
 **Autor:** Julia Merettig
