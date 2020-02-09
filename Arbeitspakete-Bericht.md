@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 02.02.2020
+**Datum:** 09.02.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -118,9 +118,17 @@ sind für das Projekt
 
 **Datum:** 28.01.2020 19:00-20:00 Uhr
 
-**Anwesenheit:** NS, JS, HB, JM, 
+**Anwesenheit:** NS, JS, HB, JM
+
 **Thema:** Besprechung Pflichtenheft, Storyboards
 , Datenmodell und Verteilung weiterer Aufgaben
+<br>
+
+**Datum:** 05.02.2020 19:00-20:00 Uhr
+
+**Anwesenheit:** NS, JS, HB, JM, JK, FS
+
+**Thema:** Besprechung Datenmodell und GUI Prototype
 <br>
 
 ## Laufende Aufgaben:
@@ -131,11 +139,11 @@ sind für das Projekt
 | BA-8.1 | Storyboard Dokument User Storys hinzufügen | Alle | 02.02.20: 30% | - |
 | BA-5 | Projektplan | NS | 27.10.19: 20%<br> 03.11.19: 40%<br> 17.11.19: 50%<br> 01.12.19: 60%<br> 19.01.20: 70% | Anpassung an Ist Zustand |
 | BA-9 | Pflichtenheft | NS, HB, FS, JH, JK | 24.11.19: 7,5%<br> 12.01.20: 20%<br> 19.01.20: 70%<br> 02.02.20: 75% | - |
-| BA-9.2 | Pflichtenheft Datenmodell | HB | 26.01.20: 20%<br> 02.02.20: 50% | - |
+| BA-9.2 | Pflichtenheft Datenmodell | HB | 26.01.20: 20%<br> 02.02.20: 50%<br> 09.02.20: 70% | - |
 | BA-11 | GUI Prototype | NS, JS | 05.01.20: 10%<br> 21.01.20: 20% | - |
 | BA-12 | Traceabillity Map | JK | 19.01.20: 20%<br> 02.02.20: 40% | - |
-| BA-13 | Mastertestplan | JM | 26.01.20: 20%<br> 02.02.20: 40% | - |
-
+| BA-13 | Mastertestplan | JM | 26.01.20: 20%<br> 02.02.20: 40%<br> 09.02.20: 50% | - |
+| BA-11.10 | GUI Prototype Passagiere hinzufügen | FS | 09.02.20: 50% | - |
 <br>
 
 ## Abgeschlossene Aufgaben diese Woche:
@@ -166,3 +174,4 @@ sind für das Projekt
 | BA-11.5 | GUI Prototype Account Registrierung Kunden Website | JS | 26.01.20: 100% |
 | BA-11.8 | GUI Prototype Account Einstellungen | JS | 26.01.20: 100% |
 | BA-11.9 | GUI Prototype Zeiterfassung hinzufügen | NS | 02.02.20: 100% |
+| BA-11.13 | GUI Prototype Übersicht über gebuchte Flüge | NS | 09.02.20: 100% |
