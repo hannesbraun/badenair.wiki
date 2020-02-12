@@ -6,7 +6,7 @@ Mastertestplan
 | **Projektverantwortlicher**     | Niklas Studer                     |
 | **Verantwortlicher Mastertestplan** | Julia Merettig |
 | **Erstellt am**                 | 14.01.2020                        |
-| **Zuletzt geändert**            | 30.01.2020                         |
+| **Zuletzt geändert**            | 12.02.2020                         |
 | **Bearbeitungszustand**         | In Bearbeitung                    |
 | **Dokumentbezeichnung**         | Mastertestplan.md                     |
 ### Historie der Dokumentversionen
@@ -18,6 +18,7 @@ Mastertestplan
 | 0.3     | 26.01.2020 | Julia Merettig | Inhalte hinzugefügt                                             |
 | 0.4     | 28.01.2020 | Julia Merettig | Inhalte hinzugefügt                                             |
 | 0.5     | 30.01.2020 | Julia Merettig | Inhalte hinzugefügt                                             |
+| 0.6     | 12.02.2020 | Julia Merettig | Inhalte erweitert                                             |
 
 
 ### Einleitung
@@ -25,6 +26,7 @@ Das Dokument analysiert auf Basis der Risikoanalyse Art und Umfang des benötigt
 
 ### Produktrisiken
 Das Kapitel beschäftigt sich mit den in ermittelten Produktrisiken der Risikoanalyse. Auf jeden Punkt wird einzeln eingegangen. Begonnen wird mit einer kurzen Übersicht über die ermittelten Risiken, woraus Schlüsse für den Testvorgang gezogen werden.
+Es wird ein Wert zwischen 0 (kein Testumfang) bis 6 (hoher Testumfang) für den Testumfang ermittelt, der als Leitfaden gelten soll.
 #### Tec-01
 ##### Risiko
 | | |
@@ -34,7 +36,10 @@ Das Kapitel beschäftigt sich mit den in ermittelten Produktrisiken der Risikoan
 | **Risiko** | 3 |
 | **Behandlung und Kontrolle** | Passwortvorgaben und Sicherheitsstandards einhalten |
 ##### Testvorgehen
+Unberechtigter Zugriff auf das System bietet eine Sicherheitsgefahr für die Daten der Kunden und mitarbeiter, sowie für den Ablauf des Flugbetriebs. Daher werden mindestens zwei unterschiedliche Testverfahren angewandt:
 Erstellung eines entsprechenden Unittests, sowie wiederholtes manuelles Testen.
+
+Testumfang: 4
 
 #### Tec-02
 ##### Risiko
@@ -45,8 +50,10 @@ Erstellung eines entsprechenden Unittests, sowie wiederholtes manuelles Testen.
 | **Risiko** | 3 |
 | **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
 ##### Testvorgehen
+Menschliches Versagen, dass nicht durch intelligenz des Systems behoben werden kann. Es können ausschließlich die Mittel zur Behebung dieses Versagens getestet werden:
 Wiederholtes manuelles Testen.
-Testumfang: 
+
+Testumfang: 2
 
 #### Tec-03
 ##### Risiko
@@ -57,7 +64,10 @@ Testumfang:
 | **Risiko** | 3 |
 | **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
 ##### Testvorgehen
+Menschliches Versagen, dass nicht durch intelligenz des Systems behoben werden kann. Es können ausschließlich die Mittel zur Behebung dieses Versagens getestet werden:
 Wiederholtes manuelles Testen.
+
+Testumfang: 2
 
 #### Tec-04
 ##### Risiko
@@ -68,7 +78,10 @@ Wiederholtes manuelles Testen.
 | **Risiko** | 2 |
 | **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
 ##### Testvorgehen
+Menschliches Versagen, dass nicht durch intelligenz des Systems behoben werden kann. Es können ausschließlich die Mittel zur Behebung dieses Versagens getestet werden:
 Wiederholtes manuelles Testen.
+
+Testumfang: 2
 
 #### Tec-05
 ##### Risiko
@@ -79,7 +92,10 @@ Wiederholtes manuelles Testen.
 | **Risiko** | 3 |
 | **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
 ##### Testvorgehen
+Menschliches Versagen, dass nicht durch intelligenz des Systems behoben werden kann. Es können ausschließlich die Mittel zur Behebung dieses Versagens getestet werden:
 Wiederholtes manuelles Testen.
+
+Testumfang: 2
 
 #### Tec-06
 ##### Risiko
@@ -90,7 +106,10 @@ Wiederholtes manuelles Testen.
 | **Risiko** | 2 |
 | **Behandlung und Kontrolle** | Flugleiter muss die Möglichkeit haben den Vorschalg abzulehnen |
 ##### Testvorgehen
+Da das System nie alle Faktoren einbeziehen kann, muss der Benutzer die Möglichkeit haben, falsche Vorgehen abzulehnen. Diese Funktion kann getestet werden:
 Wiederholtes manuelles Testen.
+
+Testumfang: 2
 
 #### Tec-07
 ##### Risiko
@@ -101,7 +120,9 @@ Wiederholtes manuelles Testen.
 | **Risiko** | 3 |
 | **Behandlung und Kontrolle** | Flugleiter muss manuell planen |
 ##### Testvorgehen
-Wiederholtes manuelles Testen.
+Die Überbenutzung eines Flugzeuges kann zu Risiken führen, die verhindert werden müssen. Das Testen muss wiederholt manuell vorgenommen werden.
+
+Testumfang: 3
 
 #### Tec-08
 ##### Risiko
@@ -112,7 +133,9 @@ Wiederholtes manuelles Testen.
 | **Risiko** | 3 |
 | **Behandlung und Kontrolle** | Flugleiter muss manuell planen |
 ##### Testvorgehen
-Entsprechende Unit Tests.
+Durch korrekte Implementierung des Algorithmus' kann dieses Risiko vermieden werden. Daher wird anhand von entsprechenden Unit Tests der Algorithmus getestet.
+
+Testumfang: 2
 
 #### Tec-09
 ##### Risiko
@@ -123,7 +146,9 @@ Entsprechende Unit Tests.
 | **Risiko** | 3 |
 | **Behandlung und Kontrolle** | Flugleiter muss die Piloten direkt informieren (über Telefon) |
 ##### Testvorgehen
-Manuelles Testen
+Fehler in der Kommunikation können weitreichende Folgen haben. Daher gilt es, dieses Risiko durch manuelles Testen zu minimieren.
+
+Testumfang: 3
 
 #### Tec-10
 ##### Risiko
@@ -134,7 +159,9 @@ Manuelles Testen
 | **Risiko** | 2 |
 | **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
 ##### Testvorgehen
-Manuelles Testen.
+Kein sicherheitskritisches Risiko sollte mit manuellem Testen minimiert werden.
+
+Testumfang: 1
 
 #### Tec-11
 ##### Risiko
