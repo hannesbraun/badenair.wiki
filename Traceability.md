@@ -1,3 +1,22 @@
+Traceabillity Map
+----------
+
+| **Projektbezeichnung**          | BadenAir                          |
+|---------------------------------|-----------------------------------|
+| **Projektverantwortlicher**     | Niklas Studer                     |
+| **Verantwortlicher Mastertestplan** | Jonas Kienzle |
+| **Erstellt am**                 | 02.01.2020                        |
+| **Zuletzt geändert**            | 12.02.2020                        |
+| **Bearbeitungszustand**         | In Bearbeitung                    |
+| **Dokumentbezeichnung**         | Traceabillity.md                  |
+### Historie der Dokumentversionen
+
+| Version | Datum      | Autor | Änderungsgrund/Bemerkungen                                 |
+|---------|------------|-----------------------------------|------------------------------------------------------------|
+| 0.1     | 02.01.2020 | Jonas Kienzle | Ersterstellung |
+| 0.2     | 23.01.2020 | Jonas Kienzle | Hinzufügen von Akzptanztests |
+
+
 | Anforderungen | Akzeptanztests | Spezifikationen |
 |---------------|----------------|-----------------|
 |FA1.1 | AT1.1| FA1.1 |
