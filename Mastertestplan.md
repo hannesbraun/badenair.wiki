@@ -6,7 +6,7 @@ Mastertestplan
 | **Projektverantwortlicher**     | Niklas Studer                     |
 | **Verantwortlicher Mastertestplan** | Julia Merettig |
 | **Erstellt am**                 | 14.01.2020                        |
-| **Zuletzt geändert**            | 12.02.2020                         |
+| **Zuletzt geändert**            | 16.02.2020                         |
 | **Bearbeitungszustand**         | In Bearbeitung                    |
 | **Dokumentbezeichnung**         | Mastertestplan.md                     |
 ### Historie der Dokumentversionen
@@ -19,6 +19,7 @@ Mastertestplan
 | 0.4     | 28.01.2020 | Julia Merettig | Inhalte hinzugefügt                                             |
 | 0.5     | 30.01.2020 | Julia Merettig | Inhalte hinzugefügt                                             |
 | 0.6     | 12.02.2020 | Julia Merettig | Inhalte erweitert                                             |
+| 0.7     | 16.02.2020 | Julia Merettig | Inhalte erweitert                                             |
 
 
 ### Einleitung
@@ -172,7 +173,10 @@ Testumfang: 1
 | **Risiko** | 1 |
 | **Behandlung und Kontrolle** | Die Urlaubwünsche müssen der Personalabteilung per E-Mail mitgeteilt werden |
 ##### Testvorgehen
-Manuelles Testen und Integrationstests von Urlaubsplanung bis Urlaubsbewilligung.
+Kein sicherheitskritisches Risiko. Zudem, da Mitarbeiter auf Bewilligung des Urlaubs warten müssen, wird solch ein Fehler entdeckt werden. Es handelt sich ausschließlich um ein Problem für reibungslosen Ablauf.
+Das Risiko soll über manuelles Testen und Integrationstests von Urlaubsplanung bis Urlaubsbewilligung minimiert werden.
+
+Testumfang: 3
 
 #### Tec-12
 ##### Risiko
@@ -183,7 +187,10 @@ Manuelles Testen und Integrationstests von Urlaubsplanung bis Urlaubsbewilligung
 | **Risiko** | 2 |
 | **Behandlung und Kontrolle** | Schichtplan wird von Personalabteilung geprüft und wird bei Bedarf abgeändert |
 ##### Testvorgehen
+Da unmögliche Urlaubswünsche von der zu bewilligenden Instanz ohnehin abgelehnt werden, entsteht hier kein sicherheitskritisches Risiko. Testverfahren:
 Manuelles Testen.
+
+Testumfang: 1
 
 #### Tec-13
 ##### Risiko
@@ -194,7 +201,10 @@ Manuelles Testen.
 | **Risiko** | 1 |
 | **Behandlung und Kontrolle** | Schichtplan wird von Personalabteilung geprüft und wird bei Bedarf abgeändert |
 ##### Testvorgehen
-Manuelles Testen.
+Das Risiko kann zu Schwierigkeiten vor Ort führen.
+Integrationstests der gesamten Schichtplanerstellung und manuelles Testen.
+
+Testumfang: 3
 
 #### Tec-14
 ##### Risiko
@@ -205,7 +215,11 @@ Manuelles Testen.
 | **Risiko** | 4 |
 | **Behandlung und Kontrolle** | Fluggäste müssen über andere Wege (z.B. Lautsprecherdurchsagen) informiert werden |
 ##### Testvorgehen
+Das Erreichen des Fluges ist elementar für die Fluggäste, daher sicherheitskritisches Risiko.
+Getestet wird über:
 Integrationstests und Stresstest bei Simulation einer Krisensituation von mehreren Flugänderungen.
+
+Testumfang: 4
 
 #### Tec-15
 ##### Risiko
@@ -216,7 +230,10 @@ Integrationstests und Stresstest bei Simulation einer Krisensituation von mehrer
 | **Risiko** | 3 |
 | **Behandlung und Kontrolle** | Account des Nutzers wird gelöscht und Schaden durch den Admin behoben |
 ##### Testvorgehen
+Sicherheitskritisch für Daten des Personals, muss unbedingt verhindert werden.
 Stresstest bei viel Belastung.
+
+Testumfang: 4
 
 #### Tec-16
 ##### Risiko
@@ -229,6 +246,8 @@ Stresstest bei viel Belastung.
 ##### Testvorgehen
 Menschliches Versagen/Unehrlichkeit, kann durch Testen nicht behoben oder eingeschränkt werden.
 
+Testumfang: 0
+
 #### Tec-17
 ##### Risiko
 | | |
@@ -240,6 +259,8 @@ Menschliches Versagen/Unehrlichkeit, kann durch Testen nicht behoben oder einges
 ##### Testvorgehen
 Menschliches Versagen, kann durch Testen nicht behoben oder eingeschränkt werden.
 
+Testumfang: 0
+
 #### Tec-18
 ##### Risiko
 | | |
@@ -249,7 +270,10 @@ Menschliches Versagen, kann durch Testen nicht behoben oder eingeschränkt werde
 | **Risiko** | 6 |
 | **Behandlung und Kontrolle** | Flugleiter hat die Möglichkeit die Start/Landezeitpunkte der Piloten einzusehen |
 ##### Testvorgehen
+Kann zu ernsthaften und sicherheitskritischen Situationen führen. Risiko muss minimiert werden.
 Manuelles Testen.
+
+Testumfang: 3
 
 #### Tec-19
 ##### Risiko
@@ -260,7 +284,10 @@ Manuelles Testen.
 | **Risiko** | 1 |
 | **Behandlung und Kontrolle** | Kunde muss über Telefongespäch Buchung vornehmen |
 ##### Testvorgehen
+Kann Kundenverlust bedeuten, sollte daher verhindert werden.
 Stresstest bei Hochbetrieb.
+
+Testumfang: 3
 
 #### Tec-20
 ##### Risiko
@@ -271,7 +298,10 @@ Stresstest bei Hochbetrieb.
 | **Risiko** | 1 |
 | **Behandlung und Kontrolle** | Kunde muss sich neu Registrieren |
 ##### Testvorgehen
+Nicht sicherheitskritisch, aber mühsamer Fehler. Risiko minimieren durch:
 Stresstest bei Hochbetrieb.
+
+Testumfang: 3
 
 #### Tec-21
 ##### Risiko
@@ -431,7 +461,7 @@ Manuelles Testen.
 |Tec-10   	|X   	|   	|   	|   	|
 |Tec-11   	|X   	|   	|X   	|   	|
 |Tec-12   	|X   	|   	|   	|   	|
-|Tec-13   	|X   	|   	|   	|   	|
+|Tec-13   	|X   	|   	|X   	|   	|
 |Tec-14   	|   	|   	|X   	|X   	|
 |Tec-15   	|   	|   	|   	|X   	|
 |Tec-16   	|   	|   	|   	|   	|
