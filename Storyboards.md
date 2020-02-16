@@ -21,6 +21,7 @@
 | 0.7 | 20.12.2019 | Hannes Braun | Login hinzugefügt |
 | 0.8 | 01.02.2020 | alle | Überarbeitung der Storyboards bzw. User Stories |
 | 0.8.1 | 06.02.2020 | Hannes Braun | Hinweis bzgl. Fehlermeldungen hinzugefügt |
+| 0.9 | 16.02.2020 | Niklas Studer | Kommentierte Flugauswahl hinzugefügt |
 
 **Wichtiger Hinweis für alle Benutzeroberflächen:** grundsätzlich wird versucht unsinnige Eingaben der Benutzer möglichst zu verhindern. Dies kann zum Beispiel durch rotes Markieren der Felder mit falschem Inhalt oder Anzeige einer Fehlermeldung passieren. Ein Beispiel wäre die Eingabe einer E-Mail-Adresse, welche kein @-Zeichen beinhaltet.
 Hierzu zählen neben unsinnigen Benutzereingaben auch Fehlermeldungen des Systems, die nicht schon direkt aus der GUI hearus ersichtlich sind. Hierfür wäre ein Beispiel die falsche Eingabe des Passworts beim Login.
@@ -60,6 +61,7 @@ Im Folgenden wurde aus Gründen der Redundanz darauf verzichtet diese Informatio
 ### Auswahl der Flüge
 **Autor:** Niklas Studer
 ![Storyboard: Flugauswahl](storyboards/Flugauswahl.png "Flugauswahl")
+In der Flugauswahl wird dem Kunden die gefunden Flüge nach der Suche angezeigt. Die einzelnen Flüge werden in einer Liste angezeigt. Ein Flug enthält die wichtigsten Daten für den Kunden, darunter die Flugzeit, der Start und Ziel Flughafen, das Abreisedatum/Uhrzeit, der Preis und die Personenanzahl. Beim Betätigen des Buchen Buttons wird dieser Flug ausgewählt und auf die Passagierübersicht weitergeleitet. Hat der Kunde in der Suche Hin- und Rückflug ausgewählt, werden zuerst die Rückflüge angezeigt. Erst nach der Auswahl des Rückfluges wird weiter geleitet. Durch den Zurück und Weiter Button lässt sich zwischen Hin- und Rückflug Ansicht wechseln, sowie zurück zur Flugübersicht oder weiter zur Passagierübersicht navigieren.
 
 ### Passagierdaten eingeben
 **Autor:** Hannes Braun, Julia Merettig
