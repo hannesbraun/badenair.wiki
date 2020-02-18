@@ -4,10 +4,10 @@
 | **Projektbezeichnung**          | BadenAir                          |
 |---------------------------------|-----------------------------------|
 | **Projektverantwortlicher**     | Niklas Studer |
-| **Verantwortlicher Pflichtenheft** | Denis Block, Janes Heuberger |
+| **Verantwortlicher Akzeptanztest** | Denis Block, Janes Heuberger |
 | **Erstellt am**                 | 09.12.2019 |
-| **Zuletzt geändert**            | 09.12.2019 |
-| **Bearbeitungszustand**         | In Bearbeitung |
+| **Zuletzt geändert**            | 18.02.2020 |
+| **Bearbeitungszustand**         | Abgeschlossen |
 | **Dokumentbezeichnung**         | Akzeptanztest.md |
 
 ### Historie der Dokumentversionen
