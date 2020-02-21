@@ -6,7 +6,7 @@ Mastertestplan
 | **Projektverantwortlicher**     | Niklas Studer                     |
 | **Verantwortlicher Mastertestplan** | Julia Merettig |
 | **Erstellt am**                 | 14.01.2020                        |
-| **Zuletzt geändert**            | 16.02.2020                         |
+| **Zuletzt geändert**            | 21.02.2020                         |
 | **Bearbeitungszustand**         | In Bearbeitung                    |
 | **Dokumentbezeichnung**         | Mastertestplan.md                     |
 ### Historie der Dokumentversionen
@@ -20,6 +20,7 @@ Mastertestplan
 | 0.5     | 30.01.2020 | Julia Merettig | Inhalte hinzugefügt                                             |
 | 0.6     | 12.02.2020 | Julia Merettig | Inhalte erweitert                                             |
 | 0.7     | 16.02.2020 | Julia Merettig | Inhalte erweitert                                             |
+| 0.8     | 21.02.2020 | Julia Merettig | Inhalte erweitert, Umbenennung "manuelles Testen" in "Systemtests"                                             |
 
 
 ### Einleitung
@@ -38,7 +39,7 @@ Es wird ein Wert zwischen 0 (kein Testumfang) bis 6 (hoher Testumfang) für den 
 | **Behandlung und Kontrolle** | Passwortvorgaben und Sicherheitsstandards einhalten |
 ##### Testvorgehen
 Unberechtigter Zugriff auf das System bietet eine Sicherheitsgefahr für die Daten der Kunden und mitarbeiter, sowie für den Ablauf des Flugbetriebs. Daher werden mindestens zwei unterschiedliche Testverfahren angewandt:
-Erstellung eines entsprechenden Unittests, sowie wiederholtes manuelles Testen.
+Erstellung eines entsprechenden Unittests, sowie wiederholtes durchführen von Systemtests.
 
 Testumfang: 4
 
@@ -52,7 +53,7 @@ Testumfang: 4
 | **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
 ##### Testvorgehen
 Menschliches Versagen, dass nicht durch intelligenz des Systems behoben werden kann. Es können ausschließlich die Mittel zur Behebung dieses Versagens getestet werden:
-Wiederholtes manuelles Testen.
+Wiederholtes durchführen von Systemtests.
 
 Testumfang: 2
 
@@ -66,7 +67,7 @@ Testumfang: 2
 | **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
 ##### Testvorgehen
 Menschliches Versagen, dass nicht durch intelligenz des Systems behoben werden kann. Es können ausschließlich die Mittel zur Behebung dieses Versagens getestet werden:
-Wiederholtes manuelles Testen.
+Wiederholtes durchführen von Systemtests.
 
 Testumfang: 2
 
@@ -80,7 +81,7 @@ Testumfang: 2
 | **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
 ##### Testvorgehen
 Menschliches Versagen, dass nicht durch intelligenz des Systems behoben werden kann. Es können ausschließlich die Mittel zur Behebung dieses Versagens getestet werden:
-Wiederholtes manuelles Testen.
+Wiederholtes durchführen von Systemtests.
 
 Testumfang: 2
 
@@ -94,7 +95,7 @@ Testumfang: 2
 | **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
 ##### Testvorgehen
 Menschliches Versagen, dass nicht durch intelligenz des Systems behoben werden kann. Es können ausschließlich die Mittel zur Behebung dieses Versagens getestet werden:
-Wiederholtes manuelles Testen.
+Wiederholtes durchführen von Systemtests.
 
 Testumfang: 2
 
@@ -108,7 +109,7 @@ Testumfang: 2
 | **Behandlung und Kontrolle** | Flugleiter muss die Möglichkeit haben den Vorschalg abzulehnen |
 ##### Testvorgehen
 Da das System nie alle Faktoren einbeziehen kann, muss der Benutzer die Möglichkeit haben, falsche Vorgehen abzulehnen. Diese Funktion kann getestet werden:
-Wiederholtes manuelles Testen.
+Wiederholtes durchführen von Systemtests.
 
 Testumfang: 2
 
@@ -121,7 +122,7 @@ Testumfang: 2
 | **Risiko** | 3 |
 | **Behandlung und Kontrolle** | Flugleiter muss manuell planen |
 ##### Testvorgehen
-Die Überbenutzung eines Flugzeuges kann zu Risiken führen, die verhindert werden müssen. Das Testen muss wiederholt manuell vorgenommen werden.
+Die Überbenutzung eines Flugzeuges kann zu Risiken führen, die verhindert werden müssen. Das Testen muss wiederholt durch Systemtests vorgenommen werden.
 
 Testumfang: 3
 
@@ -147,7 +148,7 @@ Testumfang: 2
 | **Risiko** | 3 |
 | **Behandlung und Kontrolle** | Flugleiter muss die Piloten direkt informieren (über Telefon) |
 ##### Testvorgehen
-Fehler in der Kommunikation können weitreichende Folgen haben. Daher gilt es, dieses Risiko durch manuelles Testen zu minimieren.
+Fehler in der Kommunikation können weitreichende Folgen haben. Daher gilt es, dieses Risiko durch Systemtests zu minimieren.
 
 Testumfang: 3
 
@@ -160,7 +161,7 @@ Testumfang: 3
 | **Risiko** | 2 |
 | **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
 ##### Testvorgehen
-Kein sicherheitskritisches Risiko sollte mit manuellem Testen minimiert werden.
+Kein sicherheitskritisches Risiko sollte mit Systemtests minimiert werden.
 
 Testumfang: 1
 
@@ -174,7 +175,7 @@ Testumfang: 1
 | **Behandlung und Kontrolle** | Die Urlaubwünsche müssen der Personalabteilung per E-Mail mitgeteilt werden |
 ##### Testvorgehen
 Kein sicherheitskritisches Risiko. Zudem, da Mitarbeiter auf Bewilligung des Urlaubs warten müssen, wird solch ein Fehler entdeckt werden. Es handelt sich ausschließlich um ein Problem für reibungslosen Ablauf.
-Das Risiko soll über manuelles Testen und Integrationstests von Urlaubsplanung bis Urlaubsbewilligung minimiert werden.
+Das Risiko soll über System- und Integrationstests von Urlaubsplanung bis Urlaubsbewilligung minimiert werden.
 
 Testumfang: 3
 
@@ -188,7 +189,7 @@ Testumfang: 3
 | **Behandlung und Kontrolle** | Schichtplan wird von Personalabteilung geprüft und wird bei Bedarf abgeändert |
 ##### Testvorgehen
 Da unmögliche Urlaubswünsche von der zu bewilligenden Instanz ohnehin abgelehnt werden, entsteht hier kein sicherheitskritisches Risiko. Testverfahren:
-Manuelles Testen.
+Systemtests.
 
 Testumfang: 1
 
@@ -202,7 +203,7 @@ Testumfang: 1
 | **Behandlung und Kontrolle** | Schichtplan wird von Personalabteilung geprüft und wird bei Bedarf abgeändert |
 ##### Testvorgehen
 Das Risiko kann zu Schwierigkeiten vor Ort führen.
-Integrationstests der gesamten Schichtplanerstellung und manuelles Testen.
+Integrationstests der gesamten Schichtplanerstellung und Systemtests.
 
 Testumfang: 3
 
@@ -271,7 +272,7 @@ Testumfang: 0
 | **Behandlung und Kontrolle** | Flugleiter hat die Möglichkeit die Start/Landezeitpunkte der Piloten einzusehen |
 ##### Testvorgehen
 Kann zu ernsthaften und sicherheitskritischen Situationen führen. Risiko muss minimiert werden.
-Manuelles Testen.
+Systemtests.
 
 Testumfang: 3
 
@@ -312,7 +313,10 @@ Testumfang: 3
 | **Risiko** | 2 |
 | **Behandlung und Kontrolle** | Admin wird benachrichtigt, falls Flüge ungewöhnlich leer (2 Tage vor Abflug und 20% der Plätze sind gebucht) sind |
 ##### Testvorgehen
-Manuelles Testen.
+Fehler kann zu finanziellen Einbusen führen. Aber nicht sicherheitskritisch.
+Systemtests.
+
+Testumfang: 3
 
 #### Tec-22
 ##### Risiko
@@ -323,7 +327,10 @@ Manuelles Testen.
 | **Risiko** | 2 |
 | **Behandlung und Kontrolle** | Bodenpersonal muss den Kuden helfen ihr Gepäck wiederzufinden |
 ##### Testvorgehen
-Manuelles Testen.
+Führt zu Unzufreidenheit des Kunden, sollte vermieden werden, aber nicht sicherheitskritisch.
+Systemtests.
+
+Testumfang: 3
 
 #### Tec-23
 ##### Risiko
@@ -334,7 +341,10 @@ Manuelles Testen.
 | **Risiko** | 3 |
 | **Behandlung und Kontrolle** | Account wird bei Ausweiskontrolle am Flughafen gesperrt |
 ##### Testvorgehen
-Manuelles Testen, Unit Tests, Integrationstest für gesamte Registrierung.
+Handelt es sich um Falschangaben des Benutzers, kann die Software nicht gegenwirken und die Schuld liegt mein Kunden. Ist es allerdings ein Systemfehler, sollte dieser Fehler weitestgehend ausräumbar sein und durch entsprechende Tests ganz verhindert werden:
+Systemtests, Unit Tests, Integrationstest für gesamte Registrierung.
+
+Testumfang: 2
 
 #### Tec-24
 ##### Risiko
@@ -345,7 +355,10 @@ Manuelles Testen, Unit Tests, Integrationstest für gesamte Registrierung.
 | **Risiko** | 1 |
 | **Behandlung und Kontrolle** | Kunde muss bei Flughafen anfragen, ob diese die Daten direkt ändern können |
 ##### Testvorgehen
-Manuelles Testen.
+Nicht-sicherheitskritisch, Risiko sollte allerdings minimiert werden:
+Wiederholtes Durchführen von Systemtests.
+
+Testumfang: 1
 
 #### Tec-25
 ##### Risiko
@@ -356,7 +369,10 @@ Manuelles Testen.
 | **Risiko** | 1 |
 | **Behandlung und Kontrolle** | Kunde kann beim Flughafenpersonal nachfragen |
 ##### Testvorgehen
-Manuelles Testen.
+Nicht-sicherheitskritisch, Risiko sollte allerdings minimiert werden:
+Systemtests.
+
+Testumfang: 1
 
 #### Tec-26
 ##### Risiko
@@ -367,7 +383,10 @@ Manuelles Testen.
 | **Risiko** | 1 |
 | **Behandlung und Kontrolle** | Account wird bei Ausweiskontrolle am Flughafen gesperrt |
 ##### Testvorgehen
-Manuelles Testen.
+Nicht sicherheitskritisch, da Check-In auch am Flughafen vorgenommen werden kann, aber ärgerlich für Kunden. Vermeidung durch:
+Systemtests.
+
+Testumfang: 2
 
 #### Tec-27
 ##### Risiko
@@ -378,7 +397,10 @@ Manuelles Testen.
 | **Risiko** | 3 |
 | **Behandlung und Kontrolle** | Kunde muss alle Flüge selbständig durchsuchen |
 ##### Testvorgehen
-Manuelles Testen.
+Bedeutet Mehraufwand für Kunden, aber nicht-sicherheitskritisch:
+Systemtests.
+
+Testumfang: 2
 
 #### Tec-28
 ##### Risiko
@@ -389,7 +411,10 @@ Manuelles Testen.
 | **Risiko** | 2 |
 | **Behandlung und Kontrolle** | Buchung muss direkt über den Flughafen getätigt werden |
 ##### Testvorgehen
-Manuelles Testen, Stresstest.
+Verhindert Ausführen des elementaren Zwecks der Kunden-Anwendung. Fehler sollte unbedingt vermieden werden:
+Systemtests, Stresstest.
+
+Testumfang: 4
 
 #### Tec-29
 ##### Risiko
@@ -400,7 +425,10 @@ Manuelles Testen, Stresstest.
 | **Risiko** | 1 |
 | **Behandlung und Kontrolle** | Buchungen werden automatisch vom System storniert |
 ##### Testvorgehen
-Manuelles Testen.
+Nicht sicherheitskritisch.
+Systemtests.
+
+Testumfang: 1
 
 #### Tec-30
 ##### Risiko
@@ -411,7 +439,10 @@ Manuelles Testen.
 | **Risiko** | 1 |
 | **Behandlung und Kontrolle** | Kunde wird auf anderen Platz gesetzt |
 ##### Testvorgehen
-Manuelles Testen.
+Nicht sicherheitskritisch, keine elementare Funktion. Sollte trotzdem für Komfort der Kunden verhindert werden:
+Systemtests.
+
+Testumfang: 1
 
 #### Tec-31
 ##### Risiko
@@ -420,9 +451,12 @@ Manuelles Testen.
 | **Nummer** | Tec-31 |
 | **Beschreibung** | Rechnung wird nicht versendet |
 | **Risiko** | 4 |
-| **Behandlung und Kontrolle** | Kann auf Nachfrage des Kunden ernuert versendet werden |
+| **Behandlung und Kontrolle** | Kann auf Nachfrage des Kunden erneuert versendet werden |
 ##### Testvorgehen
-Manuelles Testen.
+Das Erhalten der Rechnung ist elementar für den Vollzug des Geschäfts. Allerdings ist wiederholte Sendung kein Problem:
+Systemtests.
+
+Testumfang: 3
 
 #### Tec-32
 ##### Risiko
@@ -433,7 +467,10 @@ Manuelles Testen.
 | **Risiko** | 4 |
 | **Behandlung und Kontrolle** | Check in muss am Flughafen durchgeführt werden |
 ##### Testvorgehen
-Manuelles Testen.
+Risiko für Kunden zur pünktlichen Erreichung des Flugs. Sollte vermieden werden:
+Systemtests.
+
+Testumfang: 3
 
 #### Tec-33
 ##### Risiko
@@ -444,10 +481,13 @@ Manuelles Testen.
 | **Risiko** | 3 |
 | **Behandlung und Kontrolle** | Erstellung des Tagesplans muss manuell angestoßen werden |
 ##### Testvorgehen
-Manuelles Testen.
+Kann zu Verzögerung im gesamten Flugbetrieb führen, sollte vermieden werden:
+Systemtests.
+
+Testumfang: 3
 
 ### Übersicht
-|Nummer   	|Manuelles Testen|Unit Test|Integrationstest|Stresstest|
+|Nummer   	|Systemtests|Unit Test|Integrationstest|Stresstest|
 |---		|:-:	|:-:	|:-:	|:-:	|
 |Tec-01   	|X   	|X   	|   	|   	|
 |Tec-02   	|X   	|   	|   	|   	|
