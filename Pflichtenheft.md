@@ -6,7 +6,7 @@
 | **Projektverantwortlicher**     | Niklas Studer |
 | **Verantwortlicher Pflichtenheft** | Niklas Studer, Hannes Braun, Friedrich Schmidt, Janes Heuberger |
 | **Erstellt am**                 | 24.11.2019 |
-| **Zuletzt geändert**            | 01.02.2020 |
+| **Zuletzt geändert**            | 22.02.2020 |
 | **Bearbeitungszustand**         | In Bearbeitung |
 | **Dokumentbezeichnung**         | Pflichtenheft.md |
 
