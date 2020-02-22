@@ -20,6 +20,7 @@
 | 0.4 | 18.01.2020 | Janes Heuberger | Ergänzung FA1.*, FA2.4 - FA3.* |
 | 0.5 | 31.01.2020 | Jonas Kienzle | Genauere Formulierungen (FA2.2; FA2.3.*; FA2.4.*; FA4.1.5) |
 | 0.6 | 01.02.2020 | Hannes Braun | Erster Entwurf des Datenmodells hinzugefügt |
+| 0.6.1 | 22.02.2020 | Hannes Braun | Datenmodell an verschiedenen Stellen ergänzt |
 
 
 #	Zielbestimmung
@@ -113,15 +114,15 @@
 | FA12.1 | Kurze Response-Time mit Ladeanimation, damit der Benutzer sieht, dass das System im Hintergrund arbeitet. |
 | FA12.2 | Update des Betriebssituationsscreens für den Flugleiter alle 2 Minuten |
 
-#	Produkteinsatz
-##	Anwendungsbereiche
+# Produkteinsatz
+## Anwendungsbereiche
 Die Anwendung wird für eine kleine Fluggesellschaft am Flughafen Karlsruhe/Baden-Baden eingesetzt.
 
-##	Zielgruppen
+## Zielgruppen
 Die Kunden der Fluggesellschaft sollen die Anwendung nutzen können für die Buchung.
 Das Personal soll die Anwendung nutzen können für den internen Datenaustausch.
 
-##	Betriebsbedingungen
+## Betriebsbedingungen
 ### Eckdaten Flugzeuge
 - Die Fluggesellschaft verfügt über 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets
 - Die 5 Dash-8-400er haben ein Fassungsvermögen von maximal 68 Passagieren. Die 3 Dash-8-200er fassen maximal 38 Passagiere
@@ -137,7 +138,7 @@ Das Personal soll die Anwendung nutzen können für den internen Datenaustausch.
 - 10% der Arbeitszeit ist Bereitschaftsdienst
 - Techniker arbeiten in 3 Schichten 24h 7 Tage die Woche
 
-#	Qualitätsanforderungen
+# Qualitätsanforderungen
 
 | | Wichtigkeit |
 |-|---|
@@ -191,6 +192,7 @@ Folgende Daten werden zu einen Mitarbeiter gespeichert:
 * **Nachname**
 * **E-Mail** (*für Login*)
 * **Passwort** (*für Login*)
+* **geplante Schichten**
 * **Arbeitszeit** *anwesend*
 * **Bereitschaft**
 * **Urlaub**
@@ -213,6 +215,9 @@ Eine Buchung ist quasi ein Flug, ergänzt mit einigen zusätzlichen Informatione
 * **Mitreisende**
 * **Preis**
 
+Für jeden Mitreisenden wird ebenfalls der gewählte reservierte Sitzplatz gespeichert.
+
+
 ## Gepäckstück
 
 Ein Gepäckstück existiert für einen Flug und ist genau einem Mitreisenden zuzuordnen. Über ein Gepäckstück gibt es folgenden Informationen:
@@ -228,17 +233,30 @@ Zu einem Flugzeug gibt es folgende Daten:
 * **Geplante Flüge**
 * **Flugzeugtyp**
 
-## Schichtplan
+Aus dem Flugzeugtyp folgen statisch folgende Daten:
+* **Reichweite**
+* **Anzahl und Anordung der Sitzplätze**
 
-**To Do**
-*Oder bereits in geplanter Arbeitszeit bei Mitarbeiter enthalten?*
+## Flug
 
-#	Technische Produktumgebung
-##	Software
+Ein Flug hat in der Planung folgende Informationen:
+* **Startflughafen**
+* **Zielflughafen**
+* **Abflug (Zeit)**
+* **Ankunft (Zeit**
+* **Geplante Dauer**
+
+## Flugplan
+
+Der Flugplan ist eine Liste aus Flügen. Der Flugplan wiederholt sich jede Woche. Das bedeutet, dass wenn zum Beispiel ein Flug am Donnerstag in der einen Woche um 8 Uhr fliegt, dann fliegt auch in der nächsten Woche am Donnerstag ein Flug zum gleichen Ziel, zur gleichen Zeit.
+
+
+# Technische Produktumgebung
+## Software
 
 - Ubuntu Server
 - Web Browser (Chrome, Firefox, Safari, Edge)
 - Java 11
-- Angular 8
+- Angular 9
 - Spring
 - MySQL
