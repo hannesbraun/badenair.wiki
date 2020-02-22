@@ -207,6 +207,8 @@ Folgende Daten werden zu einen Mitarbeiter gespeichert:
 * **Datum & Zeit: Start**: geplant und tatsächlich
 * **Datum & Zeit: Landung**: geplant und tatsächlich
 * **Gepäckstücke** an Bord
+* **Zugeteiltes Personal** (Crew, Piloten)
+* **Flugzeug**
 
 ## Buchung
 
@@ -236,15 +238,6 @@ Zu einem Flugzeug gibt es folgende Daten:
 Aus dem Flugzeugtyp folgen statisch folgende Daten:
 * **Reichweite**
 * **Anzahl und Anordung der Sitzplätze**
-
-## Flug
-
-Ein Flug hat in der Planung folgende Informationen:
-* **Startflughafen**
-* **Zielflughafen**
-* **Abflug (Zeit)**
-* **Ankunft (Zeit**
-* **Geplante Dauer**
 
 ## Flugplan
 
