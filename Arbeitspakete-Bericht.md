@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 16.02.2020
+**Datum:** 23.02.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -133,6 +133,13 @@ sind für das Projekt
 
 <br>
 
+**Datum:** 18.02.2020 19:30-20:30 Uhr
+
+**Anwesenheit:** Alle + EN
+
+**Thema:** Besprechung Pflichtenheft GUI Prototyp
+
+<br>
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
@@ -144,8 +151,9 @@ sind für das Projekt
 | BA-9.2 | Pflichtenheft Datenmodell | HB | 26.01.20: 20%<br> 02.02.20: 50%<br> 09.02.20: 70% | - |
 | BA-11 | GUI Prototype | NS, JS, FS | 05.01.20: 10%<br> 21.01.20: 20%<br> 16.02.20: 50% | - |
 | BA-12 | Traceabillity Map | JK | 19.01.20: 20%<br> 02.02.20: 40% | - |
-| BA-13 | Mastertestplan | JM | 26.01.20: 20%<br> 02.02.20: 40%<br> 16.02.20: 50% | - |
+| BA-13 | Mastertestplan | JM | 26.01.20: 20%<br> 02.02.20: 40%<br> 16.02.20: 50%<br> 23.02.20: 75% | - |
 | BA-11.10 | GUI Prototype Passagiere hinzufügen | FS | 09.02.20: 50% | - |
+| BA-14 | Systemtests | JH, DB | 23.02.20: 50% | - |
 <br>
 
 ## Abgeschlossene Aufgaben diese Woche:
@@ -178,3 +186,4 @@ sind für das Projekt
 | BA-11.9 | GUI Prototype Zeiterfassung hinzufügen | NS | 02.02.20: 100% | - |
 | BA-11.13 | GUI Prototype Übersicht über gebuchte Flüge | NS | 09.02.20: 100% | - |
 | BA-11.14 | GUI Prototype Login hinzufügen | NS | 16.02.20: 100% | - |
+| BA-11.12 | GUI Prototype Wartungsergebnisse hinzufügen | NS | 23.02.20: 100% | - |
