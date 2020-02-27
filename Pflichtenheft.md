@@ -32,6 +32,7 @@
 | FA1.1 | In der Anwendung kann eingesehen werden welche Flugzeuge vorhanden sind. |
 | FA1.2 | In der Anwendung kann der Zustand jedes Flugzeuges abgerufen werden. |
 | FA1.3 | Die Dash-Flugzeuge fliegen Ziele im Umkreis von 1000 Meilen an, Jets Ziele bis zu 2500 Meilen. |
+| FA1.4 | Flugrouten verbinden den Flughafen in Baden-Baden mit anderen Flughäfen in einem Umkreis von 2500 Meilen. |
 | FA1.5 | Flugzeuge können anhand der Flugpläne in der Datenbank verfolgt werden. |
 | FA1.6 | Für Flugzeuge die defekt sind oder bei denen eine Wartung nötig ist, wird die nötige Maßnahme angeordnet. |
 | FA2.1 | Der Flugplan wird beim Systemstart manuell eingelesen. |
@@ -78,6 +79,7 @@
 | FA6.4.1 | Kunden können sich registrieren, Flüge suchen, buchen, den Check-In tätigen und sehen, ob das Gepäck unterwegs ist oder an welchem Flughafen es sich befindet |
 | FA6.4.2.1 | Ein Kunde kann sich über das Registrierungsformular Einen Account anlegen. Das Formular muss den Namen, Geburtsdatum, Anschrift, Zahlungsinformationen und Anmeldedaten enthalten |
 | FA6.4.2.2 | Kunden unter 18 Jahren können sich nicht im Kundenportal registrieren. Die Überprüfung erfolgt durch das Geburtsdatum. |
+| FA6.4.2.3 | Um ein Benutzerkonto anlegen zu können muss eine gültige Zahlungsmöglichkeit hinterlegt werden. |
 | FA6.4.3.1 | Ein eingeloggter Kunde kann seine persönlichen Daten einsehen und ändern |
 | FA6.4.3.2 | Ein eingeloggter Kunde kann seine getätigten Überweisungen im Kundeportal einsehen |
 | FA6.4.3.4 | Der Check-In ist direkt über das Kundenportal möglich | 
