@@ -22,6 +22,7 @@
 | 0.8 | 01.02.2020 | alle | Überarbeitung der Storyboards bzw. User Stories |
 | 0.8.1 | 06.02.2020 | Hannes Braun | Hinweis bzgl. Fehlermeldungen hinzugefügt |
 | 0.9 | 16.02.2020 | Niklas Studer | Kommentierte Flugauswahl hinzugefügt |
+| 1.0 | 03.03.2020 | Julia Merettig | Letzte kommentierte Storyboards hinzugefügt |
 
 **Wichtiger Hinweis für alle Benutzeroberflächen:** grundsätzlich wird versucht unsinnige Eingaben der Benutzer möglichst zu verhindern. Dies kann zum Beispiel durch rotes Markieren der Felder mit falschem Inhalt oder Anzeige einer Fehlermeldung passieren. Ein Beispiel wäre die Eingabe einer E-Mail-Adresse, welche kein @-Zeichen beinhaltet.
 Hierzu zählen neben unsinnigen Benutzereingaben auch Fehlermeldungen des Systems, die nicht schon direkt aus der GUI hearus ersichtlich sind. Hierfür wäre ein Beispiel die falsche Eingabe des Passworts beim Login.
@@ -91,13 +92,13 @@ In der Flugauswahl wird dem Kunden die gefunden Flüge nach der Suche angezeigt.
 Die Flugübersicht soll dem Flugleiter einen Überblick über die aktuelle Situation der Flugzeuge und deren Flüge geben. Es wird angezeigt ob zurzeit eine Störung vorliegt oder alles in Ordnung ist (Spalte Störung). Im Fall einer Störung wird der Flugleiter durch ein Icon darauf aufmerksam gemacht. Auf dieses Icon kann der Flugleiter klicken um mögliche Lösungen auszuwählen. Die nächsten zwei Spalten sind die Bezeichnung des Flugzeuges und dessen Status. Mögliche Statuswerte können z.B. sein: Im Flug, Wartend, In Reperatur. In der letzten Spalte werden die Flüge angezeigt. Für jeden Flug wird durch einen blauen Balken angezeigt wie weit dieser schon fortgeschritten ist. Weiterhin kann der Flugleiter auf einen Flug klicken um mehr Informationen über diesen zu erhalten.
 
 ## Eintragung Start/Landung für Piloten
-**Autor:** Janes Heuberger
+**Autor:** Janes Heuberger, Julia Merettig
 ![Storyboard: Eingabe der Start- und Landezeit eines Fluges für Piloten](storyboards/start_landing.png "Start- und Landezeit eintragen")
 
 ## Anwesenheitsplanung
 
 ### Stempeluhr
-**Autor:** Denis Block
+**Autor:** Denis Block, Julia Merettig
 ![Storyboard: Stempeluhr](storyboards/time_clock.png "Stempeluhr")
 
 ### Schichtplan
@@ -113,5 +114,5 @@ Die Flugübersicht soll dem Flugleiter einen Überblick über die aktuelle Situa
 ![Storyboard: Urlaubsplanung](storyboards/holiday_plan.png "Urlaubsplanung")
 
 ## Wartungsergebnisse eintragen (Techniker)
-**Autor:** Janes Heuberger
+**Autor:** Janes Heuberger, Julia Merettig
 ![Storyboard: Wartungsergebnisse der Flugzeugwartung eintragen](storyboards/maintenance_result.png "Wartungsergebnisse")
