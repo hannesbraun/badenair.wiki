@@ -6,7 +6,7 @@
 | **Projektverantwortlicher**     | Niklas Studer |
 | **Verantwortlicher Systemtests** | Denis Block, Janes Heuberger |
 | **Erstellt am**                 | 18.02.2020 |
-| **Zuletzt geändert**            | 18.02.2020 |
+| **Zuletzt geändert**            | 06.03.2020 |
 | **Bearbeitungszustand**         | In Bearbeitung |
 | **Dokumentbezeichnung**         | Systemtests.md |
 
@@ -15,6 +15,7 @@
 | Version | Datum      | Autor                             | Änderungsgrund/Bemerkungen                                 |
 |---------|------------|-----------------------------------|------------------------------------------------------------|
 | 0.1     | 18.02.2020 | Denis Block, Janes Heuberger      | Ersterstellung                                             |
+| 0.2     | 06.03.2020 | Denis Block, Janes Heuberger      | Ergänzungen                                                |
 
 ### Systemtests
 
@@ -22,13 +23,14 @@
 |-----------|----------------|-------------------------------------|-------------|
 |           |                | *Verwaltung der Flugzeuge und Motoren* |
 | ST1.1     | Flugleiter     | Als eingeloggter Flugleiter werden unter dem Reiter "Flugplan" alle Flugzeuge und deren Status angezeigt. | FA1.1, FA1.2, FA1.5, FA6.3.8.1, FA6.3.8.2, FA9 |
-| ST1.3     | System         | ? | FA1.3 |
+| ST1.3.1     | System         | Es gibt keine Flüge von Dash-Flugzeugen, die weiter als 1000 Meilen vom Flughafen entfernt sind. | FA1.3 |
+| ST1.3.2   | System         | Es gibt keine Flüge von Jet-Flugzeugen, die weiter als 2500 Meilen vom Flughafen entfernt sind. | FA1.3 |
 | ST1.6     | Personal    | Unter dem Reiter "Wartungsergebnisse" werden Wartungen angezeigt und durchgeführt. | FA1.6 |
 |           |                | *Verwaltung der Flüge* |
 | ST2.1     | System         | Nach Systemstart ist der vom Flugleiter eingegebene Flugplan unter dem Reiter "Flugplan" sichtbar. | FA2.1 |
-| ST2.2     | System         | ? | FA2.2 |
-| ST2.3     | System         | ? | FA2.3 |
-| ST2.4     | System         | ? | FA2.4 |
+| ST2.2     | System         | Die Einteilungen der Flugzeugrouten durch den Algorithmus sind fehlerfrei. | FA2.2 |
+| ST2.3     | System         | Es existieren alternative Lösungen für den Flugleiter unter dem Reiter "Flugplan", im Falle eines Notfalls. | FA2.3 |
+| ST2.4     | System         | Ergriffene Maßnahmen vom Flugleiter werden sofort auf den Flugplan angewendet. | FA2.4 |
 | ST2.5     | System         | In der Datenbank existiert der Flugplan und Schichtplan bis zu mindestens einem Jahr in der Zukunft. | FA2.5 |
 | ST2.6     | Kunden         | Ausgefallende Flüge werden in der Flugsuche nicht angezeigt. | FA2.6 |
 |           |                | *Verwaltung des Personals* |
@@ -38,7 +40,7 @@
 | ST3.2.2   | Personal    | Unter dem Reiter "Schichtplan" sind die Schichtpläne verfügbar. | FA3.2.2, FA6.3.1, FA6.3.4, FA6.3.5 |
 | ST3.2.3   | Personal    | Unter dem Reiter "Schichtplan" steht ab 10. jedes Monats der Schichtplan des Folgemonats zur Verfügung. | FA3.2.3 |
 |           |                | *Flugpreisgestaltung* |
-| ST4.1     | System         | ? | FA4.1 |
+| ST4.1     | System         | Der Flugpreis entspricht exakt dem originalen Flugpreis multipliziert mit einem Faktor, der sich aus den Formeln aus FA4.1.2 und FA4.1.4 ergibt. | FA4.1, FA4.1.2, FA4.1.4 |
 | ST4.2     | Kunden         | Es werden Promotion-Programme für eigene Flüge angezeigt. | FA4.2 |
 |           |                | *Benachrichtigung der Fluggäste* |
 | ST5.1     | Kunden         | Die Fluggäste eines Fluges erhalten automatisch eine Benachrichtigung per E-Mail, wenn sich ihr Flug ändert. | FA5.1, FA5.2 |
@@ -56,7 +58,7 @@
 | ST6.3.3   | Personal       | Unter dem Reiter "Zeiterfassung" kann der Angestellte zur Erfassung seiner Arbeitszeit Einsatzanfang und -ende eingeben. | FA6.3.3 |
 | ST6.3.6   | Pilot          | Unter dem Reiter "Zeiterfassung" kann der Pilot Start- und Landezeit eingeben. | FA6.3.6 |
 |           |                | *Sonstige Oberflächen* |
-| ST6.3.7   | Pilot          | ? | FA6.3.7 |
+| ST6.3.7   | Pilot          | Die Piloten könne die geschätzte Verzögerung ihres Fluges in (HH:MM) eintragen. Dieser Wert wird im System erfasst und auf den Flugplan angewendet. | FA6.3.7 |
 |           |                | *Kunden* |
 | ST6.4.1.1 | Kunden         | Kunden können sich unter "Login" > "Noch nicht Registriert?" registrieren. | FA6.4.1 |
 | ST6.4.1.2 | Kunden         | Auf der Startseite ist eine Flugsuche möglich. | FA6.4.1, FA6.4.4.1 |
@@ -87,7 +89,9 @@
 | ST7.1     | System         | Jeden Morgen um 4:00 Uhr steht ein aktualisierter Flugplan zur Verfügung. | FA7 |
 | ST7.2     | System         | Jeden Morgen um 4:00 Uhr steht eine volle Tagesstatistik des Vortags (Auslastung, Verfügbarkeit, Rentabilität) zur Verfügung. | FA7 |
 |           |                | *Simulation* |
-| ST8       | System         | ? | FA8 |
+| ST8.1     | System         | Nach Start der Simulation existieren Flug-, Passagier-, und Personaldaten. | FA8.1 |
+| ST8.2     | System         | Das simulierte Verhalten jeder Anwendergruppe entspricht exakt dem beschriebenen Verhalten der Storyboards. | FA8.2 |
+| ST8.3     | System         | Im Ausnahmezustand wird der Flugplan angepasst und alternative Lösungen für den Flugleiter angezeigt. | FA8.3 |
 |           |                | *Eckdaten Flugzeuge* |
 | ST9.1     | System         | Die Datenbank enthält 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets. | FA9.1 |
 | ST9.1.1.1 | System         | Eine Dash-8-400er ist ab einer Anzahl von 68 Passagieren ausgebucht (Keine Buchungen mehr möglich). | FA9.1.1 |
@@ -99,11 +103,12 @@
 |           |                | *Eckdaten Personal* |
 | ST11.1    | System         | Die Datenbank enthält folgendes Personal: 40 Dash-Piloten, 10-Jet-Piloten, 200 Kabinenpersonal, 30 Techniker, 20 Bodenpersonal. | FA11.1 |
 |           |                | *Arbeitszeiten* |
-| ST11.2.1  | Personal       | ? | FA11.2.1 |
-| ST11.2.2  | Personal       | ? | FA11.2.2 |
+| ST11.2.1.1  | Personal       | Kein Mitarbeiter arbeitet mehr als 40h pro Woche (+ 20% Überstunden). | FA11.2.1 |
+| ST11.2.1.2  | Personal       | Kein Pilot fliegt mehr als 20h pro Woche. | FA11.2.1 |
+| ST11.2.2  | Personal       | Kein Mitarbeiter macht mehr als 20% Überstunden. | FA11.2.2 |
 | ST11.2.3  | Personal       | Jeder Angestellte kann maximal 36 Tage Urlaub im Jahr anfragen. | FA11.2.3 |
-| ST11.2.4  | Personal       | ? | FA11.2.4 |
-| ST11.2.5  | Personal       | ? | FA11.2.5 |
+| ST11.2.4  | Personal       | Jeder Mitarbeiter hat 10% seiner jeweiligen Arbeitszeit Bereitschaftsdienst. | FA11.2.4 |
+| ST11.2.5  | Personal       | Es ist zu jedem Zeitpunkt mindestens ein Techniker verfügbar (falls nicht gerade alle im Einsatz sind). | FA11.2.5 |
 |           |                | *Benutzeranwendung* |
 | ST12.1.1  | Benutzeranwendung | Response-Time beträgt weniger als 1 Sekunde. | FA12.1 |
 | ST12.1.2  | Benutzeranwendung | Während Hintergrundarbeiten erscheint eine Ladeanimation. | FA12.1 |
