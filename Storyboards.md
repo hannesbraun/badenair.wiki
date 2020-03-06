@@ -5,7 +5,7 @@
 | **Projektverantwortlicher** | Niklas Studer |
 | **Verantwortlicher Storyboards** | Alle |
 | **Erstellt am** | 06.12.2019 |
-| **Zuletzt geändert** | 16.02.2020 |
+| **Zuletzt geändert** | 06.03.2020 |
 | **Bearbeitungszustand** | In Bearbeitung |
 | **Dokumentbezeichnung** | Storyboards.md |
 
@@ -23,6 +23,7 @@
 | 0.8.1 | 06.02.2020 | Hannes Braun | Hinweis bzgl. Fehlermeldungen hinzugefügt |
 | 0.9 | 16.02.2020 | Niklas Studer | Kommentierte Flugauswahl hinzugefügt |
 | 1.0 | 03.03.2020 | Julia Merettig | Letzte kommentierte Storyboards hinzugefügt |
+| 1.1 | 06.03.2020 | Hannes Braun | Genauere Fehlermeldungen hinzugefügt |
 
 **Wichtiger Hinweis für alle Benutzeroberflächen:** grundsätzlich wird versucht unsinnige Eingaben der Benutzer möglichst zu verhindern. Dies kann zum Beispiel durch rotes Markieren der Felder mit falschem Inhalt oder Anzeige einer Fehlermeldung passieren. Ein Beispiel wäre die Eingabe einer E-Mail-Adresse, welche kein @-Zeichen beinhaltet.
 Hierzu zählen neben unsinnigen Benutzereingaben auch Fehlermeldungen des Systems, die nicht schon direkt aus der GUI heraus ersichtlich sind. Hierfür wäre ein Beispiel die falsche Eingabe des Passworts beim Login.
