@@ -167,7 +167,6 @@ sind für das Projekt
 | BA-11 | GUI Prototype | NS, JS, FS | 05.01.20: 10%<br> 21.01.20: 20%<br> 16.02.20: 50%<br> 08.03.20: 65% | - |
 | BA-12 | Traceabillity Map | JK | 19.01.20: 20%<br> 02.02.20: 40%<br> 23.02.20: 60% | - |
 | BA-13 | Mastertestplan | JM | 26.01.20: 20%<br> 02.02.20: 40%<br> 16.02.20: 50%<br> 23.02.20: 75% | Abnahme Bereit |
-| BA-11.10 | GUI Prototype Passagiere hinzufügen | FS | 09.02.20: 50% | - |
 | BA-14 | Systemtests | JH, DB | 23.02.20: 50%<br> 08.03.20: 75% | Abnahme Bereit |
 <br>
 
@@ -209,3 +208,4 @@ sind für das Projekt
 | BA-11.11 | GUI Prototype Urlaubsplanung | NS | 08.03.20: 100% | - |
 | BA-11.18 | GUI Prototype Gepäckstatus aktualisieren | JS | 08.03.20: 100% | - |
 | BA-11.17 | GUI Prototype Bereitschaftsdienstplan | JS | 09.03.20: 100% | - |
+| BA-11.10 | GUI Prototype Passagiere hinzufügen | FS, NS | 09.02.20: 50%<br> 08.03.20: 100% | - |
