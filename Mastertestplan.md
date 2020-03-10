@@ -6,7 +6,7 @@ Mastertestplan
 | **Projektverantwortlicher**     | Niklas Studer                     |
 | **Verantwortlicher Mastertestplan** | Julia Merettig |
 | **Erstellt am**                 | 14.01.2020                        |
-| **Zuletzt geändert**            | 21.02.2020                         |
+| **Zuletzt geändert**            | 10.03.2020                         |
 | **Bearbeitungszustand**         | In Bearbeitung                    |
 | **Dokumentbezeichnung**         | Mastertestplan.md                     |
 ### Historie der Dokumentversionen
@@ -21,6 +21,7 @@ Mastertestplan
 | 0.6     | 12.02.2020 | Julia Merettig | Inhalte erweitert                                             |
 | 0.7     | 16.02.2020 | Julia Merettig | Inhalte erweitert                                             |
 | 0.8     | 21.02.2020 | Julia Merettig | Inhalte erweitert, Umbenennung "manuelles Testen" in "Systemtests"                                             |
+| 1.0     | 10.03.2020 | Julia Merettig | Inhalte hinzugefügt, insbesondere Integrationstests betreffend |
 
 
 ### Einleitung
@@ -300,7 +301,7 @@ Testumfang: 3
 | **Behandlung und Kontrolle** | Kunde muss sich neu Registrieren |
 ##### Testvorgehen
 Nicht sicherheitskritisch, aber mühsamer Fehler. Risiko minimieren durch:
-Stresstest bei Hochbetrieb.
+Integrationstests, Stresstest bei Hochbetrieb.
 
 Testumfang: 3
 
@@ -328,7 +329,7 @@ Testumfang: 3
 | **Behandlung und Kontrolle** | Bodenpersonal muss den Kuden helfen ihr Gepäck wiederzufinden |
 ##### Testvorgehen
 Führt zu Unzufreidenheit des Kunden, sollte vermieden werden, aber nicht sicherheitskritisch.
-Systemtests.
+Systemtests, Integrationstests.
 
 Testumfang: 3
 
@@ -356,7 +357,7 @@ Testumfang: 2
 | **Behandlung und Kontrolle** | Kunde muss bei Flughafen anfragen, ob diese die Daten direkt ändern können |
 ##### Testvorgehen
 Nicht-sicherheitskritisch, Risiko sollte allerdings minimiert werden:
-Wiederholtes Durchführen von Systemtests.
+Wiederholtes Durchführen von Systemtests, Integrationstests.
 
 Testumfang: 1
 
@@ -440,9 +441,9 @@ Testumfang: 1
 | **Behandlung und Kontrolle** | Kunde wird auf anderen Platz gesetzt |
 ##### Testvorgehen
 Nicht sicherheitskritisch, keine elementare Funktion. Sollte trotzdem für Komfort der Kunden verhindert werden:
-Systemtests.
+Systemtests, Integrationstests.
 
-Testumfang: 1
+Testumfang: 2
 
 #### Tec-31
 ##### Risiko
@@ -454,7 +455,7 @@ Testumfang: 1
 | **Behandlung und Kontrolle** | Kann auf Nachfrage des Kunden erneuert versendet werden |
 ##### Testvorgehen
 Das Erhalten der Rechnung ist elementar für den Vollzug des Geschäfts. Allerdings ist wiederholte Sendung kein Problem:
-Systemtests.
+Systemtests, Integrationstests.
 
 Testumfang: 3
 
@@ -468,7 +469,7 @@ Testumfang: 3
 | **Behandlung und Kontrolle** | Check in muss am Flughafen durchgeführt werden |
 ##### Testvorgehen
 Risiko für Kunden zur pünktlichen Erreichung des Flugs. Sollte vermieden werden:
-Systemtests.
+Systemtests, Integrationstests.
 
 Testumfang: 3
 
@@ -508,18 +509,18 @@ Testumfang: 3
 |Tec-17   	|   	|   	|   	|   	|
 |Tec-18   	|X   	|   	|   	|   	|
 |Tec-19   	|   	|   	|   	|X   	|
-|Tec-20   	|   	|   	|   	|X   	|
+|Tec-20   	|   	|   	|X   	|X   	|
 |Tec-21   	|X   	|   	|   	|   	|
-|Tec-22   	|X   	|   	|   	|   	|
+|Tec-22   	|X   	|   	|X   	|   	|
 |Tec-23   	|X   	|X   	|X   	|   	|
-|Tec-24   	|X   	|   	|   	|   	|
+|Tec-24   	|X   	|   	|X   	|   	|
 |Tec-25   	|X   	|   	|   	|   	|
 |Tec-26   	|X   	|   	|   	|   	|
 |Tec-27   	|X   	|   	|   	|   	|
 |Tec-28   	|X   	|   	|   	|X  	|
 |Tec-29   	|X   	|   	|   	|   	|
-|Tec-30   	|X   	|   	|   	|   	|
+|Tec-30   	|X   	|   	|X   	|   	|
 |Tec-31   	|X   	|   	|   	|   	|
-|Tec-32   	|X   	|   	|   	|   	|
+|Tec-32   	|X   	|   	|X   	|   	|
 |Tec-33   	|X   	|   	|   	|   	|
 
