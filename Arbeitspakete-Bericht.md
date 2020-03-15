@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 08.03.2020
+**Datum:** 15.03.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -157,6 +157,14 @@ sind für das Projekt
 
 <br>
 
+**Datum:** 10.03.2020 19:00-20:00 Uhr
+
+**Anwesenheit:** NS, JS, JM, HB, FS, JK
+
+**Thema:** Besprechung des weiteren Vorgehens
+
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
@@ -164,9 +172,9 @@ sind für das Projekt
 | BA-8 | Storyboard Dokument | Alle | 08.12.19: 50%<br> 15.12.19: 60%<br> 19.01.20: 70%<br> 19.01.20: 80% | Abnahme Bereit |
 | BA-5 | Projektplan | NS | 27.10.19: 20%<br> 03.11.19: 40%<br> 17.11.19: 50%<br> 01.12.19: 60%<br> 19.01.20: 70%<br> 16.02.20: 80% | Anpassung an Ist Zustand |
 | BA-9 | Pflichtenheft | NS, HB, FS, JH, JK | 24.11.19: 7,5%<br> 12.01.20: 20%<br> 19.01.20: 70%<br> 02.02.20: 75% <br> 08.03.20: 80%| Abnahme Bereit |
-| BA-11 | GUI Prototype | NS, JS, FS | 05.01.20: 10%<br> 21.01.20: 20%<br> 16.02.20: 50%<br> 08.03.20: 65% | - |
-| BA-12 | Traceabillity Map | JK | 19.01.20: 20%<br> 02.02.20: 40%<br> 23.02.20: 60% | - |
-| BA-13 | Mastertestplan | JM | 26.01.20: 20%<br> 02.02.20: 40%<br> 16.02.20: 50%<br> 23.02.20: 75% | Abnahme Bereit |
+| BA-11 | GUI Prototype | NS, JS, FS | 05.01.20: 10%<br> 21.01.20: 20%<br> 16.02.20: 50%<br> 08.03.20: 65%<br> 15.03.20: 80% | Abnahme Bereit |
+| BA-12 | Traceabillity Map | JK | 19.01.20: 20%<br> 02.02.20: 40%<br> 23.02.20: 60%<br> 15.03.20: 80% | Abnahme Bereit |
+| BA-13 | Mastertestplan | JM | 26.01.20: 20%<br> 02.02.20: 40%<br> 16.02.20: 50%<br> 23.02.20: 75%<br> 15.03.20: 80% | Abnahme Bereit |
 | BA-14 | Systemtests | JH, DB | 23.02.20: 50%<br> 08.03.20: 75% | Abnahme Bereit |
 <br>
 
@@ -209,3 +217,7 @@ sind für das Projekt
 | BA-11.18 | GUI Prototype Gepäckstatus aktualisieren | JS | 08.03.20: 100% | - |
 | BA-11.17 | GUI Prototype Bereitschaftsdienstplan | JS | 09.03.20: 100% | - |
 | BA-11.10 | GUI Prototype Passagiere hinzufügen | FS, NS | 09.02.20: 50%<br> 08.03.20: 100% | - |
+| BA-11.19 | GUI Prototype Check-In erfolgreich/Bordkarten ausdrucken | JS | 15.03.20: 100% | - |
+| BA-11.16 | GUI Prototype Schichtplan | JS | 15.03.20: 100% | - |
+| BA-11.20 | GUI Prototype Check In | NS | 15.03.20: 100% | - |
+| BA-11.22 | GUI Prototype Erfolgreich Gebucht | HB | 15.03.20: 100% | - |
