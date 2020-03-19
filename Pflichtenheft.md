@@ -203,6 +203,7 @@ Folgende Daten werden zu einen Mitarbeiter gespeichert:
 ## Flug
 
 Über einen Flug gibt es folgende Daten:
+* **Flugnummer**
 * **Startflughafen**
 * **Zielflughafen**
 * **Passagiere**
