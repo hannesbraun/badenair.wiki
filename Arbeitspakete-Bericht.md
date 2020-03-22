@@ -232,3 +232,4 @@ sind für das Projekt
 | BA-11 | GUI Prototype | NS, JS, FS | 05.01.20: 10%<br> 21.01.20: 20%<br> 16.02.20: 50%<br> 08.03.20: 65%<br> 15.03.20: 80%<br>22.03.20: 100% | - |
 | BA-12 | Traceabillity Map | JK | 19.01.20: 20%<br> 02.02.20: 40%<br> 23.02.20: 60%<br> 15.03.20: 80%<br>22.03.20: 100% | - |
 | BA-13 | Mastertestplan | JM | 26.01.20: 20%<br> 02.02.20: 40%<br> 16.02.20: 50%<br> 23.02.20: 75%<br> 15.03.20: 80%<br>22.03.20: 100% | - |
+| BA-11.21 | GUI Prototype Flugdaten Übersicht | FS | 22.03.20: 100% | - |
