@@ -165,7 +165,7 @@ sind für das Projekt
 
 <br>
 
-**Datum:** 18.03.2020 19:00-20:00 Uhr
+**Datum:** 18.03.2020 10:30-11:30 Uhr
 
 **Anwesenheit:** NS, JS, JM, HB, FS
 
