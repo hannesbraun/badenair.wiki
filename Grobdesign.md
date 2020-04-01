@@ -1,0 +1,54 @@
+# Grobdesign
+
+| **Projektbezeichnung** | BadenAir |
+|---------------------------------|-----------------------------------|
+| **Projektverantwortlicher** | Niklas Studer |
+| **Verantwortlicher Grobdesign** | Alle |
+| **Erstellt am** | 26.03.2020 |
+| **Zuletzt geändert** | 01.04.2020 |
+| **Bearbeitungszustand** | In Bearbeitung |
+| **Dokumentbezeichnung** | Grobdesign.md |
+
+### Historie der Dokumentversionen
+
+| Version | Datum | Autor | Änderungsgrund/Bemerkungen |
+|---|---|---|---|
+| 0.1 | 26.03.2020 | Niklas Studer | Initiale Erstellung |
+| 0.2 | 01.04.2020 | Hannes Braun | API-Entwurf hinzugefügt |
+
+## Datenbank
+
+![Datenbank](Database.jpg "Datenbank")
+
+## API
+
+Hinweis: Die Namensgebung ist noch nicht endgültig. Die hier angegebenen Namen können sich im Laufe der Entwicklung ändern.
+
+### Kunden
+| URL | Parameter | Beschreibung |
+|---|---|---|
+| GET /flight/search | Start, Destination, Date, Passengers | Flugsuche |
+| GET /accout | (Id?) | Account Informationen |
+| POST /flight/booking | JSON: { FlightId, ArrayTraveler: [{firstName, lastName, luggage: [{weight}]}]} | Daten zur Buchung |
+| GET /account/flights | | Alle eigenen Flüge |
+| PATCH /flight/checkin | TravelerId, SeatNumber | Check-In |
+| GET /flight | Informationen zu einem Flug inkl. Sitzplatzbelegung |
+| POST /account | accountInfos{} | Registrieren |
+| PATCH /account | accountInfos{} | Account-Daten aktualisieren |
+| GET /boardingpass | FlightId, TravelerId | Bordkarte als PDF |
+
+### Mitarbeiter
+| URL | Parameter | Beschreibung |
+|---|---|---|
+| PATCH /luggage | LuggageId, State | Aktualisieren des Status eines Gepäckstücks |
+| GET /flightplan | | Flugplan |
+| POST /flightplan | FlightId, Action | Aktion im Falle eines Zwischenfalles (Flugplan) |
+| PATCH /flight/tracking | FlightId, Action | Eintragung Start/Landung für Piloten |
+| POST /workinghours | Action | Stempeluhr auslösen |
+| GET /workinghours | | Startzeit der aktuellen Arbeitszeit |
+| GET /plan/shift | | Schichtplan für Person |
+| GET /plan/standby | | Bereitschaftsdienstplan für alle |
+| GET /plan/vacation | | Urlaubsplanung |
+| POST /plan/vacation | startDate, endDate | Urlaubsantrag |
+| GET /maintenance | | Flugzeugstatus |
+| PATCH /maintenance | PlaneId | Wartungsergebnis eintragen |
