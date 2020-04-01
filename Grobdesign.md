@@ -15,6 +15,10 @@
 |---|---|---|---|
 | 0.1 | 26.03.2020 | Niklas Studer | Initiale Erstellung |
 | 0.2 | 01.04.2020 | Hannes Braun | API-Entwurf hinzugefügt |
+| 0.3 | 01.04.2020 | Hannes Braun | Komponentendiagramm für Architektur hinzugefügt |
+
+## Architektur
+![Architektur als Komponentendiagramm](component_diagram.png "Architektur als Komponentendiagramm")
 
 ## Datenbank
 
