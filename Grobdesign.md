@@ -32,7 +32,7 @@ Hinweis: Die Namensgebung ist noch nicht endgültig. Die hier angegebenen Namen 
 | POST /flight/booking | JSON: { FlightId, ArrayTraveler: [{firstName, lastName, luggage: [{weight}]}]} | Daten zur Buchung |
 | GET /account/flights | | Alle eigenen Flüge |
 | PATCH /flight/checkin | TravelerId, SeatNumber | Check-In |
-| GET /flight | Informationen zu einem Flug inkl. Sitzplatzbelegung |
+| GET /flight | FlightId | Informationen zu einem Flug inkl. Sitzplatzbelegung |
 | POST /account | accountInfos{} | Registrieren |
 | PATCH /account | accountInfos{} | Account-Daten aktualisieren |
 | GET /boardingpass | FlightId, TravelerId | Bordkarte als PDF |
