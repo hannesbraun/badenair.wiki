@@ -24,7 +24,7 @@
 | 0.9 | 16.02.2020 | Niklas Studer | Kommentierte Flugauswahl hinzugefügt |
 | 1.0 | 03.03.2020 | Julia Merettig | Letzte kommentierte Storyboards hinzugefügt |
 | 1.1 | 06.03.2020 | Hannes Braun | Genauere Fehlermeldungen hinzugefügt |
-| 1.1.2 | 01.04.2020 | Hannes Braun | Flugnummer aus Pflegeansicht für Gepäckverfolgung entfernt |
+| 1.1.1 | 01.04.2020 | Hannes Braun | Flugnummer aus Pflegeansicht für Gepäckverfolgung entfernt |
 
 **Wichtiger Hinweis für alle Benutzeroberflächen:** grundsätzlich wird versucht unsinnige Eingaben der Benutzer möglichst zu verhindern. Dies kann zum Beispiel durch rotes Markieren der Felder mit falschem Inhalt oder Anzeige einer Fehlermeldung passieren. Ein Beispiel wäre die Eingabe einer E-Mail-Adresse, welche kein @-Zeichen beinhaltet.
 Hierzu zählen neben unsinnigen Benutzereingaben auch Fehlermeldungen des Systems, die nicht schon direkt aus der GUI heraus ersichtlich sind. Hierfür wäre ein Beispiel die falsche Eingabe des Passworts beim Login.
