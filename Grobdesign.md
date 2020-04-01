@@ -28,7 +28,7 @@ Hinweis: Die Namensgebung ist noch nicht endgültig. Die hier angegebenen Namen 
 | URL | Parameter | Beschreibung |
 |---|---|---|
 | GET /flight/search | Start, Destination, Date, Passengers | Flugsuche |
-| GET /accout | (Id?) | Account Informationen |
+| GET /account | (Id?) | Account Informationen |
 | POST /flight/booking | JSON: { FlightId, ArrayTraveler: [{firstName, lastName, luggage: [{weight}]}]} | Daten zur Buchung |
 | GET /account/flights | | Alle eigenen Flüge |
 | PATCH /flight/checkin | TravelerId, SeatNumber | Check-In |
