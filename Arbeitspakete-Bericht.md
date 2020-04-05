@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 29.03.2020
+**Datum:** 05.04.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -181,6 +181,14 @@ sind für das Projekt
 
 <br>
 
+**Datum:** 31.03.2020 17:00-19:00 Uhr
+
+**Anwesenheit:** NS, JS, JM, HB, FS, JK, JH + EN
+
+**Thema:** API für Backend designed
+
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
@@ -188,9 +196,10 @@ sind für das Projekt
 | BA-8 | Storyboard Dokument | Alle | 08.12.19: 50%<br> 15.12.19: 60%<br> 19.01.20: 70%<br> 19.01.20: 80% | - |
 | BA-14 | Systemtests | JH, DB | 23.02.20: 50%<br> 08.03.20: 75% | - |
 | BA-15 | Funktionaler GUI Prototype | FS, JS, NS | 26.03.20: 10% | - |
-| BA-16.1 | Datenbank Schema | JM, FS, JS, HB, NS | 22.03.20: 60% | - |
-
-<br>
+| BA-16 | Grob Design Dokument | JM, FS, JS, HB, NS, JH | 05.04.20: 50% | - |
+| BA-16.1 | Datenbank Schema | JM, FS, JS, HB, NS | 22.03.20: 60%<br> 05.04.20: 70% | - |
+| BA-16.2 | API Design | JM, FS, JS, HB, NS, JH | 05.04.20: 60% | - |
+| BA-16.3 | Komponenten Diagramm | HB | 05.04.20: 60% | - |
 
 ## Abgeschlossene Aufgaben diese Woche:
 
@@ -242,3 +251,8 @@ sind für das Projekt
 | BA-13 | Mastertestplan | JM | 26.01.20: 20%<br> 02.02.20: 40%<br> 16.02.20: 50%<br> 23.02.20: 75%<br> 15.03.20: 80%<br>22.03.20: 100% | - |
 | BA-11.21 | GUI Prototype Flugdaten Übersicht | FS | 22.03.20: 100% | - |
 | BA-15.1 | Funktionaler GUI Prototype Login Mitarbeiter Rollen | NS | 26.03.20: 100% | - |
+| BA-17.1 | Authentifikation Mitarbeiter Backend | JS | 05.04.20: 100% | - |
+| BA-17.2 | Authentifikation Kunden Backend | JS | 05.04.20: 100% | - |
+| BA-15.5 | Authentifikation Mitarbeiter Frontend | JS | 05.04.20: 100% | - |
+| BA-15.4 | Authentifikation Kunden Frontend | JS | 05.04.20: 100% | - |
+| BA-15.2 | Login Kunden | JS | 05.04.20: 100% | - |
