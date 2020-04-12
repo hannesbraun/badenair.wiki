@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 05.04.2020
+**Datum:** 12.04.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -189,17 +189,27 @@ sind für das Projekt
 
 <br>
 
+**Datum:** 09.04.2020 10:30-11:30 Uhr
+
+**Anwesenheit:** NS, JS, JM, HB, FS, JK, JH
+
+**Thema:** Klassendiagramm Backend angefangen
+
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
 |------|-------|----------|------------|---------|
-| BA-8 | Storyboard Dokument | Alle | 08.12.19: 50%<br> 15.12.19: 60%<br> 19.01.20: 70%<br> 19.01.20: 80% | - |
 | BA-14 | Systemtests | JH, DB | 23.02.20: 50%<br> 08.03.20: 75% | - |
-| BA-15 | Funktionaler GUI Prototype | FS, JS, NS | 26.03.20: 10% | - |
-| BA-16 | Grob Design Dokument | JM, FS, JS, HB, NS, JH | 05.04.20: 50% | - |
-| BA-16.1 | Datenbank Schema | JM, FS, JS, HB, NS | 22.03.20: 60%<br> 05.04.20: 70% | - |
-| BA-16.2 | API Design | JM, FS, JS, HB, NS, JH | 05.04.20: 60% | - |
-| BA-16.3 | Komponenten Diagramm | HB | 05.04.20: 60% | - |
+| BA-15 | Funktionaler GUI Prototype | FS, JS, NS | 26.03.20: 10%<br> 12.04.20: 30% | - |
+| BA-16 | Grob Design Dokument | JM, FS, JS, HB, NS, JH | 05.04.20: 50%<br> 12.04.20: 70% | - |
+| BA-18.1 | Klassendiagramm Backend | Alle | 12.04.20: 50% | - |
+| BA-17.4 | Schichtplan API | FS | 12.04.20: 50% | - |
+| BA-15.6 | Schichtplan | FS | 12.04.20: 50% | - |
+| BA-17.8 | Wartungsergebnisse API | JM | 12.04.20: 50% | - |
+| BA-15.11 | Wartungsergebnisse | JM | 12.04.20: 50% | - |
+
 
 ## Abgeschlossene Aufgaben diese Woche:
 
@@ -256,3 +266,12 @@ sind für das Projekt
 | BA-15.5 | Authentifikation Mitarbeiter Frontend | JS | 05.04.20: 100% | - |
 | BA-15.4 | Authentifikation Kunden Frontend | JS | 05.04.20: 100% | - |
 | BA-15.2 | Login Kunden | JS | 05.04.20: 100% | - |
+| BA-16.3 | Komponenten Diagramm | HB | 05.04.20: 60%<br> 12.04.20: 100% | - |
+| BA-8 | Storyboard Dokument | Alle | 08.12.19: 50%<br> 15.12.19: 60%<br> 19.01.20: 70%<br> 19.01.20: 80%<br> 12.04.20: 100% | - |
+| BA-17.3 | Bereitschaftsdiestplan API | NS | 12.04.20: 100% | - |
+| BA-15.7 | Bereitschaftsdiestplan | NS | 12.04.20: 100% | - |
+| BA-17.5 | Urlaubsplanung API | JS | 12.04.20: 100% | - |
+| BA-15.8 | Urlaubsplanung | JS | 12.04.20: 100% | - |
+| BA-17. | Backend Server aufgesetzt | HB | 12.04.20: 100% | - |
+| BA-16.1 | Datenbank Schema | JM, FS, JS, HB, NS | 22.03.20: 60%<br> 05.04.20: 70%<br> 12.04.20: 100% | - |
+| BA-16.2 | API Design | JM, FS, JS, HB, NS, JH | 05.04.20: 60%<br> 12.04.20: 100% | - |
