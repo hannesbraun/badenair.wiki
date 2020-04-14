@@ -5,7 +5,7 @@
 | **Projektverantwortlicher** | Niklas Studer |
 | **Verantwortlicher Grobdesign** | Alle |
 | **Erstellt am** | 26.03.2020 |
-| **Zuletzt geändert** | 01.04.2020 |
+| **Zuletzt geändert** | 09.04.2020 |
 | **Bearbeitungszustand** | In Bearbeitung |
 | **Dokumentbezeichnung** | Grobdesign.md |
 
@@ -16,6 +16,7 @@
 | 0.1 | 26.03.2020 | Niklas Studer | Initiale Erstellung |
 | 0.2 | 01.04.2020 | Hannes Braun | API-Entwurf hinzugefügt |
 | 0.3 | 01.04.2020 | Hannes Braun | Komponentendiagramm für Architektur hinzugefügt |
+| 0.3.1 | 09.04.2020 | Hannes Braun | Korrektur des Komponentendiagramms |
 
 ## Architektur
 ![Architektur als Komponentendiagramm](component_diagram.png "Architektur als Komponentendiagramm")
