@@ -222,7 +222,7 @@ sind für das Projekt
 | BA-17.9 | Flugplan API | JK | 19.04.20: 30% | - |
 | BA-15.12 | Flugplan | JK | 19.04.20: 30% | - |
 | BA-17.9 | Zeiterfassung API | DB | 19.04.20: 0% | - |
-| BA-15.12 | Zeiterfassung | DB | 19.04.20: 20% | - |
+| BA-15.12 | Zeiterfassung | DB | 19.04.20: 0% | - |
 | BA-17.18 | Boarding Karte API | HB | 19.04.20: 20% | - |
 
 ## Abgeschlossene Aufgaben diese Woche:
