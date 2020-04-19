@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 12.04.2020
+**Datum:** 19.04.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -197,6 +197,14 @@ sind für das Projekt
 
 <br>
 
+**Datum:** 09.04.2020 18.15-19:30 Uhr
+
+**Anwesenheit:** NS, JS, JM, HB, FS, JK, JH, DB + EN
+
+**Thema:** Besprechung der aktuellen Aufagben
+<br>
+
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
@@ -205,11 +213,17 @@ sind für das Projekt
 | BA-15 | Funktionaler GUI Prototype | FS, JS, NS | 26.03.20: 10%<br> 12.04.20: 30% | - |
 | BA-16 | Grob Design Dokument | JM, FS, JS, HB, NS, JH | 05.04.20: 50%<br> 12.04.20: 70% | - |
 | BA-18.1 | Klassendiagramm Backend | Alle | 12.04.20: 50% | - |
-| BA-17.4 | Schichtplan API | FS | 12.04.20: 50% | - |
-| BA-15.6 | Schichtplan | FS | 12.04.20: 50% | - |
-| BA-17.8 | Wartungsergebnisse API | JM | 12.04.20: 50% | - |
-| BA-15.11 | Wartungsergebnisse | JM | 12.04.20: 50% | - |
-
+| BA-17.4 | Schichtplan API | FS | 12.04.20: 50%<br> 19.04.20: 70% | - |
+| BA-15.6 | Schichtplan | FS | 12.04.20: 50%<br> 19.04.20: 70% | - |
+| BA-17.14 | Flugsuche API | NS | 19.04.20: 60% | - |
+| BA-15.17 | Flugsuche | NS | 19.04.20: 60% | - |
+| BA-17.4 | Flugsuche API | JH | 19.04.20: 30% | - |
+| BA-15.6 | Flugsuche | JH | 19.04.20: 30% | - |
+| BA-17.9 | Flugplan API | JK | 19.04.20: 30% | - |
+| BA-15.12 | Flugplan | JK | 19.04.20: 30% | - |
+| BA-17.9 | Zeiterfassung API | DB | 19.04.20: 0% | - |
+| BA-15.12 | Zeiterfassung | DB | 19.04.20: 20% | - |
+| BA-17.18 | Boarding Karte API | HB | 19.04.20: 20% | - |
 
 ## Abgeschlossene Aufgaben diese Woche:
 
@@ -275,3 +289,9 @@ sind für das Projekt
 | BA-17. | Backend Server aufgesetzt | HB | 12.04.20: 100% | - |
 | BA-16.1 | Datenbank Schema | JM, FS, JS, HB, NS | 22.03.20: 60%<br> 05.04.20: 70%<br> 12.04.20: 100% | - |
 | BA-16.2 | API Design | JM, FS, JS, HB, NS, JH | 05.04.20: 60%<br> 12.04.20: 100% | - |
+| BA-17.13 | Registrierung API | JS | 19.04.20: 100% | - |
+| BA-15.16 | Registrierung | JS | 19.04.20: 100% | - |
+| BA-17.6 | Gepäckverfolgung API | HB | 19.04.20: 100% | - |
+| BA-15.9 | Gepäckverfolgung | HB | 19.04.20: 100% | - |
+| BA-17.8 | Wartungsergebnisse API | JM | 12.04.20: 50%<br> 19.04.20: 100% | - |
+| BA-15.11 | Wartungsergebnisse | JM | 12.04.20: 50%<br> 19.04.20: 100% | - |
