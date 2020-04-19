@@ -5,7 +5,7 @@
 | **Projektverantwortlicher** | Niklas Studer |
 | **Verantwortlicher Grobdesign** | Alle |
 | **Erstellt am** | 26.03.2020 |
-| **Zuletzt geändert** | 09.04.2020 |
+| **Zuletzt geändert** | 19.04.2020 |
 | **Bearbeitungszustand** | In Bearbeitung |
 | **Dokumentbezeichnung** | Grobdesign.md |
 
@@ -17,6 +17,7 @@
 | 0.2 | 01.04.2020 | Hannes Braun | API-Entwurf hinzugefügt |
 | 0.3 | 01.04.2020 | Hannes Braun | Komponentendiagramm für Architektur hinzugefügt |
 | 0.3.1 | 09.04.2020 | Hannes Braun | Korrektur des Komponentendiagramms |
+| 0.3.2 | 19.04.2020 | Hannes Braun | API-Korrektur (GET /boardingpass) |
 
 ## Architektur
 ![Architektur als Komponentendiagramm](component_diagram.png "Architektur als Komponentendiagramm")
@@ -40,7 +41,7 @@ Hinweis: Die Namensgebung ist noch nicht endgültig. Die hier angegebenen Namen 
 | GET /flight | FlightId | Informationen zu einem Flug inkl. Sitzplatzbelegung |
 | POST /account | accountInfos{} | Registrieren |
 | PATCH /account | accountInfos{} | Account-Daten aktualisieren |
-| GET /boardingpass | FlightId, TravelerId | Bordkarte als PDF |
+| GET /boardingpass | TravelerId | Bordkarte als PDF |
 
 ### Mitarbeiter
 | URL | Parameter | Beschreibung |
