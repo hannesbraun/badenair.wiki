@@ -229,7 +229,7 @@ sind für das Projekt
 | BA-15.12 | Flugplan | JK | 19.04.20: 30% | - |
 | BA-17.9 | Zeiterfassung API | DB | 19.04.20: 0% | - |
 | BA-15.12 | Zeiterfassung | DB | 19.04.20: 0% | - |
-| BA-17.19 Demo Daten einfügen | HB | 26.04.20: 40% | - |
+| BA-17.19 | Demo Daten einfügen | HB | 26.04.20: 40% | - |
 ## Abgeschlossene Aufgaben diese Woche:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
