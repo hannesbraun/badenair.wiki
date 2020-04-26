@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 19.04.2020
+**Datum:** 26.04.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -204,27 +204,32 @@ sind für das Projekt
 **Thema:** Besprechung der aktuellen Aufagben
 <br>
 
+**Datum:** 21.04.2020 18.00-19:00 Uhr
+
+**Anwesenheit:** NS, JS, JM, HB, FS, JK, JH
+
+**Thema:** Besprechung der aktuellen Aufagben
+<br>
+
 
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
 |------|-------|----------|------------|---------|
 | BA-14 | Systemtests | JH, DB | 23.02.20: 50%<br> 08.03.20: 75% | - |
-| BA-15 | Funktionaler GUI Prototype | FS, JS, NS | 26.03.20: 10%<br> 12.04.20: 30% | - |
+| BA-15 | Funktionaler GUI Prototype | Alle | 26.03.20: 10%<br> 12.04.20: 30%<br> 26.04.20: 60% | - |
+| BA-17 | E2E Mockup | Alle | 26.04.20: 50% | - |
 | BA-16 | Grob Design Dokument | JM, FS, JS, HB, NS, JH | 05.04.20: 50%<br> 12.04.20: 70% | - |
 | BA-18.1 | Klassendiagramm Backend | Alle | 12.04.20: 50% | - |
-| BA-17.4 | Schichtplan API | FS | 12.04.20: 50%<br> 19.04.20: 70% | - |
-| BA-15.6 | Schichtplan | FS | 12.04.20: 50%<br> 19.04.20: 70% | - |
-| BA-17.14 | Flugsuche API | NS | 19.04.20: 60% | - |
-| BA-15.17 | Flugsuche | NS | 19.04.20: 60% | - |
-| BA-17.4 | Flugsuche API | JH | 19.04.20: 30% | - |
-| BA-15.6 | Flugsuche | JH | 19.04.20: 30% | - |
+| BA-17.4 | Start/Landung API | FS | 12.04.20: 50%<br> 19.04.20: 70% | - |
+| BA-15.6 | Start/Landung | FS | 12.04.20: 50%<br> 19.04.20: 70% | - |
+| BA-17.4 | Schichtplan API | JH | 19.04.20: 30%<br> 26.04.20: 60% | - |
+| BA-15.6 | Schichtplan | JH | 19.04.20: 30%<br> 26.04.20: 60% | - |
 | BA-17.9 | Flugplan API | JK | 19.04.20: 30% | - |
 | BA-15.12 | Flugplan | JK | 19.04.20: 30% | - |
 | BA-17.9 | Zeiterfassung API | DB | 19.04.20: 0% | - |
 | BA-15.12 | Zeiterfassung | DB | 19.04.20: 0% | - |
-| BA-17.18 | Boarding Karte API | HB | 19.04.20: 20% | - |
-
+| BA-17.19 Demo Daten einfügen | HB | 26.04.20: 40% | - |
 ## Abgeschlossene Aufgaben diese Woche:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
@@ -295,3 +300,10 @@ sind für das Projekt
 | BA-15.9 | Gepäckverfolgung | HB | 19.04.20: 100% | - |
 | BA-17.8 | Wartungsergebnisse API | JM | 12.04.20: 50%<br> 19.04.20: 100% | - |
 | BA-15.11 | Wartungsergebnisse | JM | 12.04.20: 50%<br> 19.04.20: 100% | - |
+| BA-17.14 | Flugsuche API | NS | 19.04.20: 60%<br> 26.12.20: 100% | - |
+| BA-15.17 | Flugsuche | NS | 19.04.20: 60%<br> 26.12.20: 100% | - |
+| BA-17.15 | Checkin API | JM | 26.12.20: 100% | - |
+| BA-15.18 | Checkin | JM | 26.12.20: 100% | - |
+| BA-17.15 | Account Einstellungen API | JS | 26.12.20: 100% | - |
+| BA-15.18 | Account Einstellungen | JS | 26.12.20: 100% | - |
+| BA-17.18 | Boarding Karte API | HB | 19.04.20: 20%<br> 26.12.20: 100% | - |
