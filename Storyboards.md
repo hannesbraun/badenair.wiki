@@ -97,6 +97,13 @@ In der Flugauswahl wird dem Kunden die gefunden Flüge nach der Suche angezeigt.
 
 Die Felder "Vorname" und "Nachname" müssen für jeden Mitreisenden ausgefüllt sein. Andernfalls erscheint eine Fehlermeldung und die nicht ausgefüllten Felder werden rot markiert.
 
+### Sitzplätze auswählen 
+**Autor:** Niklas Studer
+![Storyboard: Sitzplatzauswahl](storyboards/sitze.png "Sitzplätze")
+
+Der Benutzer kann in  den Dropdown Boxen die Reihe und Spalte für jeden Mitreisenden auswählen. Die Freien Sitzplätze werden rechts in der Grafik farbig dargestellt.
+
+
 ## Übersicht über gebuchte Flüge
 **Autor:** Hannes Braun
 ![Storyboard: Übersicht über gebuchte Flüge für angemeldete Nutzer](storyboards/booked_flights.png "Gebuchte Flüge")
