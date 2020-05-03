@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 26.04.2020
+**Datum:** 03.05.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -211,25 +211,28 @@ sind für das Projekt
 **Thema:** Besprechung der aktuellen Aufagben
 <br>
 
+**Datum:** 28.04.2020 18.30-19:00 Uhr
+
+**Anwesenheit:** NS, JS, JM, HB, FS, JK, JH, DB + EN
+
+**Thema:** Besprechung des Fortschritts, Zuteilung der Aufgaben
+<br>
 
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
 |------|-------|----------|------------|---------|
 | BA-14 | Systemtests | JH, DB | 23.02.20: 50%<br> 08.03.20: 75% | - |
-| BA-15 | Funktionaler GUI Prototype | Alle | 26.03.20: 10%<br> 12.04.20: 30%<br> 26.04.20: 60% | - |
-| BA-17 | E2E Mockup | Alle | 26.04.20: 50% | - |
+| BA-15 | Funktionaler GUI Prototype | Alle | 26.03.20: 10%<br> 12.04.20: 30%<br> 26.04.20: 60%<br> 03.05.20: 80% | - |
+| BA-17 | E2E Mockup | Alle | 26.04.20: 50%<br> 03.05.20: 80% | - |
 | BA-16 | Grob Design Dokument | JM, FS, JS, HB, NS, JH | 05.04.20: 50%<br> 12.04.20: 70% | - |
 | BA-18.1 | Klassendiagramm Backend | Alle | 12.04.20: 50% | - |
-| BA-17.4 | Start/Landung API | FS | 12.04.20: 50%<br> 19.04.20: 70% | - |
-| BA-15.6 | Start/Landung | FS | 12.04.20: 50%<br> 19.04.20: 70% | - |
 | BA-17.4 | Schichtplan API | JH | 19.04.20: 30%<br> 26.04.20: 60% | - |
 | BA-15.6 | Schichtplan | JH | 19.04.20: 30%<br> 26.04.20: 60% | - |
-| BA-17.9 | Flugplan API | JK | 19.04.20: 30% | - |
-| BA-15.12 | Flugplan | JK | 19.04.20: 30% | - |
-| BA-17.9 | Zeiterfassung API | DB | 19.04.20: 0% | - |
-| BA-15.12 | Zeiterfassung | DB | 19.04.20: 0% | - |
 | BA-17.19 | Demo Daten einfügen | HB | 26.04.20: 40% | - |
+| BA-15.14 | Gebuchte Flüge | HB | 03.05.20: 80% | - |
+| BA-17.11 | Gebuchte Flüge API | HB | 03.05.20: 80% | - |
+
 ## Abgeschlossene Aufgaben diese Woche:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
@@ -307,3 +310,12 @@ sind für das Projekt
 | BA-17.15 | Account Einstellungen API | JS | 26.12.20: 100% | - |
 | BA-15.18 | Account Einstellungen | JS | 26.12.20: 100% | - |
 | BA-17.18 | Boarding Karte API | HB | 19.04.20: 20%<br> 26.12.20: 100% | - |
+| BA-17.9 | Flugplan API | JK | 19.04.20: 30%<br> 03.05.20: 100% | - |
+| BA-15.12 | Flugplan | JK | 19.04.20: 30%<br> 03.05.20: 100% | - |
+| BA-17.9 | Zeiterfassung API | DB | 19.04.20: 0%<br> 03.05.20: 100% | - |
+| BA-15.12 | Zeiterfassung | DB | 19.04.20: 0%<br> 03.05.20: 100% | - |
+| BA-17.4 | Start/Landung API | FS | 12.04.20: 50%<br> 19.04.20: 70%<br> 03.05.20: 100% | - |
+| BA-15.6 | Start/Landung | FS | 12.04.20: 50%<br> 19.04.20: 70%<br> 03.05.20: 100% | - |
+| BA-19.1 | Email Versand | JS | 03.05.20: 100% | - |
+| BA-15.20 | Sitzplatz Auswahl | NS | 03.05.20: 100% | - |
+| BA-17.17 | Sitzplatz Auswahl API | NS | 03.05.20: 100% | - |
