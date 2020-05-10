@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 03.05.2020
+**Datum:** 10.05.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -218,20 +218,22 @@ sind für das Projekt
 **Thema:** Besprechung des Fortschritts, Zuteilung der Aufgaben
 <br>
 
+**Datum:** 05.05.2020 18.00-19:00 Uhr
+
+**Anwesenheit:** NS, JS, HB, FS, JK, JH
+
+**Thema:** Besprechung des Fortschritts
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
 |------|-------|----------|------------|---------|
 | BA-14 | Systemtests | JH, DB | 23.02.20: 50%<br> 08.03.20: 75% | - |
-| BA-15 | Funktionaler GUI Prototype | Alle | 26.03.20: 10%<br> 12.04.20: 30%<br> 26.04.20: 60%<br> 03.05.20: 80% | - |
-| BA-17 | E2E Mockup | Alle | 26.04.20: 50%<br> 03.05.20: 80% | - |
 | BA-16 | Grob Design Dokument | JM, FS, JS, HB, NS, JH | 05.04.20: 50%<br> 12.04.20: 70% | - |
 | BA-18.1 | Klassendiagramm Backend | Alle | 12.04.20: 50% | - |
-| BA-17.4 | Schichtplan API | JH | 19.04.20: 30%<br> 26.04.20: 60% | - |
-| BA-15.6 | Schichtplan | JH | 19.04.20: 30%<br> 26.04.20: 60% | - |
-| BA-17.19 | Demo Daten einfügen | HB | 26.04.20: 40% | - |
-| BA-15.14 | Gebuchte Flüge | HB | 03.05.20: 80% | - |
-| BA-17.11 | Gebuchte Flüge API | HB | 03.05.20: 80% | - |
+| BA-17.19 | Demo Daten einfügen | HB | 26.04.20: 40%<br> 10.05.20: 70% | - |
+| BA-19 | Implementierung | Alle | 10.05.20: 30% | - |
 
 ## Abgeschlossene Aufgaben diese Woche:
 
@@ -319,3 +321,13 @@ sind für das Projekt
 | BA-19.1 | Email Versand | JS | 03.05.20: 100% | - |
 | BA-15.20 | Sitzplatz Auswahl | NS | 03.05.20: 100% | - |
 | BA-17.17 | Sitzplatz Auswahl API | NS | 03.05.20: 100% | - |
+| BA-15.14 | Gebuchte Flüge | HB | 03.05.20: 80%<br> 10.05.20: 100% | - |
+| BA-17.11 | Gebuchte Flüge API | HB | 03.05.20: 80%<br> 10.05.20: 100% | - |
+| BA-17.4 | Schichtplan API | JH | 19.04.20: 30%<br> 26.04.20: 60%<br> 10.05.20: 100% | - |
+| BA-15.6 | Schichtplan | JH | 19.04.20: 30%<br> 26.04.20: 60%<br> 10.05.20: 100% | - |
+| BA-17 | E2E Mockup | Alle | 26.04.20: 50%<br> 03.05.20: 80%<br> 10.05.20: 100% | - |
+| BA-15 | Funktionaler GUI Prototype | Alle | 26.03.20: 10%<br> 12.04.20: 30%<br> 26.04.20: 60%<br> 03.05.20: 80%<br> 10.05.20: 100% | - |
+| BA-15.9 | Buchung | FS | 10.05.20: 100% | - |
+| BA-17.16 | Buchung API | FS | 10.05.20: 100% | - |
+| BA-19.5 | Flugsuche | NS | 10.05.20: 100% | - |
+| BA-19.3 | Urlaubsplanungs Logik | JS | 10.05.20: 100% | - |
