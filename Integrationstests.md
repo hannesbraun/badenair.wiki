@@ -20,71 +20,90 @@ Integrationstests
 Das Dokument spezifiziert die auszuführenden Integrationstests. Die Vorgänge sollen hier als Ganzes betrachtet werden und ein reibungsloses Miteinander der Teilkomponenten eines Prozesses ermöglicht werden.   
 
 ### Spezifikation
-Das Kapitel beschäftigt sich mit den in ermittelten Produktrisiken der Risikoanalyse. Auf jeden Punkt wird einzeln eingegangen. Begonnen wird mit einer kurzen Übersicht über die ermittelten Risiken, woraus Schlüsse für den Testvorgang gezogen werden.
-Es wird ein Wert zwischen 0 (kein Testumfang) bis 6 (hoher Testumfang) für den Testumfang ermittelt, der als Leitfaden gelten soll.
-#### Tec-01
-##### Risiko
+Dieses Kapitel beschäftigt sich mit der Spezifikation der einzelnen durchzuführenden Integrationstests. Ziel ist es, sicherzustellen, dass in einer Komponente angestoßenes Verhalten korrekt im Backend ankommt und dort auf die beabsichtigte Weise verarbeitet wird.
+Im Mastertestplan wurde bereits definiert, an welchen Stellen Integrationstests durchzuführen sind. Diese Tests werden hier genauer ausgeführt und spezifieziert.
+
+#### IT-01
 | | |
 | --- | --- |
-| **Nummer** | Tec-01 |
-| **Beschreibung** | Unberechtigter Zugang zum System |
-| **Risiko** | 3 |
-| **Behandlung und Kontrolle** | Passwortvorgaben und Sicherheitsstandards einhalten |
+| **Nummer** | IT-01 |
+| **Beschreibung** | Urlaubsantrag bis -bewilligung |
+| **Nummerierung in Mastertestplan** | Tec-11 |
+| **Initiator** | Angestellter beantragt Urlaub |
 ##### Testvorgehen
-Unberechtigter Zugriff auf das System bietet eine Sicherheitsgefahr für die Daten der Kunden und mitarbeiter, sowie für den Ablauf des Flugbetriebs. Daher werden mindestens zwei unterschiedliche Testverfahren angewandt:
-Erstellung eines entsprechenden Unittests, sowie wiederholtes durchführen von Systemtests.
+1. Urlaub wird im Frontend beantragt
+2. Urlaub wird genehmigt/abgelehnt (Entscheidung korrekt?)
+3. Falls genehmigt -> steht Urlaub in DB? Und wird bei Neuladen der View noch angezeigt?
+4. Falls abgelehnt -> steht Urlaub nicht in DB?
 
-Testumfang: 4
 
-#### Tec-02
-##### Risiko
+#### IT-02
 | | |
 | --- | --- |
-| **Nummer** | Tec-02 |
-| **Beschreibung** | Flugzeuge können falsch eingetragen werden (werden bei Anschaffung nicht hinzugefügt/ Bei Abschaffung nicht entfernt) |
-| **Risiko** | 3 |
-| **Behandlung und Kontrolle** | Möglichkeit einbauen diese Informationen zu bearbeiten |
+| **Nummer** | IT-02 |
+| **Beschreibung** | Schichtplanerstellung |
+| **Nummerierung in Mastertestplan** | Tec-13 |
+| **Initiator** | Schichtplan wird automatisch generiert |
 ##### Testvorgehen
-Menschliches Versagen, dass nicht durch intelligenz des Systems behoben werden kann. Es können ausschließlich die Mittel zur Behebung dieses Versagens getestet werden:
-Wiederholtes durchführen von Systemtests.
+1. Schichtplan wird erzeugt
+2. Entspricht Schichtplan in der DB den Vorgaben?
+3. Wird der Schichtplan der DB entsprechend im FE angezeigt?
 
-Testumfang: 2
+
+#### IT-03
+| | |
+| --- | --- |
+| **Nummer** | IT-03 |
+| **Beschreibung** | Benachrichtigung der Passagiere über Flugänderungen |
+| **Nummerierung in Mastertestplan** | Tec-20 |
+| **Initiator** | Problem in Flugablauf tritt auf |
+##### Testvorgehen
+
+#### IT-04
+| | |
+| --- | --- |
+| **Nummer** | IT-04 |
+| **Beschreibung** | Gepäckverfolgung |
+| **Nummerierung in Mastertestplan** | Tec-22 |
+| **Initiator** | Gepäck wird aufgegeben |
+##### Testvorgehen
 
 
-### Übersicht
-|Nummer   	|Systemtests|Unit Test|Integrationstest|Stresstest|
-|---		|:-:	|:-:	|:-:	|:-:	|
-|Tec-01   	|X   	|X   	|   	|   	|
-|Tec-02   	|X   	|   	|   	|   	|
-|Tec-03   	|X   	|   	|   	|   	|
-|Tec-04   	|X   	|   	|   	|   	|
-|Tec-05   	|X   	|   	|   	|   	|
-|Tec-06   	|X   	|   	|   	|   	|
-|Tec-07   	|X   	|   	|   	|   	|
-|Tec-08   	|   	|X   	|   	|   	|
-|Tec-09   	|X   	|   	|   	|   	|
-|Tec-10   	|X   	|   	|   	|   	|
-|Tec-11   	|X   	|   	|X   	|   	|
-|Tec-12   	|X   	|   	|   	|   	|
-|Tec-13   	|X   	|   	|X   	|   	|
-|Tec-14   	|   	|   	|X   	|X   	|
-|Tec-15   	|   	|   	|   	|X   	|
-|Tec-16   	|   	|   	|   	|   	|
-|Tec-17   	|   	|   	|   	|   	|
-|Tec-18   	|X   	|   	|   	|   	|
-|Tec-19   	|   	|   	|   	|X   	|
-|Tec-20   	|   	|   	|X   	|X   	|
-|Tec-21   	|X   	|   	|   	|   	|
-|Tec-22   	|X   	|   	|X   	|   	|
-|Tec-23   	|X   	|X   	|X   	|   	|
-|Tec-24   	|X   	|   	|X   	|   	|
-|Tec-25   	|X   	|   	|   	|   	|
-|Tec-26   	|X   	|   	|   	|   	|
-|Tec-27   	|X   	|   	|   	|   	|
-|Tec-28   	|X   	|   	|   	|X  	|
-|Tec-29   	|X   	|   	|   	|   	|
-|Tec-30   	|X   	|   	|X   	|   	|
-|Tec-31   	|X   	|   	|   	|   	|
-|Tec-32   	|X   	|   	|X   	|   	|
-|Tec-33   	|X   	|   	|   	|   	|
+#### IT-05
+| | |
+| --- | --- |
+| **Nummer** | IT-05 |
+| **Beschreibung** | Plausibilität der Daten |
+| **Nummerierung in Mastertestplan** | Tec-23 |
+| **Initiator** | Kunde gibt unplausible Daten ein (z.B. Alter unter 18) |
+##### Testvorgehen
 
+
+#### IT-06
+| | |
+| --- | --- |
+| **Nummer** | IT-06 |
+| **Beschreibung** | Änderung der personenbezogenen Daten |
+| **Nummerierung in Mastertestplan** | Tec-24 |
+| **Initiator** | Kunde ändert seine personenbezogenen Daten |
+##### Testvorgehen
+
+
+#### IT-08
+| | |
+| --- | --- |
+| **Nummer** | IT-08 |
+| **Beschreibung** | Sitzplatzwahl |
+| **Nummerierung in Mastertestplan** | Tec-30 |
+| **Initiator** | Benutzer wählt präferierten Sitzplatz |
+##### Testvorgehen
+
+
+#### IT-09
+| | |
+| --- | --- |
+| **Nummer** | IT-09 |
+| **Beschreibung** | Checkin |
+| **Nummerierung in Mastertestplan** | Tec-32 |
+| **Initiator** | Benutzer checked sich ein |
+##### Testvorgehen
