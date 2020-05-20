@@ -149,10 +149,10 @@ Im Dokument Systemtests wurden bereits die gewünschten Ergebnisse beschrieben. 
 4. Ist Check-In möglich?
 
 
-#### IT-09
+#### IT-10
 | | |
 | --- | --- |
-| **Nummer** | IT-09 |
+| **Nummer** | IT-10 |
 | **Beschreibung** | Sitzplatzwahl |
 | **Spezifikation in anderem Dokument** | Mastertestplan - Tec-30 |
 
