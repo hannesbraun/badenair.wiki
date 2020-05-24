@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 10.05.2020
+**Datum:** 24.05.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -232,13 +232,23 @@ sind für das Projekt
 **Thema:** Vorstellung e2e Mockup und Zuteilung der Implementierungs Aufgaben
 <br>
 
+**Datum:** 12.05.2020 18.00-19:00 Uhr
+
+**Anwesenheit:** NS, JS, HB, FS, JK, JH, DB, JM
+
+**Thema:** Verteilung der Aufgaben
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
 |------|-------|----------|------------|---------|
-| BA-17.19 | Demo Daten einfügen | HB | 26.04.20: 40%<br> 10.05.20: 70%<br> 17.05.20: 80% | - |
-| BA-19 | Implementierung | Alle | 10.05.20: 30%<br> 17.05.20: 50% | - |
-| BA-20 | Integrationstests | JM | 17.05.20: 30% | - |
+| BA-19 | Implementierung | Alle | 10.05.20: 30%<br> 17.05.20: 50%<br> 24.05.20: 70% | - |
+| BA-20 | Integrationstests | JM | 17.05.20: 30%<br> 24.05.20: 80% | Abnahme Bereit |
+| BA-19.4 | Tagesstatistik | JH | 0% | - |
+| BA-19.6 | Schichtplan & Bereitschaftsdienstplan | DB | 0% | - |
+| BA-19.10 | Start/Landung | FS | 24.05.20: 70% | - |
+| BA-19.7 | Flugplan | JK | 24.05.20: 70% | - |
 
 ## Abgeschlossene Aufgaben diese Woche:
 
@@ -342,3 +352,7 @@ sind für das Projekt
 | BA-14 | Systemtests | JH, DB | 23.02.20: 50%<br> 08.03.20: 75%<br> 17.05.20: 100% | - |
 | BA-16 | Grob Design Dokument | JM, FS, JS, HB, NS, JH | 05.04.20: 50%<br> 12.04.20: 70%<br> 17.05.20: 100% | - |
 | BA-18.1 | Klassendiagramm Backend | Alle | 12.04.20: 50% | Nicht mehr Relevant |
+| BA-17.19 | Demo Daten einfügen | HB | 26.04.20: 40%<br> 10.05.20: 70%<br> 17.05.20: 80%<br> 24.05.20: 100%  | - |
+| BA-19.9 | Check-In | JS | 24.05.20: 100% | - |
+| BA-19.12 | Kreditkarten Prüfung | HB | 24.05.20: 100% | - |
+| BA-19.13 | Benutzer API Service | JS | 24.05.20: 100% | - |
