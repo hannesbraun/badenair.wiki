@@ -23,6 +23,7 @@ Lastenheft
 | 1.2     | 26.11.2019 | Julia Merettig                    | Korrekturen nach Discordgespräch |
 | 1.3     | 13.12.2019 | Jonas Kienzle                     | genauere Formulierungen bei einigen Punkten eingefügt         |
 | 1.3     | 18.01.2020 | Friedrich Schmidt                 | Nummerierung der Unterpunkte bei FA10 korregiert |
+| 1.4     | 26.05.2020 | Julia Merettig                 | Entscheidungen von Discordgespräch übernommen |
 
 ### 1. Einführung
 
@@ -144,11 +145,11 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 | FA6.4.7   | Der Kunde kann nach Antritt des Fluges sein Gepäck online über das Kundenportal verfolgen. Es wird angezeigt, ob das Gepäck noch unterwegs ist, oder an welchem Flughafen es sich befindet.          |
 |           | *System*                                                                                                                                                                                            |
 | FA7       | Jeden Morgen um 04:00 Uhr ist eine volle Tagesstatistik des Vortags (Auslastung, Verfügbarkeit, Rentabilität) und der volle Plan (Ansicht des Flugleiters) des Tages zu erstellen.           |
-|           | *Simulation*                                                                                                                                                                                        |
-| FA8       | Die Simulation soll den Einsatz der Anwendung testen, um auf Funktionalität und Krisenresistenz zu prüfen. Dies erfolgt, indem zufällig Flughäfen oder Routen gesperrt werden. Außerdem kann der Ausfall von Personal oder Flugzeugen simuliert werden.  |
-| FA8.1     | Es werden Flug-, Passagier-, und Personaldaten erzeugt.                                                                                                                                             |
+|           | *Demomodus*                                                                                                                                                                                        |
+| FA8       | Der Demomodus soll den Einsatz der Anwendung testen um die Funktionalität zu prüfen. Im Demomodus wird der Ablauf in einem Zeitraffer ähnlichen Zustand abgespielt.  |
+| FA8.1     | Die Flüge sind "unrealistisch" kurz, um einen schnelleren Ablauf zu gewährleisten.                                                                                                                                             |
 | FA8.2     | Anhand dieser Daten wird das Verhalten der jeweiligen Anwendergruppen simuliert.                                                                                                                    |
-| FA8.3     | Durch die Simulation soll das Verhalten der Software im Ausnahmezustand getestet werden. Dazu werden die in Punkt FA8 genannten Möglichkeiten benutzt, um Streiks oder Stürme nachzustellen.   |
+| FA8.3     | Urlaub von Mitarbeitern wird generiert, um hier beispielhafte Abläufe zu simulieren. |
 |         | *Eckdaten Flugzeuge*                                                                                                                                       |
 | FA9.1   | Die Fluggesellschaft verfügt über 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets                                          |
 | FA9.1.1 | Die 5 Dash-8-400er haben ein Fassungsvermögen von maximal 68 Passagieren. Die 3 Dash-8-200er fassen maximal 38 Passagiere                                  |
