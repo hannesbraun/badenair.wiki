@@ -14,6 +14,7 @@ Testprotokoll
 | Version | Datum      | Autor                             | Änderungsgrund/Bemerkungen                                 |
 |---------|------------|-----------------------------------|------------------------------------------------------------|
 | 0.1     | 25.05.2020 | Julia Merettig | Ersterstellung, Hinzufügen von Systemtests und Integrationstests              |
+| 0.2     | 29.05.2020 | Julia Merettig | Hinzufügen von Akzeptanztests              |
 
 
 ### Einleitung
@@ -21,6 +22,94 @@ Dieses Dokument dient zur Dokumentierung der durchgeführten Tests. Es wird fest
 
 ### Protokoll
 Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokumenten, in denen die Tests gernauer spezifiziert wurden. Führt ein Projektmitglied einen Test durch, wird in dies in dem Dokument festgehalten.
+
+#### Akzeptanztests
+| Testnummer | Dokument | Tester | Erfolgreich? |
+|---------------|----------------|-----------------|-------------|
+| AT1.1     | Akzeptanztests |  |  |
+| AT1.2     | Akzeptanztests |  |  |
+| AT1.3     | Akzeptanztests |  |  |
+| AT1.4     | Akzeptanztests |  |  |
+| AT1.5     | Akzeptanztests |  |  |
+| AT1.6.1   | Akzeptanztests |  |  |
+| AT1.6.2   | Akzeptanztests |  |  |
+|  |  |  |  |
+| AT2.1.1   | Akzeptanztests |  |  |
+| AT2.1.2   | Akzeptanztests |  |  |
+| AT2.2     | Akzeptanztests |  |  |
+| AT2.2.1   | Akzeptanztests |  |  |
+| AT2.2.2   | Akzeptanztests |  |  |
+| AT2.3     | Akzeptanztests |  |  |
+| AT2.4     | Akzeptanztests |  |  |
+|  |  |  |  |
+| AT3.1     | Akzeptanztests |  |  |
+| AT3.2.1   | Akzeptanztests |  |  |
+| AT3.2.2.1 | Akzeptanztests |  |  |
+| AT3.2.2.2 | Akzeptanztests |  |  |
+| AT3.2.3   | Akzeptanztests |  |  |
+|  |  |  |  |
+| AT4.1     | Akzeptanztests |  |  |
+| AT4.2     | Akzeptanztests |  |  |
+|  |  |  |  |
+| AT5.1     | Akzeptanztests |  |  |
+| AT5.2     | Akzeptanztests |  |  |
+|  |  |  |  |
+| AT6.1     | Akzeptanztests |  |  |
+| AT6.2     | Akzeptanztests |  |  |
+| AT6.3.1.1 | Akzeptanztests |  |  |
+| AT6.3.1.2 | Akzeptanztests |  |  |
+| AT6.3.2.1 | Akzeptanztests |  |  |
+| AT6.3.2.2 | Akzeptanztests |  |  |
+| AT6.3.2.3 | Akzeptanztests |  |  |
+| AT6.3.5   | Akzeptanztests |  |  |
+| AT6.3.6   | Akzeptanztests |  |  |
+| AT6.3.7   | Akzeptanztests |  |  |
+| AT6.3.8.1 | Akzeptanztests |  |  |
+| AT6.3.8.2 | Akzeptanztests |  |  |
+| AT6.4.1   | Akzeptanztests |  |  |
+| AT6.4.2.1 | Akzeptanztests |  |  |
+| AT6.4.2.2 | Akzeptanztests |  |  |
+| AT6.4.2.3 | Akzeptanztests |  |  |
+| AT6.4.3.1 | Akzeptanztests |  |  |
+| AT6.4.3.3 | Akzeptanztests |  |  |
+| AT6.4.3.4 | Akzeptanztests |  |  |
+| AT6.4.3.5 | Akzeptanztests |  |  |
+| AT6.4.4.1 | Akzeptanztests |  |  |
+| AT6.4.4.2 | Akzeptanztests |  |  |
+| AT6.4.4.3 | Akzeptanztests |  |  |
+| AT6.4.5.1 | Akzeptanztests |  |  |
+| AT6.4.5.2 | Akzeptanztests |  |  |
+| AT6.4.5.3 | Akzeptanztests |  |  |
+| AT6.4.5.4 | Akzeptanztests |  |  |
+| AT6.4.5.5 | Akzeptanztests |  |  |
+| AT6.4.6.1 | Akzeptanztests |  |  |
+| AT6.4.6.2 | Akzeptanztests |  |  |
+| AT6.4.6.3 | Akzeptanztests |  |  |
+| AT6.4.7   | Akzeptanztests |  |  |
+|  |  |  |  |
+| AT7       | Akzeptanztests |  |  |
+|  |  |  |  |
+| AT8       | Akzeptanztests |  |  |
+| AT8.1     | Akzeptanztests |  |  |
+| AT8.2     | Akzeptanztests |  |  |
+| AT8.3     | Akzeptanztests |  |  |
+|  |  |  |  |
+| AT9.1     | Akzeptanztests |  |  |
+| AT9.1.1   | Akzeptanztests |  |  |
+| AT9.1.2   | Akzeptanztests |  |  |
+|  |  |  |  |
+| AT10.2    | Akzeptanztests |  |  |
+| AT10.3    | Akzeptanztests |  |  |
+|  |  |  |  |
+| AT11.1    | Akzeptanztests |  |  |
+| AT11.2.1  | Akzeptanztests |  |  |
+| AT11.2.2  | Akzeptanztests |  |  |
+| AT11.2.3  | Akzeptanztests |  |  |
+| AT11.2.4  | Akzeptanztests |  |  |
+| AT11.2.5  | Akzeptanztests |  |  |
+|  |  |  |  |
+| AT12.1    | Akzeptanztests |  |  |
+| AT12.2    | Akzeptanztests |  |  |
 
 #### Systemtests
 | Testnummer | Dokument | Tester | Erfolgreich? |
