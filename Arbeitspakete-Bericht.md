@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 31.05.2020
+**Datum:** 07.06.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -246,6 +246,13 @@ sind für das Projekt
 **Thema:** Vorstellung der Anwendung
 <br>
 
+**Datum:** 02.06.2020 18.00-19:00 Uhr
+
+**Anwesenheit:** NS, JS, HB, FS, JK, JH, DB, JM + EN
+
+**Thema:** Besprechung des Vortschrittes
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
@@ -253,8 +260,22 @@ sind für das Projekt
 | BA-19 | Implementierung | Alle | 10.05.20: 30%<br> 17.05.20: 50%<br> 24.05.20: 70% | - |
 | BA-19.4 | Tagesstatistik | JH | 31.05.20: 40% | - |
 | BA-19.6 | Schichtplan & Bereitschaftsdienstplan | DB | 0% | - |
-| BA-19.10 | Start/Landung | FS | 24.05.20: 70% | - |
-| BA-19.7 | Flugplan | JK | 24.05.20: 70% | - |
+| BA-19.10 | Start/Landung | FS | 24.05.20: 70%<br> 07.06.20: 80% | - |
+| BA-19.7 | Flugplan | JK | 24.05.20: 70%<br> 07.06.20: 80% | - |
+
+## Bugs:
+
+| Bug Beschreibung | Bearbeiter | Datum | gefixt(ja/nein) |
+|-------|----------|------------|---------|
+| Buchungsdaten nicht mehr zurückgesetzt | JS | 15.05.20 | ja |
+| Wartungsergebnisse enthält keine Daten | JS | 27.05.20 | ja |
+| Sitzplätze werden nicht richtig angezeigt | NS | 29.05.20 | ja |
+| Error Nachrichten anzeigen | NS | 01.06.20 | ja |
+| Rollen für Mitarbeiter aktuellisieren | HB | 01.06.20 | ja |
+| Datenbank Zeitzone falsch | HB | 07.06.20 | ja |
+| Falsches Datum im Frontend | HB | 07.06.20 | ja |
+| Buchungsproblem wenn eine Fehlschlägt | HB | 07.06.20 | ja |
+| Flüge werden nicht sortiert angezeigt | FS | - | nein |
 
 ## Abgeschlossene Aufgaben diese Woche:
 
