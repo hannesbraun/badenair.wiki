@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 07.06.2020
+**Datum:** 14.06.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -253,15 +253,22 @@ sind für das Projekt
 **Thema:** Besprechung des Vortschrittes
 <br>
 
+**Datum:** 09.06.2020 18.00-19:00 Uhr
+
+**Anwesenheit:** NS, JS, HB, FS, JK, JH, DB, JM + EN
+
+**Thema:** Besprechung des weiteren Vorgehens
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
 |------|-------|----------|------------|---------|
 | BA-19 | Implementierung | Alle | 10.05.20: 30%<br> 17.05.20: 50%<br> 24.05.20: 70% | - |
 | BA-19.4 | Tagesstatistik | JH | 31.05.20: 40% | - |
-| BA-19.6 | Schichtplan & Bereitschaftsdienstplan | DB | 0% | - |
-| BA-19.10 | Start/Landung | FS | 24.05.20: 70%<br> 07.06.20: 80% | - |
-| BA-19.7 | Flugplan | JK | 24.05.20: 70%<br> 07.06.20: 80% | - |
+| BA-19.6 | Schichtplan & Bereitschaftsdienstplan | DB | 14.06.20: 100% | - |
+| BA-19.10 | Start/Landung | FS | 24.05.20: 70%<br> 07.06.20: 80%<br> 14.06.20: 100% | - |
+| BA-19.7 | Flugplan | JK | 24.05.20: 70%<br> 07.06.20: 80%<br> 14.06.20: 90%  | Komplexer als erwartet |
 
 ## Bugs:
 
@@ -276,6 +283,8 @@ sind für das Projekt
 | Falsches Datum im Frontend | HB | 07.06.20 | ja |
 | Buchungsproblem wenn eine Fehlschlägt | HB | 07.06.20 | ja |
 | Flüge werden nicht sortiert angezeigt | FS | - | nein |
+| Suche löschen nach Buchung | NS | 14.06.20 | ja |
+| Falsche Sitzplätze werden angezeigt | - | - | nein |
 
 ## Abgeschlossene Aufgaben diese Woche:
 
@@ -384,3 +393,6 @@ sind für das Projekt
 | BA-19.12 | Kreditkarten Prüfung | HB | 24.05.20: 100% | - |
 | BA-19.13 | Benutzer API Service | JS | 24.05.20: 100% | - |
 | BA-20 | Integrationstests | JM | 17.05.20: 30%<br> 24.05.20: 80%<br> 31.05.20: 100% | - |
+| BA-19.6 | Schichtplan & Bereitschaftsdienstplan | DB | 14.06.20: 100% | - |
+| BA-19.10 | Start/Landung | FS | 24.05.20: 70%<br> 07.06.20: 80%<br> 14.06.20: 100% | - |
+| BA-19.12 | Nächste Flüge für Personal | HB | 14.06.20: 100% | - |
