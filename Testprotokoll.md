@@ -16,6 +16,7 @@ Testprotokoll
 | 0.1     | 25.05.2020 | Julia Merettig | Ersterstellung, Hinzufügen von Systemtests und Integrationstests              |
 | 0.2     | 29.05.2020 | Julia Merettig | Hinzufügen von Akzeptanztests              |
 | 0.3     | 12.06.2020 | Julia Merettig | Erweiterung der Inhalte              |
+| 0.4     | 19.06.2020 | Julia Merettig | Durchgeführte Tests angemerkt             |
 
 
 ### Einleitung
@@ -68,20 +69,20 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT6.3.8.1 | Akzeptanztests |  |  |  |
 | AT6.3.8.2 | Akzeptanztests |  |  |  |
 | AT6.4.1   | Akzeptanztests |  |  |  |
-| AT6.4.2.1 | Akzeptanztests |  |  |  |
-| AT6.4.2.2 | Akzeptanztests |  |  |  |
-| AT6.4.2.3 | Akzeptanztests |  |  |  |
-| AT6.4.3.1 | Akzeptanztests |  |  |  |
-| AT6.4.3.3 | Akzeptanztests |  |  |  |
-| AT6.4.3.4 | Akzeptanztests |  |  |  |
+| AT6.4.2.1 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
+| AT6.4.2.2 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
+| AT6.4.2.3 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
+| AT6.4.3.1 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
+| AT6.4.3.3 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
+| AT6.4.3.4 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
 | AT6.4.3.5 | Akzeptanztests |  |  |  |
 | AT6.4.4.1 | Akzeptanztests |  |  |  |
-| AT6.4.4.2 | Akzeptanztests |  |  |  |
-| AT6.4.4.3 | Akzeptanztests |  |  |  |
-| AT6.4.5.1 | Akzeptanztests |  |  |  |
+| AT6.4.4.2 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
+| AT6.4.4.3 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
+| AT6.4.5.1 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
 | AT6.4.5.2 | Akzeptanztests |  |  |  |
-| AT6.4.5.3 | Akzeptanztests |  |  |  |
-| AT6.4.5.4 | Akzeptanztests |  |  |  |
+| AT6.4.5.3 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
+| AT6.4.5.4 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
 | AT6.4.5.5 | Akzeptanztests |  |  |  |
 | AT6.4.6.1 | Akzeptanztests |  |  |  |
 | AT6.4.6.2 | Akzeptanztests |  |  |  |
@@ -148,17 +149,17 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 |ST6.3.6 | Systemtests|  |  |  |
 |ST6.3.7 | Systemtests|  |  |  |
 |ST6.4.1.1 | Systemtests|  |  |  |
-|ST6.4.1.2 | Systemtests|  |  |  |
-|ST6.4.1.3 | Systemtests|  |  |  |
+|ST6.4.1.2 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
+|ST6.4.1.3 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
 |ST6.4.1.4 | Systemtests|  |  |  |
-|ST6.4.2.1 | Systemtests|  |  |  |
-|ST6.4.2.2 | Systemtests|  |  |  |
-|ST6.4.3.1.1 | Systemtests|  |  |  |
-|ST6.4.3.1.2 | Systemtests|  |  |  |
-|ST6.4.3.3 | Systemtests|  |  |  |
-|ST6.4.4.2.1 | Systemtests|  |  |  |
+|ST6.4.2.1 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
+|ST6.4.2.2 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
+|ST6.4.3.1.1 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
+|ST6.4.3.1.2 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
+|ST6.4.3.3 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
+|ST6.4.4.2.1 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
 |ST6.4.4.2.2 | Systemtests|  |  |  |
-|ST6.4.4.3 | Systemtests|  |  |  |
+|ST6.4.4.3 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
 |ST6.4.5.2.1 | Systemtests|  |  |  |
 |ST6.4.5.2.2 | Systemtests|  |  |  |
 |ST6.4.5.3 | Systemtests|  |  |  |
@@ -207,8 +208,8 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 |IT-05 | Integrationstests|  |  |  |
 |IT-06 | Integrationstests|  |  |  |
 |IT-07 | Integrationstests|  |  |  |
-|IT-08 | Integrationstests|  |  |  |
-|IT-09 | Integrationstests|  |  |  |
+|IT-08 | Integrationstests| 19.06.2020 | Julia Merettig | Ja |
+|IT-09 | Integrationstests| 19.06.2020 | Julia Merettig | Ja |
 |IT-10 | Integrationstests|  |  |  |
 |IT-11 | Integrationstests|  |  |  |
 |IT-12 | Integrationstests|  |  |  |
