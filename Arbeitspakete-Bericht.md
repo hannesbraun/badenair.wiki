@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 14.06.2020
+**Datum:** 21.06.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -260,15 +260,20 @@ sind für das Projekt
 **Thema:** Besprechung des weiteren Vorgehens
 <br>
 
+**Datum:** 16.06.2020 18.00-19:00 Uhr
+
+**Anwesenheit:** NS, JS, HB, FS, JK, JH, DB, JM + EN
+
+**Thema:** Vorstellung der neuen Features
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
 |------|-------|----------|------------|---------|
 | BA-19 | Implementierung | Alle | 10.05.20: 30%<br> 17.05.20: 50%<br> 24.05.20: 70% | - |
-| BA-19.4 | Tagesstatistik | JH | 31.05.20: 40% | - |
-| BA-19.6 | Schichtplan & Bereitschaftsdienstplan | DB | 14.06.20: 100% | - |
-| BA-19.10 | Start/Landung | FS | 24.05.20: 70%<br> 07.06.20: 80%<br> 14.06.20: 100% | - |
-| BA-19.7 | Flugplan | JK | 24.05.20: 70%<br> 07.06.20: 80%<br> 14.06.20: 90%  | Komplexer als erwartet |
+| BA-19.7 | Flugplan | JK | 24.05.20: 50%<br> 07.06.20: 70%<br> 14.06.20: 80%  | Komplexer als erwartet |
+| BA-20 | Testprotokoll | JM | 21.06.20: 30% | - |
 
 ## Bugs:
 
@@ -396,3 +401,4 @@ sind für das Projekt
 | BA-19.6 | Schichtplan & Bereitschaftsdienstplan | DB | 14.06.20: 100% | - |
 | BA-19.10 | Start/Landung | FS | 24.05.20: 70%<br> 07.06.20: 80%<br> 14.06.20: 100% | - |
 | BA-19.12 | Nächste Flüge für Personal | HB | 14.06.20: 100% | - |
+| BA-19.4 | Tagesstatistik | JH | 31.05.20: 40%<br> 21.06.20: 100% | - |
