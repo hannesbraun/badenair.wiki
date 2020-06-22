@@ -21,6 +21,7 @@
 | 0.5 | 31.01.2020 | Jonas Kienzle | Genauere Formulierungen (FA2.2; FA2.3.*; FA2.4.*; FA4.1.5) |
 | 0.6 | 01.02.2020 | Hannes Braun | Erster Entwurf des Datenmodells hinzugefügt |
 | 0.6.1 | 22.02.2020 | Hannes Braun | Datenmodell an verschiedenen Stellen ergänzt |
+| 0.7 | 22.06.2020 | Jan Stürzel | Anpassung an aktuelle Features |
 
 
 #	Zielbestimmung
@@ -35,7 +36,7 @@
 | FA1.4 | Flugrouten verbinden den Flughafen in Baden-Baden mit anderen Flughäfen in einem Umkreis von 2500 Meilen. |
 | FA1.5 | Flugzeuge können anhand der Flugpläne in der Datenbank verfolgt werden. |
 | FA1.6 | Für Flugzeuge die defekt sind oder bei denen eine Wartung nötig ist, wird die nötige Maßnahme angeordnet. |
-| FA2.1 | Der Flugplan wird beim Systemstart manuell eingelesen. |
+| FA2.1 | Der Flugplan wird beim Systemstart eingelesen. |
 | FA2.2 | Die Planung der Flugstrecken wird von einem Algorithmus übernommen. Dieser plant ausschließlich, welches Flugzeug welche Route fliegt und wie das Personal eingeteilt wird. Die existierenden Flugrouten werden nach FA2.1 von einem Mitarbeiter des Flughafens festgelegt. |
 | FA2.3 | In einem Notfall macht der Algorithmus einen Vorschlag für eine alternative Nutzung der Ressourcen. |
 | FA2.3.1 | Ein Notfall ist, wenn ein Flughafen nicht erreichbar ist. |
@@ -49,7 +50,7 @@
 | FA2.4.3 | Dem Flugleiter kann vorgeschlagen werden, den betroffenen Flug durch ein Reserveflugzeug ausführen zu lassen. Im Falle einer Verspätung kann vorgeschlagen werden, den folgenden Flug durch ein Ersatzflugzeug durchzuführen. |
 | FA2.4.4 | Dem Flugleiter kann vorgeschlagen werden, Personal, welches sich im Bereitschaftsdienst befindet einzusetzen. |
 | FA2.4.5 | Der Algorithmus kann nur die hier genannten Lösungsvorschläge an der Flugleiter weitergeben. |
-| FA2.5 | Der Algorithmus plant die Verteilung der Flugzeuge und die Verteilung des Personal über einen Zeitraum bis zu mindestens einem Jahr in der Zukunft. |
+| FA2.5 | Der Algorithmus plant die Verteilung der Flugzeuge über einen Zeitraum bis zu mindestens einem Jahr in der Zukunft. |
 | FA2.6 | Wenn sicher ist, dass ein Flug ausfällt werden neue Buchungen des betroffenen Fluges nicht möglich sein, da sie durch das System blockiert werden. |
 | FA3.1 | Die Daten von allen Mitarbeitern werden im System gehalten und verwaltet. |
 | FA3.2.1 | Um Urlaub zu beantragen muss ein Mitarbeiter sich spätestens zum 10. des Monats vor Urlaubsbeginn dafür im System eintragen. |
@@ -60,20 +61,20 @@
 | FA4.1.3 | Liegt der Abflug Termin in ferner Zukumft ist der Preis niedriger. Der Preis steigt an bis zum Abflugtermin |
 | FA4.1.4 | Der Buchungspreis in Abhängigkeit zurzeit wird durch folgende Formel berechnet:<br>(1 + 0.5 * (1 - exp(-3 * t / T)))<br>T stellt den Zeitraum von einer Woche da und t der Zeitraum von einer Woche vor dem Flug bis zur aktuellen Zeit. Sollte t vor T liegen ist der Faktor 1 |
 | FA4.1.5 | Die in FA4.1.2 und FA4.1.4 beschriebenen Formeln ergeben einen Faktor, der mit dem originalen Flugpreis multipliziert wird. |
-| FA4.2 | Es werden Promotions-Programme auf der eigenen Website angezeigt für eigene Flüge |
+| FA4.2 | Man kann Werbung im Boarding Pass schalten |
 | FA5.1 | Bei Flugänderungen werden dei Fluggäse per E-Mail benachrichtigt |
 | FA5.2 | Die Benachrichtigung erfolgt automatisch durch das System sollte sich der gebuchte Flug verzögern |
-| FA6.1 | Kunde und Personal loggen sich auf der gleichen Website ein, die Logins sind allerdings getrennt durch verschiedene Subdomains. |
+| FA6.1 | Kunde und Personal loggen sich auf der gleichen Website ein. |
 | FA6.2 | Personal und Kunden haben eine getrennte Weboberfäche. Das Personal hat auf die jeweiligen Benutzergruppen angepasste Oberflächen. Der weitere Aufbau der Website wird in den Storyboards beschrieben |
 | FA6.3.1 | Das Personal kann den Urlaub verwalten, die Arbeitspläne und Schichtpläne einsehen |
 | FA6.3.2.1 | Das Personal kann in der Weboberfläche Urlaub anfordern und einsehn wie viel Urlaub dem Mitarbeiter noch zur Verfügung steht, sowie die schon eingetragenen Urlaubstage |
 | FA6.3.2.2 | Der Benutzer kann das Start- und Enddatum seines Urlaubs eintragen, um Urlaub anzufordern |
 | FA6.3.2.3 | Sollte der Urlaubswusch an einem bestimmten Tag nicht möglich sein, benachrichtigt das System den Benutzer und es wird kein Eintrag erstellt |
 | FA6.3. | Zur Zeiterfassung wird von dem Mitarbeiter die Start und Endzeit der Schicht eingetragen |
-| FA6.3.4 | Das Personal kann über die Weboberfläche die Schichtplän für die aktuelle Woche einsehen |
+| FA6.3.4 | Das Personal kann über die Weboberfläche die Schichtplän für die aktuelle Monat einsehen |
 | FA6.3.5 | Die Board-Crew kann die eigenen Flüge einsehen |
 | FA6.3.6 | Die Piloten können die Startzeit und die Landezeit eintragen |
-| FA6.3.7 | Die Piloten könne die geschätzte Verzögerung ihres Fluges in (HH:MM) eintragen |
+| FA6.3.7 | Die Piloten könne die geschätzte Verzögerung ihres Fluges in Minuten eintragen |
 | FA6.3.8.1 | Der Flugleiter verfügt über den aktuellen Flugplan und kann bei Problemen in Echtzeit reagieren | 
 | FA6.3.8.2 | Der Flugplan enthält alle vorhandenen Flugzeuge und den aktuell Status dieser, sowie die Start- und Landezeiten der Flüge an diesem Tag |
 | FA6.4.1 | Kunden können sich registrieren, Flüge suchen, buchen, den Check-In tätigen und sehen, ob das Gepäck unterwegs ist oder an welchem Flughafen es sich befindet |
@@ -89,7 +90,7 @@
 | FA6.4.4.3 | Der Kunde kann aus den angezeigten ergebnis den Hin und Rückflug auswählen. Dannach wir er zu Buchung weitergeleitet |
 | FA6.4.5.1 | Die Kunden können die angebotenen Flüge buchen |
 | FA6.4.5.2 | Eine Flugbuchung ist bis 45 Minuten vor dem Abflug möglich |
-| FA6.4.5.3 | Bei der Buchung kann der Kunde auswählen, ob man am Fenster, am Mittelgang oder zwischen Fenster und Mittelgang sitzen möchte. Daraufhin wird dem Kunden automatisch ein passender Sitzplatz nach Möglichkeit zugewiesen. |
+| FA6.4.5.3 | Bei der Buchung kann der Kunde einen Sitzplatz auswählen. |
 | FA6.4.5.4 | Die Buchung soll für einen eingeloggten Benutzer innerhalb von 3 Schritten möglich sein |
 | FA6.4.5.5 | Nach der Buchung wird dem Kunden automatisch eine Rechnung per Mail zugestellt. |
 | FA6.4.6.1 | Der Check-In soll in 3 Schritten möglich sein |
@@ -97,13 +98,11 @@
 | FA6.4.6.3 | Beim Check-In kann für jeden Flug ausgewählt werden, welcher Passagier eingecheckt wird. (Hin- und Rückflug wird einzeln aufgelistet) |
 | FA6.4.6.4 | Jeder Passagier erhält nach dem Check-In pro Flug eine Bordkarte |
 | FA6.4.7 | Der Kunde kann nach Antritt des Fluges sein Gepäck online über das Kundenportal verfolgen. Es werden der aktuelle Standort des Gepäcks angezeigt |
-| FA7.1 | Jeden Morgen um 4:00 Uhr wird eine Tagesstatistik des Vortags erstellt und ein Plan für den aktuellen Tag |
+| FA7.1 | Jeden Morgen um 4:00 Uhr wird eine Tagesstatistik des Vortags erstellt. |
 | FA7.2 | Die Tagesstatistik enthält die Auslastung, Verfügbarkeit und Rentabilität des Betriebes |
 | FA7.3 | Der Tagesplan enthält die Ansicht des Flugleiters, also alle Flugzeuge und die Abflug und Landezeiten der Flugzeuge |
-| FA8 | Die Simulation soll den Einsatz der Anwendung testen, um auf Funktionalität und Krisenresistenz zu prüfen. Dies erfolgt, indem zufällig Flughäfen oder Routen gesperrt werden. Außerdem kann der Ausfall von Personal oder Flugzeugen simuliert werden. |
-| FA8.1 | Die Simulation erzeugt Flug-, Passagier- und Personaldaten|
-| FA8.2 | Anhand dieser Daten wird das Verhalten der jeweiligen Anwendergruppen simuliert. So kann der Flughafenbetrieb nachgestellt werden |
-| FA8.3 | Durch die Simulation soll das Verhalten der Software im Ausnahmezustand getestet werden. Dazu werden die in Punkt FA8 genannten Möglichkeiten benutzt, um Streiks oder Stürme nachzustellen |
+| FA8 | Der Demomodus soll den Einsatz der Anwendung testen. |
+| FA8.1 | Der Demomodus erzeugt Flug-, Passagier- und Personaldaten |
 | FA9 | Die Fluggesellschaft verfügt über 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets. Alle angegebenen Fugzeuge unter FA9 werden in der visuellen Darstellung des Flugleiters getrackt |
 | FA10.1 | Alle drei Arten von Flugzeugen verfügen nur über eine Klasse (Economy) |
 | FA10.2 | Die Sitzplätze im Inneren der Boing737 sind in zwei Dreierreihen an den Seiten gegliedert. Die Dashs hingegen bestehen nur aus Zweierreihen an den Seiten. Für jeden Flugzeugtyp wird dem Kunden angeboten, Präferenzen bei den Sitzplätzen (siehe FA6.4.5.3) anzugeben |
