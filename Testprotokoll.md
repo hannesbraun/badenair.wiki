@@ -6,7 +6,7 @@ Testprotokoll
 | **Projektverantwortlicher**     | Niklas Studer                     |
 | **Verantwortlicher Mastertestplan** | Julia Merettig |
 | **Erstellt am**                 | 25.05.2020                        |
-| **Zuletzt geändert**            | 25.05.2020                         |
+| **Zuletzt geändert**            | 22.06.2020                         |
 | **Bearbeitungszustand**         | In Bearbeitung                    |
 | **Dokumentbezeichnung**         | Testprotokoll.md                     |
 ### Historie der Dokumentversionen
