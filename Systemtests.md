@@ -6,7 +6,7 @@
 | **Projektverantwortlicher**     | Niklas Studer |
 | **Verantwortlicher Systemtests** | Denis Block, Janes Heuberger |
 | **Erstellt am**                 | 18.02.2020 |
-| **Zuletzt geändert**            | 06.03.2020 |
+| **Zuletzt geändert**            | 22.06.2020 |
 | **Bearbeitungszustand**         | In Bearbeitung |
 | **Dokumentbezeichnung**         | Systemtests.md |
 

@@ -24,6 +24,7 @@ Lastenheft
 | 1.3     | 13.12.2019 | Jonas Kienzle                     | genauere Formulierungen bei einigen Punkten eingefügt         |
 | 1.3     | 18.01.2020 | Friedrich Schmidt                 | Nummerierung der Unterpunkte bei FA10 korregiert |
 | 1.4     | 26.05.2020 | Julia Merettig                    | Entscheidungen von Discordgespräch übernommen |
+| 1.5     | 22.06.2020 | Hannes Braun                      | Kleine Änderungen zur Anpassung an den aktuellen Stand |
 
 ### 1. Einführung
 
