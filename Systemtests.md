@@ -32,7 +32,7 @@
 | ST2.2     | System         | Die Einteilungen der Flugzeugrouten durch den Algorithmus sind fehlerfrei. | FA2.2 |
 | ST2.3     | System         | Es existieren alternative Lösungen für den Flugleiter unter dem Reiter "Flugplan", im Falle eines Notfalls. | FA2.3 |
 | ST2.4     | System         | Ergriffene Maßnahmen vom Flugleiter werden sofort auf den Flugplan angewendet. | FA2.4 |
-| ST2.5     | System         | In der Datenbank existiert der Flugplan bis zu mindestens einem Jahr in der Zukunft. | FA2.5 |
+| ST2.5     | System         | In der Datenbank existiert der Flugplan bis zu einem Jahr in der Zukunft. | FA2.5 |
 | ST2.6     | Kunden         | Ausgefallende Flüge werden in der Flugsuche nicht angezeigt. | FA2.6 |
 |           |                | *Verwaltung des Personals* |
 | ST3.1     | System         | In der Datenbank existieren Daten von allen Mitarbeitern. | FA3.1 |
@@ -42,7 +42,7 @@
 | ST3.2.3   | Personal    | Unter dem Reiter "Schichtplan" steht ab 10. jedes Monats der Schichtplan des Folgemonats zur Verfügung. | FA3.2.3 |
 |           |                | *Flugpreisgestaltung* |
 | ST4.1     | System         | Der Flugpreis entspricht exakt dem originalen Flugpreis multipliziert mit einem Faktor, der sich aus den Formeln aus FA4.1.2 und FA4.1.4 ergibt. | FA4.1, FA4.1.2, FA4.1.4 |
-| ST4.2     | Kunden         | Es werden Promotion-Programme für eigene Flüge angezeigt. | FA4.2 |
+| ST4.2     | Kunden         | Es wird Werbung innerhalb der Boarding Pässe angezeigt. | FA4.2 |
 |           |                | *Benachrichtigung der Fluggäste* |
 | ST5.1     | Kunden         | Die Fluggäste eines Fluges erhalten automatisch eine Benachrichtigung per E-Mail, wenn sich ihr Flug ändert. | FA5.1, FA5.2 |
 |           |                | *Benutzeroberfläche* |
@@ -58,7 +58,7 @@
 | ST6.3.3   | Personal       | Unter dem Reiter "Zeiterfassung" kann der Angestellte zur Erfassung seiner Arbeitszeit Einsatzanfang und -ende eingeben. | FA6.3.3 |
 | ST6.3.6   | Pilot          | Unter dem Reiter "Zeiterfassung" kann der Pilot Start- und Landezeit eingeben. | FA6.3.6 |
 |           |                | *Sonstige Oberflächen* |
-| ST6.3.7   | Pilot          | Die Piloten könne die geschätzte Verzögerung ihres Fluges in (HH:MM) eintragen. Dieser Wert wird im System erfasst und auf den Flugplan angewendet. | FA6.3.7 |
+| ST6.3.7   | Pilot          | Die Piloten könne die geschätzte Verzögerung ihres Fluges in Minuten eintragen. Dieser Wert wird im System erfasst und auf den Flugplan angewendet. | FA6.3.7 |
 |           |                | *Kunden* |
 | ST6.4.1.1 | Kunden         | Kunden können sich unter "Login" > "Register" registrieren. | FA6.4.1 |
 | ST6.4.1.2 | Kunden         | Auf der Startseite ist eine Flugsuche möglich. | FA6.4.1, FA6.4.4.1 |

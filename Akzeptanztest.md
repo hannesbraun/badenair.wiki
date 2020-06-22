@@ -6,7 +6,7 @@
 | **Projektverantwortlicher**     | Niklas Studer |
 | **Verantwortlicher Akzeptanztest** | Denis Block, Janes Heuberger |
 | **Erstellt am**                 | 09.12.2019 |
-| **Zuletzt geändert**            | 18.02.2020 |
+| **Zuletzt geändert**            | 22.06.2020 |
 | **Bearbeitungszustand**         | Abgeschlossen |
 | **Dokumentbezeichnung**         | Akzeptanztest.md |
 
@@ -32,7 +32,7 @@
 | AT2.2     | Der Flugplan für die nächsten 12 Monate ist generiert. | FA2.2.2 |
 | AT2.3     | Im Falle einer Kriesensituaton wird der Flugplan angepasst. | FA2.3 |
 | AT2.4     | Bei Engpässen werden Maßnahmen des Flugleiters in Echtzeit im Flugplan umgesetzt. | FA2.4 |
-| AT3.1     | Es liegen zu jedem Mitarbeiter alle relevanten informationen im System vor. | FA3.1 |
+| AT3.1     | Es liegen zu jedem Mitarbeiter alle relevanten Informationen im System vor. | FA3.1 |
 | AT3.2.1   | Urlaubsanfragen nach dem 10. des jeweiligen Monats sind nicht möglich. | FA3.2.1 |
 | AT3.2.2.1 | Der Schichtplan wird korrekt generiert (Berücksichtigung von Urlaubstagen). | FA3.2.2 |
 | AT3.2.2.2 | Mitarbeiter können den Schichtplan jederzeit einsehen. | FA3.2.2, FA6.3.1, FA6.3.4 |
@@ -40,7 +40,7 @@
 | AT4.1     | Der Flugpreis wird entsprechend der Kriterien in FA4.1.x berechnet. | FA4.1 |
 | AT4.2     | Promotion-Programme sind möglich. | FA4.2 |
 | AT5.1     | Bei Flugänderungen werden die Fluggäste des geänderten Fluges benachrichtigt. | FA5.1 |
-| AT5.2     | Für die Benachrichtigung aus FA5.1 ist keine Aktion von einem Mitarbeiter nötig (Vollautomatisch). | FA5.2 |
+| AT5.2     | Für die Benachrichtigung aus FA5.1 ist keine Aktion von einem Mitarbeiter nötig (vollautomatisch). | FA5.2 |
 | AT6.1     | Kunden und Mitarbeiter melden sich über die selbe Web-Oberfläche an. | FA6.1 |
 | AT6.2     | Nach der Anmeldung (FA6.1) wird man automatisch auf die richtige Oberfläche weitergeleitet. | FA6.2 |
 | AT6.3.1.1 | Das Personal kann seine verfügbaren Urlaubstage einsehen. | FA6.3.1 |
@@ -73,8 +73,8 @@
 | AT6.4.6.2 | Check-Ins nach 30 Minuten vor Abflug sind nicht möglich. | FA6.4.6.2 |
 | AT6.4.7   | Für jeden Flug werden für den Kunden seine Gepäckstücke und deren aktueller Status angezeigt. | FA6.4.7 |
 | AT7       | Jeden Morgen um 04:00 Uhr ist eine volle Tagesstatistik des Vortags (Auslastung, Verfügbarkeit, Rentabilität) und der volle Plan (Wer? Was? Wohin?) verfügbar. | FA7 |
-| AT8       | Die Simulation simuliert einen in einem Zeitraffer ähnlichen Zustand Ablauf der Anwendung. | FA8 |
-| AT8.1     | Von der Demoversion generierte Daten sind fehlerfrei. | FA8.1 |
+| AT8       | Der Demo-Modus simuliert einen in einem Zeitraffer ähnlichen Zustand Ablauf der Anwendung. | FA8 |
+| AT8.1     | Die von dem Demo-Modus generierten Daten sind fehlerfrei. | FA8.1 |
 | AT9.1     | Die Fluggesellschaft verfügt über 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets. | FA9.1 |
 | AT9.1.1   | Die 5 Dash-8-400er haben ein Fassungsvermögen von maximal 68 Passagieren. Die 3 Dash-8-200er fassen maximal 38 Passagiere. | FA9.1.1 |
 | AT9.1.2   | Die zwei Boing737-400er Jets fassen ein Maximum von 188 Passagieren. | FA9.1.2 |

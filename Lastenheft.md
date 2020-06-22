@@ -6,7 +6,7 @@ Lastenheft
 | **Projektverantwortlicher**     | Niklas Studer                     |
 | **Verantwortlicher Lastenheft** | Julia Merettig, Friedrich Schmidt |
 | **Erstellt am**                 | 24.10.2019                        |
-| **Zuletzt geändert**            | 18.01.2020                        |
+| **Zuletzt geändert**            | 26.05.2020                        |
 | **Bearbeitungszustand**         | In Bearbeitung                    |
 | **Dokumentbezeichnung**         | Lastenheft.md                     |
 
@@ -23,7 +23,7 @@ Lastenheft
 | 1.2     | 26.11.2019 | Julia Merettig                    | Korrekturen nach Discordgespräch |
 | 1.3     | 13.12.2019 | Jonas Kienzle                     | genauere Formulierungen bei einigen Punkten eingefügt         |
 | 1.3     | 18.01.2020 | Friedrich Schmidt                 | Nummerierung der Unterpunkte bei FA10 korregiert |
-| 1.4     | 26.05.2020 | Julia Merettig                 | Entscheidungen von Discordgespräch übernommen |
+| 1.4     | 26.05.2020 | Julia Merettig                    | Entscheidungen von Discordgespräch übernommen |
 
 ### 1. Einführung
 
@@ -78,7 +78,7 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 | FA2.2.2   | Die Flüge sollen bis zu 12 Monate im Voraus geplant werden: Tagesdatum + 12 Monate                                                                                                                  |
 | FA2.3     | Sollte eine Ausnahmesituation bestehen (Flughafen ist nicht erreichbar; eine Route kann durch beispielsweise einen Sturm nicht geflogen werden; Flugzeug ist kaputt; Personal fehlt) werden von dem Algorithmus Alternativen angeboten. Diese Alternativen sind: den Flug ausfallen lassen; eine Verspätung akzeptieren; Flug mit einem Reserveflugzeug durchführen; Personal im Bereitschaftsdienst einsetzen.                                                                                                                                     |
 | FA2.4     | Um Engpässe zu vermeiden, muss der Flugleiter nach Empfehlungen des Systems in Echtzeit Maßnahmen ergreifen können. Die möglichen Aktionen, um solche Engpässe zu vermeiden sind unter FA2.3 aufgeführt. 
-| FA2.5     | Sollte ein Flug ausfallen sperrt das System automatisch neue Buchungen.|
+| FA2.5     | Sollte ein Flug ausfallen, sperrt das System automatisch neue Buchungen.|
 |           | *Verwaltung des Personals*                                                                                                                                                                          |
 | FA3.1     | Personal ist im System eingespeichert. System kennt alle Mitarbeiter und verwaltet diese.                                                                                                           |
 |           | *Arbeitszeiten*                                                                                                                                                                                     |
@@ -96,7 +96,7 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 | FA4.2     | Promotion-Programme sind möglich                                                                                                                                                                    |
 |           | *Benachrichtigung der Fluggäste*                                                                                                                                                                    |
 | FA5.1     | Fluggäste werden bei Flugänderungen per E-Mail benachrichtigt                                                                                                                                   |
-| FA5.2     | Die Benachrichtigung erfolgt automatisch                                                                                                                                                            |
+| FA5.2     | Die Benachrichtigung erfolgt automatisch. |
 |           | *Benutzeroberfläche*                                                                                                                                                                                |
 | FA6.1     | Kunde und Personal loggen sich auf derselben Website ein. Je nach Benutzergruppe wird man dann bei erfolgreichem Login auf die passende Website weitergeleitet.                                    |
 | FA6.2     | Kunde und Personal haben getrennte, auf ihre Bedürfnisse zugeschnittene Benutzeroberflächen. Der Aufbau dieser Benutzeroberflächen wird bei den Storyboards beschrieben.                           |
@@ -113,7 +113,7 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 |           | *Sonstige Oberflächen*                            |
 | FA6.3.5   | Bord-Crew kann dazu auch die eigenen Flüge einsehen                                                                                                                                                 |
 | FA6.3.6   | Piloten geben Start und Landung ihres aktuellen Flugs ein                                                                                                                                           |
-| FA6.3.7   | Piloten können eine voraussichtliche Verspätung (in HH:MM) ihres Flugs angeben  |
+| FA6.3.7   | Piloten können eine voraussichtliche Verspätung (in Minuten) ihres Flugs angeben.  |
 | FA6.3.8   | Flugleiter soll ein visuelles Bild der Betriebssituation haben. Der Aufbau dieses Bildes wird in dem dazugehörigen Storyboard beschrieben.                                                   |
 |           | *Kunden*                                                                                                                                                                                            |
 | FA6.4.1   | Kunden können sich registrieren, Flüge suchen, buchen, den Check-In tätigen und sehen, ob das Gepäck unterwegs ist oder an welchem Flughafen es sich befindet.   |
@@ -123,7 +123,7 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 | FA6.4.2.3 | Für das erfolgreiche Anlegen eines Benutzerkontos muss eine gültige Zahlungsmöglichkeit hinterlegt werden.                                                                                          |
 |           | *Kundenportal*                                                                                                                                                                                      |
 | FA6.4.3.1 | Ein eingeloggter Kunde hat Zugang zu seinem persönlichen Kundenportal                                                                                                                               |
-| FA6.4.3.2 | Hier kann der Kunde seine persönlichen Daten, sowie seine Zahlungsart Verwalten.                                                                                                                    |
+| FA6.4.3.2 | Hier kann der Kunde seine persönlichen Daten, sowie seine Zahlungsart verwalten. |
 | FA6.4.3.3 | Hat der Kunde eine Buchung getätigt, so kann er diese im Kundenportal einsehen.                                                                                                                     |
 | FA6.4.3.4 | Check-In ist über das Kundenportal möglich                                                                                                                                                          |
 | FA6.4.3.5 | Online-Gepäckverfolgung ist über das Kundenportal erreichbar                                                                                                                                        |
@@ -134,7 +134,7 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 |           | *Buchungen*                                                                                                                                                                                         |
 | FA6.4.5.1 | Kunden können angebotene Flüge buchen                                                                                                                                                               |
 | FA6.4.5.2 | Flugbuchungen können bis zu 45 Minuten vor Abflug getätigt werden                                                                                                                                   |
-| FA6.4.5.3 | Bei der Buchung sind Präferenzen bei Sitzplätzen anwählbar (Fenster F, Mitte M, Gang G). Diese Präferenzen können bei zu hoher Buchungszahl nicht für alle Fluggäste erfüllt werden.       |
+| FA6.4.5.3 | Bei der Buchung kann man einen Sitzplatz pro Passagier auswählen. |
 | FA6.4.5.4 | Die Buchung eines Flugs soll nach drei (Button-) Klicks für einen eingeloggten Nutzer abgeschlossen sein                                                                                            |
 | FA6.4.5.5 | Nach der Buchung erhält der Kunde eine Rechnung (Fakturierung) per E-Mail zugeschickt                                                                                             |
 |           | *Check-In*                                                                                                                                                                                          |
@@ -148,8 +148,7 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 |           | *Demomodus*                                                                                                                                                                                        |
 | FA8       | Der Demomodus soll den Einsatz der Anwendung testen um die Funktionalität zu prüfen. Im Demomodus wird der Ablauf in einem Zeitraffer ähnlichen Zustand abgespielt.  |
 | FA8.1     | Die Flüge sind "unrealistisch" kurz, um einen schnelleren Ablauf zu gewährleisten.                                                                                                                                             |
-| FA8.2     | Anhand dieser Daten wird das Verhalten der jeweiligen Anwendergruppen simuliert.                                                                                                                    |
-| FA8.3     | Urlaub von Mitarbeitern wird generiert, um hier beispielhafte Abläufe zu simulieren. |
+| FA8.2     | Urlaub von Mitarbeitern wird generiert, um hier beispielhafte Abläufe zu simulieren. |
 |         | *Eckdaten Flugzeuge*                                                                                                                                       |
 | FA9.1   | Die Fluggesellschaft verfügt über 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets                                          |
 | FA9.1.1 | Die 5 Dash-8-400er haben ein Fassungsvermögen von maximal 68 Passagieren. Die 3 Dash-8-200er fassen maximal 38 Passagiere                                  |
