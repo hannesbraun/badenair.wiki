@@ -16,14 +16,14 @@
 |---------|------------|-----------------------------------|------------------------------------------------------------|
 | 0.1     | 18.02.2020 | Denis Block, Janes Heuberger      | Ersterstellung                                             |
 | 0.2     | 06.03.2020 | Denis Block, Janes Heuberger      | Ergänzungen                                                |
-| 0.3     | 22.06.2020 | Jan Stürzel                       | Anpassung an aktuelle Features und Lastenheft |
+| 0.3     | 22.06.2020 | Jan Stürzel, Julia Merettig                       | Anpassung an aktuelle Features und Lastenheft |
 
 ### Systemtests
 
 | Nummer    | Wer            | Systemtest                          | Anforderung |
 |-----------|----------------|-------------------------------------|-------------|
 |           |                | *Verwaltung der Flugzeuge und Motoren* |
-| ST1.1     | Flugleiter     | Als eingeloggter Flugleiter werden unter dem Reiter "Flugplan" alle Flugzeuge und deren Status angezeigt. | FA1.1, FA1.2, FA1.5, FA6.3.8.1, FA6.3.8.2, FA9 |
+| ST1.1     | Flugleiter     | Als eingeloggter Flugleiter werden unter dem Reiter "Flugplan" alle Flugzeuge und deren Status angezeigt. | FA1.1, FA1.2, FA1.5, FA6.3.8, FA9 |
 | ST1.3.1     | System         | Es gibt keine Flüge von Dash-Flugzeugen, die weiter als 1000 Meilen vom Flughafen entfernt sind. | FA1.3 |
 | ST1.3.2   | System         | Es gibt keine Flüge von Jet-Flugzeugen, die weiter als 2500 Meilen vom Flughafen entfernt sind. | FA1.3 |
 | ST1.6     | Personal    | Unter dem Reiter "Wartungsergebnisse" werden Wartungen angezeigt und durchgeführt. | FA1.6 |
@@ -87,7 +87,7 @@
 | ST6.4.6.2.2 | Kunden       | Unter "Mein Konto" > "Gebuchte Flüge" ist der Check-In von Flügen, die in weniger als 30 Minuten starten, nicht möglich (Button deaktiviert). | FA6.4.6.2 |
 |           |                | *System* |
 | ST7.2     | System         | Jeden Morgen um 4:00 Uhr steht eine volle Tagesstatistik des Vortags (Auslastung, Verfügbarkeit, Rentabilität) zur Verfügung. | FA7 |
-|           |                | *Simulation* |
+|           |                | *Demomodus* |
 | ST8.1     | System         | Nach Start des Demomodus existieren Flug-, Passagier-, und Personaldaten. | FA8.1 |
 |           |                | *Eckdaten Flugzeuge* |
 | ST9.1     | System         | Die Datenbank enthält 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets. | FA9.1 |
