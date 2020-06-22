@@ -16,6 +16,7 @@
 |---------|------------|-----------------------------------|------------------------------------------------------------|
 | 0.1     | 18.02.2020 | Denis Block, Janes Heuberger      | Ersterstellung                                             |
 | 0.2     | 06.03.2020 | Denis Block, Janes Heuberger      | Ergänzungen                                                |
+| 0.3     | 22.06.2020 | Jan Stürzel                       | Anpassung an aktuelle Features und Lastenheft |
 
 ### Systemtests
 
@@ -27,11 +28,11 @@
 | ST1.3.2   | System         | Es gibt keine Flüge von Jet-Flugzeugen, die weiter als 2500 Meilen vom Flughafen entfernt sind. | FA1.3 |
 | ST1.6     | Personal    | Unter dem Reiter "Wartungsergebnisse" werden Wartungen angezeigt und durchgeführt. | FA1.6 |
 |           |                | *Verwaltung der Flüge* |
-| ST2.1     | System         | Nach Systemstart ist der vom Flugleiter eingegebene Flugplan unter dem Reiter "Flugplan" sichtbar. | FA2.1 |
+| ST2.1     | System         | Nach Systemstart ist Flugplan unter dem Reiter "Flugplan" sichtbar. | FA2.1 |
 | ST2.2     | System         | Die Einteilungen der Flugzeugrouten durch den Algorithmus sind fehlerfrei. | FA2.2 |
 | ST2.3     | System         | Es existieren alternative Lösungen für den Flugleiter unter dem Reiter "Flugplan", im Falle eines Notfalls. | FA2.3 |
 | ST2.4     | System         | Ergriffene Maßnahmen vom Flugleiter werden sofort auf den Flugplan angewendet. | FA2.4 |
-| ST2.5     | System         | In der Datenbank existiert der Flugplan und Schichtplan bis zu mindestens einem Jahr in der Zukunft. | FA2.5 |
+| ST2.5     | System         | In der Datenbank existiert der Flugplan bis zu mindestens einem Jahr in der Zukunft. | FA2.5 |
 | ST2.6     | Kunden         | Ausgefallende Flüge werden in der Flugsuche nicht angezeigt. | FA2.6 |
 |           |                | *Verwaltung des Personals* |
 | ST3.1     | System         | In der Datenbank existieren Daten von allen Mitarbeitern. | FA3.1 |
@@ -47,20 +48,19 @@
 |           |                | *Benutzeroberfläche* |
 | ST6.1.1   | Webseite       | Loggt sich ein Kunde ein, wird er auf die Kunden-Seite weitergeleitet. | FA6.1 |
 | ST6.1.2   | Webseite       | Loggt sich Personal ein, wird es auf die Angestellten-Seite weitergeleitet. | FA6.1 |
-| ST6.2     | Webseite       | Die Kunden- bzw. Angestellten-Seite entspricht den jeweiligen Storyboards. | FA6.2 |
+| ST6.2     | Webseite       | Die Kunden- bzw. Angestellten-Seite enstand dem Konzept der jeweiligen Storyboards. | FA6.2 |
 |           |                | *Personal* |
 | ST6.3.1   | Personal    | Unter dem Reiter "Urlaubsplanung" ist eine Urlaubsanfrage möglich. | FA6.3.1, FA6.3.2.1, FA6.3.2.2 |
 |           |                | *Urlaub* |
 | ST6.3.2.1.1 | Personal  | Unter dem Reiter "Urlaubsplanung" stehen die verbleibenden Urlaubstage des Mitarbeiters. | FA6.3.2.1 |
 | ST6.3.2.1.2 | Personal  | Unter dem Reiter "Urlaubsplanung" stehen die bereits eingetragenen Urlaubstage. | FA6.3.2.1 |
-| ST6.3.2.3 | Personal    | Unter dem Reiter "Urlaubsplanung" sieht der Angestellte nicht genehmigte Urlaubsanfragen. | FA6.3.2.3 |
 |           |                | *Arbeitszeiten* |
 | ST6.3.3   | Personal       | Unter dem Reiter "Zeiterfassung" kann der Angestellte zur Erfassung seiner Arbeitszeit Einsatzanfang und -ende eingeben. | FA6.3.3 |
 | ST6.3.6   | Pilot          | Unter dem Reiter "Zeiterfassung" kann der Pilot Start- und Landezeit eingeben. | FA6.3.6 |
 |           |                | *Sonstige Oberflächen* |
 | ST6.3.7   | Pilot          | Die Piloten könne die geschätzte Verzögerung ihres Fluges in (HH:MM) eintragen. Dieser Wert wird im System erfasst und auf den Flugplan angewendet. | FA6.3.7 |
 |           |                | *Kunden* |
-| ST6.4.1.1 | Kunden         | Kunden können sich unter "Login" > "Noch nicht Registriert?" registrieren. | FA6.4.1 |
+| ST6.4.1.1 | Kunden         | Kunden können sich unter "Login" > "Register" registrieren. | FA6.4.1 |
 | ST6.4.1.2 | Kunden         | Auf der Startseite ist eine Flugsuche möglich. | FA6.4.1, FA6.4.4.1 |
 | ST6.4.1.3 | Kunden         | Unter "Mein Konto" > "Gebuchte Flüge" ist der Check-In gebuchter Flüge möglich. | FA6.4.1, FA6.4.3.4 |
 | ST6.4.1.4 | Kunden         | Unter "Mein Konto" > "Gebuchte Flüge" ist der Status des Gepäcks eines Fluges sichtbar. | FA6.4.1, FA6.4.3.5, FA6.4.7 |
@@ -74,11 +74,11 @@
 |           |                | *Flugsuche* |
 | ST6.4.4.2.1 | Kunden       | Es werden je nach Auswahl, nur Hinflüge oder Hin- und Rückflüge angezeigt. | ST6.4.4.2 |
 | ST6.4.4.2.2 | Kunden       | Es werden nur Flüge im gewählten Zeitraum angezeigt. | ST6.4.4.2 |
-| ST6.4.4.3 | Kunden         | Wenn in den Suchergebnissen auf "Buchen" geklickt wird, wird der gewählte Flug für die Buchung markiert. | FA6.4.4.3, FA6.4.5.1 |
+| ST6.4.4.3 | Kunden         | Wenn in den Suchergebnissen auf "Buchen" geklickt wird, wird der gewählte Flug für die Buchung ausgewählt. | FA6.4.4.3, FA6.4.5.1 |
 |           |                | *Buchungen* |
 | ST6.4.5.2.1 | System       | Buchungsversuche von Flügen, die in weniger als 45 Minuten starten, werden abgelehnt. | FA6.4.5.2 |
 | ST6.4.5.2.2 | Kunden       | Flüge, die in weniger als 45 Minuten starten, werden in der Flugsuche nicht angezeigt. | FA6.4.5.2 |
-| ST6.4.5.3 | Kunden         | Bei der Buchung kann der Kunde über Radio-Buttons seine Sitz-Präferenz angeben. | FA6.4.5.3, FA10.2 |
+| ST6.4.5.3 | Kunden         | Bei der Buchung kann der Kunde seine Sitz-Präferenz angeben. | FA6.4.5.3, FA10.2 |
 | ST6.4.5.4 | Kunden         | Die Buchung ist für einen eingeloggten Kunden innerhalb von 3 Schritten möglich. | FA6.4.5.4 |
 | ST6.4.5.5 | Kunden         | Der Kunde erhält nach Buchung eines Fluges automatisch eine Rechnung per E-Mail. | FA6.4.5.5 |
 |           |                | *Check-In* |
@@ -86,12 +86,9 @@
 | ST6.4.6.2.1 | System       | Check-In Versuche von Flügen, die in weniger als 30 Minuten starten, werden abgelehnt. | FA6.4.6.2 |
 | ST6.4.6.2.2 | Kunden       | Unter "Mein Konto" > "Gebuchte Flüge" ist der Check-In von Flügen, die in weniger als 30 Minuten starten, nicht möglich (Button deaktiviert). | FA6.4.6.2 |
 |           |                | *System* |
-| ST7.1     | System         | Jeden Morgen um 4:00 Uhr steht ein aktualisierter Flugplan zur Verfügung. | FA7 |
 | ST7.2     | System         | Jeden Morgen um 4:00 Uhr steht eine volle Tagesstatistik des Vortags (Auslastung, Verfügbarkeit, Rentabilität) zur Verfügung. | FA7 |
 |           |                | *Simulation* |
-| ST8.1     | System         | Nach Start der Simulation existieren Flug-, Passagier-, und Personaldaten. | FA8.1 |
-| ST8.2     | System         | Das simulierte Verhalten jeder Anwendergruppe entspricht exakt dem beschriebenen Verhalten der Storyboards. | FA8.2 |
-| ST8.3     | System         | Im Ausnahmezustand wird der Flugplan angepasst und alternative Lösungen für den Flugleiter angezeigt. | FA8.3 |
+| ST8.1     | System         | Nach Start des Demomodus existieren Flug-, Passagier-, und Personaldaten. | FA8.1 |
 |           |                | *Eckdaten Flugzeuge* |
 | ST9.1     | System         | Die Datenbank enthält 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets. | FA9.1 |
 | ST9.1.1.1 | System         | Eine Dash-8-400er ist ab einer Anzahl von 68 Passagieren ausgebucht (Keine Buchungen mehr möglich). | FA9.1.1 |
@@ -110,6 +107,6 @@
 | ST11.2.4  | Personal       | Jeder Mitarbeiter hat 10% seiner jeweiligen Arbeitszeit Bereitschaftsdienst. | FA11.2.4 |
 | ST11.2.5  | Personal       | Es ist zu jedem Zeitpunkt mindestens ein Techniker verfügbar (falls nicht gerade alle im Einsatz sind). | FA11.2.5 |
 |           |                | *Benutzeranwendung* |
-| ST12.1.1  | Benutzeranwendung | Response-Time beträgt weniger als 1 Sekunde. | FA12.1 |
+| ST12.1.1  | Benutzeranwendung | Response-Time beträgt weniger als 5 Sekunde. | FA12.1 |
 | ST12.1.2  | Benutzeranwendung | Während Hintergrundarbeiten erscheint eine Ladeanimation. | FA12.1 |
 | ST12.2    | Flugleiter     | Der Flugleiter erhält alle 2 Minuten einen aktualisierten Betriebssituationsscreen. | FA12.2 |
