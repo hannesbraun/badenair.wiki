@@ -6,7 +6,7 @@ Traceabillity Map
 | **Projektverantwortlicher**     | Niklas Studer                     |
 | **Verantwortlicher Mastertestplan** | Jonas Kienzle |
 | **Erstellt am**                 | 02.01.2020                        |
-| **Zuletzt geändert**            | 10.03.2020                        |
+| **Zuletzt geändert**            | 22.06.2020                        |
 | **Bearbeitungszustand**         | In Bearbeitung                    |
 | **Dokumentbezeichnung**         | Traceabillity.md                  |
 ### Historie der Dokumentversionen
