@@ -17,7 +17,7 @@ Testprotokoll
 | 0.2     | 29.05.2020 | Julia Merettig | Hinzufügen von Akzeptanztests              |
 | 0.3     | 12.06.2020 | Julia Merettig | Erweiterung der Inhalte              |
 | 0.4     | 19.06.2020 | Julia Merettig | Durchgeführte Tests angemerkt             |
-| 0.5     | 22.06.2020 | Julia Merettig | Anpassungen             |
+| 0.5     | 22.06.2020 | Julia Merettig | Anpassungen an Testdokumente            |
 
 
 ### Einleitung
@@ -95,6 +95,7 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT9.1.1   | Akzeptanztests |  |  |  |
 | AT9.1.2   | Akzeptanztests |  |  |  |
 |  |  |  |  |  |
+| AT10.1    | Akzeptanztests |  |  |  |
 | AT10.2    | Akzeptanztests |  |  |  |
 | AT10.3    | Akzeptanztests |  |  |  |
 |  |  |  |  |  |
@@ -139,7 +140,6 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 |ST6.3.1 | Systemtests|  |  |  |
 |ST6.3.2.1.1 | Systemtests|  |  |  |
 |ST6.3.2.1.2 | Systemtests|  |  |  |
-|ST6.3.2.3 | Systemtests|  |  |  |
 |ST6.3.3 | Systemtests|  |  |  |
 |ST6.3.6 | Systemtests|  |  |  |
 |ST6.3.7 | Systemtests|  |  |  |
@@ -164,12 +164,9 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 |ST6.4.6.2.1 | Systemtests|  |  |  |
 |ST6.4.6.2.2 | Systemtests|  |  |  |
 | | | | |  |
-|ST7.1 | Systemtests|  |  |  |
 |ST7.2 | Systemtests|  |  |  |
 | | | | |  |
 |ST8.1 | Systemtests|  |  |  |
-|ST8.2 | Systemtests|  |  |  |
-|ST8.3 | Systemtests|  |  |  |
 | | | | |  |
 | ST9.1     | Systemtests|  |  |  |
 | ST9.1.1.1 | Systemtests|  |  |  |
