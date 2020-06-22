@@ -15,6 +15,7 @@
 | Version | Datum      | Autor                             | Änderungsgrund/Bemerkungen                                 |
 |---------|------------|-----------------------------------|------------------------------------------------------------|
 | 0.1     | 09.12.2019 | Denis Block, Janes Heuberger      | Ersterstellung                                             |
+| 0.2     | 22.06.2020 | Jan Stürzel                       | Anpassung an Lastenheft
 
 ### Akzeptanztests
 
@@ -24,19 +25,16 @@
 | AT1.2     | Es wird für jedes Flugzeug angezeigt wie viele Flugstunden es auf dem Konto hat. | FA1.2 |
 | AT1.3     | Es gibt kein Dash-Flugzeug, das mehr als 1000 Meilen pro Flug zurücklegt. | FA1.3 |
 | AT1.4     | Es gibt keinen Jet, der mehr als 2500 Meilen pro Flug zurücklegt. | FA1.4 |
-| AT1.5     | Für jedes Flugzeug wird der korrekte aktuelle Standort angezeigt. | FA1.5 |
+| AT1.5     | Für jedes Flugzeug kann der Standort aus dem Flugplan ausgelesen werden. | FA1.5 |
 | AT1.6.1   | Der Zustand aller Flugzeuge kann eingesehen werden. | FA1.6 |
 | AT1.6.2   | Bei Bedarf kann eine Reparatur angeordnet werden. | FA1.6 |
-| AT2.1.1   | Der eingegebene Flugplan wird auf Korrektheit überprüft. | FA2.1 |
-| AT2.1.2   | Der eingegebene Flugplan wird korrekt angezeigt. | FA2.1 |
-| AT2.2     | Für jeden Start- und Zielflughafen wird ein passendes Flugzeug ermittelt. | FA2.2 |
-| AT2.2.1   | Das vom Algorithmus ermittelte Flugzeug ist das optimalste Flugzeug für den Flug | FA2.2.1 |
-| AT2.2.2   | Der Flugplan für die nächsten 12 Monate ist einsehbar. | FA2.2.2 |
+| AT2.1     | Der eingegebene Flugplan wird korrekt angezeigt. | FA2.1 |
+| AT2.2     | Der Flugplan für die nächsten 12 Monate ist generiert. | FA2.2.2 |
 | AT2.3     | Im Falle einer Kriesensituaton wird der Flugplan angepasst. | FA2.3 |
 | AT2.4     | Bei Engpässen werden Maßnahmen des Flugleiters in Echtzeit im Flugplan umgesetzt. | FA2.4 |
 | AT3.1     | Es liegen zu jedem Mitarbeiter alle relevanten informationen im System vor. | FA3.1 |
 | AT3.2.1   | Urlaubsanfragen nach dem 10. des jeweiligen Monats sind nicht möglich. | FA3.2.1 |
-| AT3.2.2.1 | Der Schichtplan wird korrekt generiert (Berücksichtigung von Urlaubstagen und Krankheitsfällen). | FA3.2.2 |
+| AT3.2.2.1 | Der Schichtplan wird korrekt generiert (Berücksichtigung von Urlaubstagen). | FA3.2.2 |
 | AT3.2.2.2 | Mitarbeiter können den Schichtplan jederzeit einsehen. | FA3.2.2, FA6.3.1, FA6.3.4 |
 | AT3.2.3   | Der Einsatzplan für alle Crewmitglieder ist am 10. des Vormonats in dem er gilt verfügbar. | FA3.2.3 |
 | AT4.1     | Der Flugpreis wird entsprechend der Kriterien in FA4.1.x berechnet. | FA4.1 |
@@ -73,13 +71,10 @@
 | AT6.4.5.5 | Nach der Buchung erhält der Kunde eine E-Mail mit der Rechnung/Bestätigung. | FA6.4.5.5 |
 | AT6.4.6.1 | Der Check-In erfolgt in nicht mehr als 3 Schritten. | FA6.4.6.1 |
 | AT6.4.6.2 | Check-Ins nach 30 Minuten vor Abflug sind nicht möglich. | FA6.4.6.2 |
-| AT6.4.6.3 | ? | FA6.4.6.3 |
 | AT6.4.7   | Für jeden Flug werden für den Kunden seine Gepäckstücke und deren aktueller Status angezeigt. | FA6.4.7 |
 | AT7       | Jeden Morgen um 04:00 Uhr ist eine volle Tagesstatistik des Vortags (Auslastung, Verfügbarkeit, Rentabilität) und der volle Plan (Wer? Was? Wohin?) verfügbar. | FA7 |
-| AT8       | Die Simulation simuliert einen realitätsgetreuen Ablauf der Anwendung. | FA8 |
+| AT8       | Die Simulation simuliert einen in einem Zeitraffer ähnlichen Zustand Ablauf der Anwendung. | FA8 |
 | AT8.1     | Von der Simulation generierte Flug-, Passagier-, und Personaldaten sind fehlerfrei. | FA8.1 |
-| AT8.2     | Das Verhalten der jeweiligen Anwendergruppen wird realitätsgetreu simuliert. | FA8.2 |
-| AT8.3     | Die Simulation erzeugt Krisensituationen, um die Reaktion der Anwendung zu testen. | FA8.3 |
 | AT9.1     | Die Fluggesellschaft verfügt über 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets. | FA9.1 |
 | AT9.1.1   | Die 5 Dash-8-400er haben ein Fassungsvermögen von maximal 68 Passagieren. Die 3 Dash-8-200er fassen maximal 38 Passagiere. | FA9.1.1 |
 | AT9.1.2   | Die zwei Boing737-400er Jets fassen ein Maximum von 188 Passagieren. | FA9.1.2 |
