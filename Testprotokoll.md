@@ -17,6 +17,7 @@ Testprotokoll
 | 0.2     | 29.05.2020 | Julia Merettig | Hinzufügen von Akzeptanztests              |
 | 0.3     | 12.06.2020 | Julia Merettig | Erweiterung der Inhalte              |
 | 0.4     | 19.06.2020 | Julia Merettig | Durchgeführte Tests angemerkt             |
+| 0.5     | 22.06.2020 | Julia Merettig | Anpassungen             |
 
 
 ### Einleitung
@@ -36,11 +37,8 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT1.6.1   | Akzeptanztests |  |  |  |
 | AT1.6.2   | Akzeptanztests |  |  |  |
 |  |  |  |  |  |
-| AT2.1.1   | Akzeptanztests |  |  |  |
-| AT2.1.2   | Akzeptanztests |  |  |  |
+| AT2.1     | Akzeptanztests |  |  |  |
 | AT2.2     | Akzeptanztests |  |  |  |
-| AT2.2.1   | Akzeptanztests |  |  |  |
-| AT2.2.2   | Akzeptanztests |  |  |  |
 | AT2.3     | Akzeptanztests |  |  |  |
 | AT2.4     | Akzeptanztests |  |  |  |
 |  |  |  |  |  |
@@ -86,15 +84,12 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT6.4.5.5 | Akzeptanztests |  |  |  |
 | AT6.4.6.1 | Akzeptanztests |  |  |  |
 | AT6.4.6.2 | Akzeptanztests |  |  |  |
-| AT6.4.6.3 | Akzeptanztests |  |  |  |
 | AT6.4.7   | Akzeptanztests |  |  |  |
 |  |  |  |  |  |
 | AT7       | Akzeptanztests |  |  |  |
 |  |  |  |  |  |
 | AT8       | Akzeptanztests |  |  |  |
 | AT8.1     | Akzeptanztests |  |  |  |
-| AT8.2     | Akzeptanztests |  |  |  |
-| AT8.3     | Akzeptanztests |  |  |  |
 |  |  |  |  |  |
 | AT9.1     | Akzeptanztests |  |  |  |
 | AT9.1.1   | Akzeptanztests |  |  |  |
