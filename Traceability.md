@@ -17,6 +17,7 @@ Traceabillity Map
 | 0.2     | 23.01.2020 | Jonas Kienzle | Hinzufügen von Akzptanztests |
 | 1.0     | 10.03.2020 | Jonas Kienzle | Hinzufügen von Systemtests |
 | 1.1     | 16.06.2020 | Julia Merettig | Hinzufügen von Integrationstests |
+| 1.2     | 22.06.2020 | Julia Merettig | Anpassungen |
 
 
 | Anforderungen | Akzeptanztests | Spezifikationen | Systemtests | Integrationstests |
@@ -30,8 +31,8 @@ Traceabillity Map
 | | | | | |
 |FA2.1 | AT2.1| FA2.1 | ST2.1 | - |
 |FA2.2 | AT2.2| FA2.1, FA2.2 | ST2.2 | - |
-|FA2.2.1 | AT2.2.1| FA2.2 | ST2.2 | - |
-|FA2.2.2 | AT2.2.2| FA2.5 | ST2.5 | - |
+|FA2.2.1 | AT2.2| FA2.2 | ST2.2 | - |
+|FA2.2.2 | AT2.2| FA2.5 | ST2.5 | - |
 |FA2.3 | AT2.3| FA2.3, FA2.3.1, FA2.3.2, FA2.3.3, FA2.3.4, FA2.3.5, FA2.4, FA2.4.1, FA2.4.2, FA2.4.3, FA2.4.4, FA2.4.5 | ST2.3 | IT-02 |
 |FA2.4 | AT2.4| FA2.4, FA2.4.1, FA2.4.2, FA2.4.3, FA2.4.4, FA2.4.5 | ST2.4 | IT-02 |
 |FA2.5 | AT2.5| FA2.6 | ST2.6 | IT-02 |
@@ -84,15 +85,15 @@ Traceabillity Map
 |FA6.4.5.5 | AT6.4.5.5| FA6.4.5.5 | ST6.4.5.5 | IT-09 |
 |FA6.4.6.1 | AT6.4.6.1| FA6.4.6.1 | ST6.4.6.1 | - |
 |FA6.4.6.2 | AT6.4.6.2| FA6.4.6.2 | ST6.4.6.2.1, ST6.4.6.2.2 | IT-11 |
-|FA6.4.6.3 | AT6.4.6.3| FA6.4.6.3, FA6.4.6.4 | IT-11 |
+|FA6.4.6.3 | AT6.4.3.4| FA6.4.6.3, FA6.4.6.4 | IT-11 |
 |FA6.4.7 | AT6.4.7| FA6.4.7 | ST6.4.1.4  | IT-13 |
 | | | | | |
 |FA7 | AT7| FA7.1, FA7.2, FA7.3 | ST7.1, ST7.2 | - |
 | | | | | |
 |FA8 | AT8| FA8 | - | - |
 |FA8.1 | AT8.1| FA8.1 | ST8.1 | - |
-|FA8.2 | AT8.2| FA8.2 | ST8.2 | - |
-|FA8.3 | AT8.3| FA8.3 | ST8.3 | - |
+|FA8.2 | AT8.1| FA8.2 | ST8.2 | - |
+|FA8.3 | AT8.1| FA8.3 | ST8.3 | - |
 | | | | | |
 |FA9.1 | AT9.1| FA9 | ST1.1, ST9.1 | - |
 |FA9.1.1 | AT9.1.1| FA9 | ST1.1, ST9.1.1.1, ST9.1.1.2 | - |
