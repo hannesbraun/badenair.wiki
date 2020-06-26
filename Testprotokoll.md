@@ -30,13 +30,13 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 #### Akzeptanztests
 | Testnummer | Dokument | Datum | Tester | Erfolgreich? |
 |---------------|----------------|-----------------|-------------|-------------|
-| AT1.1     | Akzeptanztests |  |  |  |
-| AT1.2     | Akzeptanztests |  |  |  |
+| AT1.1     | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
+| AT1.2     | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT1.3     | Akzeptanztests |  |  |  |
 | AT1.4     | Akzeptanztests |  |  |  |
 | AT1.5     | Akzeptanztests |  |  |  |
-| AT1.6.1   | Akzeptanztests |  |  |  |
-| AT1.6.2   | Akzeptanztests |  |  |  |
+| AT1.6.1   | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
+| AT1.6.2   | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 |  |  |  |  |  |
 | AT2.1     | Akzeptanztests |  |  |  |
 | AT2.2     | Akzeptanztests |  |  |  |
@@ -50,7 +50,7 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT3.2.3   | Akzeptanztests |  |  |  |
 |  |  |  |  |  |
 | AT4.1     | Akzeptanztests |  |  |  |
-| AT4.2     | Akzeptanztests |  |  |  |
+| AT4.2     | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 |  |  |  |  |  |
 | AT5.1     | Akzeptanztests |  |  |  |
 | AT5.2     | Akzeptanztests |  |  |  |
@@ -116,7 +116,7 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 |ST1.1 | Systemtests|  |  |  |
 |ST1.3.1 | Systemtests|  |  |  |
 |ST1.3.2 | Systemtests|  |  |  |
-|ST1.6 | Systemtests|  |  |  |
+|ST1.6 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
 | | | | |  |
 |ST2.1 | Systemtests|  |  |  |
 |ST2.2 | Systemtests|  |  |  |
@@ -125,7 +125,7 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 |ST2.5 | Systemtests|  |  |  |
 |ST2.6 | Systemtests|  |  |  |
 | | | | |  |
-|ST3.1 | Systemtests|  |  |  |
+|ST3.1 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
 |ST3.2.1 | Systemtests|  |  |  |
 |ST3.2.2 | Systemtests|  |  |  |
 |ST3.2.3 | Systemtests|  |  |  |
