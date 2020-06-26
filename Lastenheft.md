@@ -25,6 +25,7 @@ Lastenheft
 | 1.3     | 18.01.2020 | Friedrich Schmidt                 | Nummerierung der Unterpunkte bei FA10 korregiert |
 | 1.4     | 26.05.2020 | Julia Merettig                    | Entscheidungen von Discordgespräch übernommen |
 | 1.5     | 22.06.2020 | Hannes Braun                      | Kleine Änderungen zur Anpassung an den aktuellen Stand |
+| 1.6     | 26.06.2020 | Julia Merettig                    | Kleine Änderung |
 
 ### 1. Einführung
 
@@ -45,8 +46,7 @@ benötigt, das den Überblick rund um das Flugmanagement behält.
 ### 2. Produktübersicht
 
 Es soll ein System entwickelt werden, dass für eine spezifische Fluggesellschaft
-die Verwaltung von Flugzeugen, Flügen und Crews umfasst, sowie die Planung von
-Charterflügen übernimmt. Kundenseitig soll eine vollautomatische Reservierung,
+die Verwaltung von Flugzeugen, Flügen und Crews umfasst. Kundenseitig soll eine vollautomatische Reservierung,
 sowie Fahrpreisgestaltung anhand der Nachfrage und automatische Benachrichtigung
 der Fluggäste bei Änderungen
 
