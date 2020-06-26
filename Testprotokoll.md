@@ -18,6 +18,7 @@ Testprotokoll
 | 0.3     | 12.06.2020 | Julia Merettig | Erweiterung der Inhalte              |
 | 0.4     | 19.06.2020 | Julia Merettig | Durchgeführte Tests angemerkt             |
 | 0.5     | 22.06.2020 | Julia Merettig | Anpassungen an Testdokumente            |
+| 0.6     | 26.06.2020 | Julia Merettig | Durchgeführte Tests angemerkt             |
 
 
 ### Einleitung
@@ -43,7 +44,7 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT2.4     | Akzeptanztests |  |  |  |
 |  |  |  |  |  |
 | AT3.1     | Akzeptanztests |  |  |  |
-| AT3.2.1   | Akzeptanztests |  |  |  |
+| AT3.2.1   | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT3.2.2.1 | Akzeptanztests |  |  |  |
 | AT3.2.2.2 | Akzeptanztests |  |  |  |
 | AT3.2.3   | Akzeptanztests |  |  |  |
@@ -56,11 +57,11 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 |  |  |  |  |  |
 | AT6.1     | Akzeptanztests |  |  |  |
 | AT6.2     | Akzeptanztests |  |  |  |
-| AT6.3.1.1 | Akzeptanztests |  |  |  |
-| AT6.3.1.2 | Akzeptanztests |  |  |  |
-| AT6.3.2.1 | Akzeptanztests |  |  |  |
-| AT6.3.2.2 | Akzeptanztests |  |  |  |
-| AT6.3.2.3 | Akzeptanztests |  |  |  |
+| AT6.3.1.1 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
+| AT6.3.1.2 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
+| AT6.3.2.1 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
+| AT6.3.2.2 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
+| AT6.3.2.3 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT6.3.5   | Akzeptanztests |  |  |  |
 | AT6.3.6   | Akzeptanztests |  |  |  |
 | AT6.3.7   | Akzeptanztests |  |  |  |
@@ -73,7 +74,7 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT6.4.3.1 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
 | AT6.4.3.3 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
 | AT6.4.3.4 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
-| AT6.4.3.5 | Akzeptanztests |  |  |  |
+| AT6.4.3.5 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT6.4.4.1 | Akzeptanztests |  |  |  |
 | AT6.4.4.2 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
 | AT6.4.4.3 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
@@ -82,7 +83,7 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT6.4.5.3 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
 | AT6.4.5.4 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
 | AT6.4.5.5 | Akzeptanztests |  |  |  |
-| AT6.4.6.1 | Akzeptanztests |  |  |  |
+| AT6.4.6.1 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT6.4.6.2 | Akzeptanztests |  |  |  |
 | AT6.4.7   | Akzeptanztests |  |  |  |
 |  |  |  |  |  |
@@ -102,7 +103,7 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT11.1    | Akzeptanztests |  |  |  |
 | AT11.2.1  | Akzeptanztests |  |  |  |
 | AT11.2.2  | Akzeptanztests |  |  |  |
-| AT11.2.3  | Akzeptanztests |  |  |  |
+| AT11.2.3  | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT11.2.4  | Akzeptanztests |  |  |  |
 | AT11.2.5  | Akzeptanztests |  |  |  |
 |  |  |  |  |
@@ -137,30 +138,30 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 |ST6.1.1 | Systemtests|  |  |  |
 |ST6.1.2 | Systemtests|  |  |  |
 |ST6.2 | Systemtests|  |  |  |
-|ST6.3.1 | Systemtests|  |  |  |
-|ST6.3.2.1.1 | Systemtests|  |  |  |
-|ST6.3.2.1.2 | Systemtests|  |  |  |
+|ST6.3.1 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
+|ST6.3.2.1.1 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
+|ST6.3.2.1.2 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
 |ST6.3.3 | Systemtests|  |  |  |
-|ST6.3.6 | Systemtests|  |  |  |
+|ST6.3.6 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
 |ST6.3.7 | Systemtests|  |  |  |
-|ST6.4.1.1 | Systemtests|  |  |  |
+|ST6.4.1.1 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
 |ST6.4.1.2 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
 |ST6.4.1.3 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
-|ST6.4.1.4 | Systemtests|  |  |  |
+|ST6.4.1.4 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
 |ST6.4.2.1 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
 |ST6.4.2.2 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
 |ST6.4.3.1.1 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
 |ST6.4.3.1.2 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
 |ST6.4.3.3 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
 |ST6.4.4.2.1 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
-|ST6.4.4.2.2 | Systemtests|  |  |  |
+|ST6.4.4.2.2 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
 |ST6.4.4.3 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
 |ST6.4.5.2.1 | Systemtests|  |  |  |
 |ST6.4.5.2.2 | Systemtests|  |  |  |
-|ST6.4.5.3 | Systemtests|  |  |  |
-|ST6.4.5.4 | Systemtests|  |  |  |
+|ST6.4.5.3 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
+|ST6.4.5.4 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
 |ST6.4.5.5 | Systemtests|  |  |  |
-|ST6.4.6.1 | Systemtests|  |  |  |
+|ST6.4.6.1 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
 |ST6.4.6.2.1 | Systemtests|  |  |  |
 |ST6.4.6.2.2 | Systemtests|  |  |  |
 | | | | |  |
@@ -195,14 +196,14 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 |---------------|----------------|-----------------|-------------|-------------|
 |IT-01 | Integrationstests|  |  |  |
 |IT-02 | Integrationstests|  |  |  |
-|IT-03 | Integrationstests|  |  |  |
-|IT-04 | Integrationstests|  |  |  |
+|IT-03 | Integrationstests| 26.06.2020 | Julia Merettig | Ja |
+|IT-04 | Integrationstests| 26.06.2020 | Julia Merettig | Ja |
 |IT-05 | Integrationstests|  |  |  |
 |IT-06 | Integrationstests|  |  |  |
-|IT-07 | Integrationstests|  |  |  |
+|IT-07 | Integrationstests| 26.06.2020 | Julia Merettig | Ja |
 |IT-08 | Integrationstests| 19.06.2020 | Julia Merettig | Ja |
 |IT-09 | Integrationstests| 19.06.2020 | Julia Merettig | Ja |
 |IT-10 | Integrationstests|  |  |  |
 |IT-11 | Integrationstests|  |  |  |
 |IT-12 | Integrationstests|  |  |  |
-|IT-13 | Integrationstests|  |  |  |
+|IT-13 | Integrationstests| 26.06.2020 | Julia Merettig | Ja |
