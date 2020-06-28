@@ -86,14 +86,14 @@
 | ST6.4.6.2.1 | System       | Check-In Versuche von Flügen, die in weniger als 30 Minuten starten, werden abgelehnt. | FA6.4.6.2 |
 | ST6.4.6.2.2 | Kunden       | Unter "Mein Konto" > "Gebuchte Flüge" ist der Check-In von Flügen, die in weniger als 30 Minuten starten, nicht möglich (Button deaktiviert). | FA6.4.6.2 |
 |           |                | *System* |
-| ST7.2     | System         | Jeden Morgen um 4:00 Uhr steht eine volle Tagesstatistik des Vortags (Auslastung, Verfügbarkeit, Rentabilität) zur Verfügung. | FA7 |
+| ST7.2     | System         | Jeden Morgen um 0:00 Uhr steht eine volle Tagesstatistik des Vortags (Auslastung, Verfügbarkeit, Rentabilität) zur Verfügung. | FA7 |
 |           |                | *Demomodus* |
 | ST8.1     | System         | Nach Start des Demomodus existieren Flug-, Passagier-, und Personaldaten. | FA8.1 |
 |           |                | *Eckdaten Flugzeuge* |
 | ST9.1     | System         | Die Datenbank enthält 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets. | FA9.1 |
-| ST9.1.1.1 | System         | Eine Dash-8-400er ist ab einer Anzahl von 68 Passagieren ausgebucht (Keine Buchungen mehr möglich). | FA9.1.1 |
-| ST9.1.1.2 | System         | Eine Dash-8-200er ist ab einer Anzahl von 38 Passagieren ausgebucht (Keine Buchungen mehr möglich). | FA9.1.1 |
-| ST9.1.2   | System         | Ein B737-400er Jet ist ab einer Anzahl von 188 Passagieren ausgebucht (Keine Buchungen mehr möglich). | FA9.1.2 |
+| ST9.1.1.1 | System         | Eine Dash-8-400er ist ab einer Anzahl von 76 Passagieren ausgebucht (Keine Buchungen mehr möglich). | FA9.1.1 |
+| ST9.1.1.2 | System         | Eine Dash-8-200er ist ab einer Anzahl von 36 Passagieren ausgebucht (Keine Buchungen mehr möglich). | FA9.1.1 |
+| ST9.1.2   | System         | Ein B737-400er Jet ist ab einer Anzahl von 186 Passagieren ausgebucht (Keine Buchungen mehr möglich). | FA9.1.2 |
 | ST10.1    | System         | Es existiert nur die Economy-Klasse für alle Flüge. | FA10.1 |
 | ST10.2.1  | System         | Bei der Buchung eines Fluges des Flugzeugtyps B737 stehen die Optionen Fenster, Mitte oder Gang als Sitzpräferenz zur Verfügung. | FA10.2 |
 | ST10.2.2  | System         | Bei der Buchung eines Fluges des Flugzeugtyps Dash-8 stehen die Optionen Fenster oder Gang als Sitzpräferenz zur Verfügung. | FA10.2 |
