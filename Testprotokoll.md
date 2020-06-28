@@ -96,18 +96,17 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 |  |  |  |  |  |
 | AT9.1     | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 | AT9.1.1   | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
-| AT9.1.2   | Akzeptanztests |  |  |  |
+| AT9.1.2   | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 |  |  |  |  |  |
 | AT10.1    | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
-| AT10.2    | Akzeptanztests |  |  |  |
-| AT10.3    | Akzeptanztests |  |  |  |
+| AT10.2    | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 |  |  |  |  |  |
 | AT11.1    | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
-| AT11.2.1  | Akzeptanztests |  |  |  |
-| AT11.2.2  | Akzeptanztests |  |  |  |
+| AT11.2.1  | Akzeptanztests | 28.06.2020 | Jan Stürzel | Nein |
+| AT11.2.2  | Akzeptanztests | 28.06.2020 | Jan Stürzel | Nein |
 | AT11.2.3  | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
-| AT11.2.4  | Akzeptanztests |  |  |  |
-| AT11.2.5  | Akzeptanztests |  |  |  |
+| AT11.2.4  | Akzeptanztests | 28.06.2020 | Jan Stürzel | Nein |
+| AT11.2.5  | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 |  |  |  |  |
 | AT12.1    | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 | AT12.2    | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
@@ -135,7 +134,7 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 |ST4.1 | Systemtests| 28.06.2020 | Jan Stürzel | Ja |
 |ST4.2 | Systemtests| 28.06.2020 | Jan Stürzel | Ja |
 | | | | |  |
-|ST5.1 | Systemtests|  |  |  |
+|ST5.1 | Systemtests| 28.06.2020 | Jan Stürzel | Ja |
 | | | | |  |
 |ST6.1.1 | Systemtests| 28.06.2020 | Jan Stürzel | Ja |
 |ST6.1.2 | Systemtests| 28.06.2020 | Jan Stürzel | Ja |
@@ -143,9 +142,9 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 |ST6.3.1 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
 |ST6.3.2.1.1 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
 |ST6.3.2.1.2 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
-|ST6.3.3 | Systemtests|  |  |  |
+|ST6.3.3 | Systemtests| 28.06.2020 | Jan Stürzel | Ja |
 |ST6.3.6 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
-|ST6.3.7 | Systemtests|  |  |  |
+|ST6.3.7 | Systemtests| 28.06.2020 | Jan Stürzel | Ja |
 |ST6.4.1.1 | Systemtests| 26.06.2020 | Julia Merettig | Ja |
 |ST6.4.1.2 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
 |ST6.4.1.3 | Systemtests| 19.06.2020 | Julia Merettig | Ja |
@@ -177,16 +176,14 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | ST9.1.2   | Systemtests| 28.06.2020 | Jan Stürzel | Ja |
 |  |  |  |  |
 | ST10.1    | Systemtests| 28.06.2020 | Jan Stürzel | Ja |
-| ST10.2.1  | Systemtests|  |  |  |
-| ST10.2.2  | Systemtests|  |  |  |
 |  |  |  |  |
 | ST11.1    | Systemtests | 28.06.2020 | Jan Stürzel | Ja |
-| ST11.2.1.1 | Systemtests| | |  |
-| ST11.2.1.2 | Systemtests| | | |
-| ST11.2.2  | Systemtests|  |  |  |
+| ST11.2.1.1 | Systemtests| 28.06.2020 | Jan Stürzel | Nein |
+| ST11.2.1.2 | Systemtests| 28.06.2020 | Jan Stürzel | Nein |
+| ST11.2.2  | Systemtests| 28.06.2020 | Jan Stürzel | Nein |
 | ST11.2.3  | Systemtests| 28.06.2020 | Jan Stürzel | Ja |
-| ST11.2.4  | Systemtests|  |  |  |
-| ST11.2.5  | Systemtests|  |  |  |
+| ST11.2.4  | Systemtests| 28.06.2020 | Jan Stürzel | Nein |
+| ST11.2.5  | Systemtests| 28.06.2020 | Jan Stürzel | Ja |
 |           |                |  |  |
 | ST12.1.1  | Systemtests| 28.06.2020 | Jan Stürzel | Ja |
 | ST12.1.2  | Systemtests| 28.06.2020 | Jan Stürzel | Ja |
@@ -197,7 +194,7 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | Testnummer | Dokument | Datum | Tester | Erfolgreich? |
 |---------------|----------------|-----------------|-------------|-------------|
 |IT-01 | Integrationstests| 28.06.2020 | Jan Stürzel | Ja |
-|IT-02 | Integrationstests|  |  |  |
+|IT-02 | Integrationstests| 28.06.2020 | Jan Stürzel | Ja |
 |IT-03 | Integrationstests| 26.06.2020 | Julia Merettig | Ja |
 |IT-04 | Integrationstests| 26.06.2020 | Julia Merettig | Ja |
 |IT-05 | Integrationstests| 28.06.2020 | Jan Stürzel | Ja |
