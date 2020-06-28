@@ -96,8 +96,6 @@
 | ST9.1.1.2 | System         | Eine Dash-8-200er ist ab einer Anzahl von 36 Passagieren ausgebucht (Keine Buchungen mehr möglich). | FA9.1.1 |
 | ST9.1.2   | System         | Ein B737-400er Jet ist ab einer Anzahl von 186 Passagieren ausgebucht (Keine Buchungen mehr möglich). | FA9.1.2 |
 | ST10.1    | System         | Es existiert nur die Economy-Klasse für alle Flüge. | FA10.1 |
-| ST10.2.1  | System         | Bei der Buchung eines Fluges des Flugzeugtyps B737 stehen die Optionen Fenster, Mitte oder Gang als Sitzpräferenz zur Verfügung. | FA10.2 |
-| ST10.2.2  | System         | Bei der Buchung eines Fluges des Flugzeugtyps Dash-8 stehen die Optionen Fenster oder Gang als Sitzpräferenz zur Verfügung. | FA10.2 |
 |           |                | *Eckdaten Personal* |
 | ST11.1    | System         | Die Datenbank enthält folgendes Personal: 40 Dash-Piloten, 10-Jet-Piloten, 200 Kabinenpersonal, 30 Techniker, 20 Bodenpersonal. | FA11.1 |
 |           |                | *Arbeitszeiten* |
