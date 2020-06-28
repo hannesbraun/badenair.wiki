@@ -6,7 +6,7 @@ Testprotokoll
 | **Projektverantwortlicher**     | Niklas Studer                     |
 | **Verantwortlicher Mastertestplan** | Julia Merettig |
 | **Erstellt am**                 | 25.05.2020                        |
-| **Zuletzt geändert**            | 22.06.2020                         |
+| **Zuletzt geändert**            | 28.06.2020                         |
 | **Bearbeitungszustand**         | In Bearbeitung                    |
 | **Dokumentbezeichnung**         | Testprotokoll.md                     |
 ### Historie der Dokumentversionen
@@ -19,6 +19,7 @@ Testprotokoll
 | 0.4     | 19.06.2020 | Julia Merettig | Durchgeführte Tests angemerkt             |
 | 0.5     | 22.06.2020 | Julia Merettig | Anpassungen an Testdokumente            |
 | 0.6     | 26.06.2020 | Julia Merettig | Durchgeführte Tests angemerkt             |
+| 0.7     | 28.06.2020 | Julia Merettig | Durchgeführte Tests angemerkt             |
 
 
 ### Einleitung
@@ -32,8 +33,8 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 |---------------|----------------|-----------------|-------------|-------------|
 | AT1.1     | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT1.2     | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
-| AT1.3     | Akzeptanztests |  |  |  |
-| AT1.4     | Akzeptanztests |  |  |  |
+| AT1.3     | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
+| AT1.4     | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
 | AT1.5     | Akzeptanztests |  |  |  |
 | AT1.6.1   | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT1.6.2   | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
@@ -47,7 +48,7 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT3.2.1   | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT3.2.2.1 | Akzeptanztests |  |  |  |
 | AT3.2.2.2 | Akzeptanztests |  |  |  |
-| AT3.2.3   | Akzeptanztests |  |  |  |
+| AT3.2.3   | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
 |  |  |  |  |  |
 | AT4.1     | Akzeptanztests |  |  |  |
 | AT4.2     | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
@@ -62,7 +63,7 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT6.3.2.1 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT6.3.2.2 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT6.3.2.3 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
-| AT6.3.5   | Akzeptanztests |  |  |  |
+| AT6.3.5   | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
 | AT6.3.6   | Akzeptanztests |  |  |  |
 | AT6.3.7   | Akzeptanztests |  |  |  |
 | AT6.3.8.1 | Akzeptanztests |  |  |  |
