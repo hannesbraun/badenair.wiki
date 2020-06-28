@@ -35,14 +35,14 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT1.2     | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT1.3     | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
 | AT1.4     | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
-| AT1.5     | Akzeptanztests |  |  |  |
+| AT1.5     | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 | AT1.6.1   | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT1.6.2   | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 |  |  |  |  |  |
-| AT2.1     | Akzeptanztests |  |  |  |
-| AT2.2     | Akzeptanztests |  |  |  |
-| AT2.3     | Akzeptanztests |  |  |  |
-| AT2.4     | Akzeptanztests |  |  |  |
+| AT2.1     | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
+| AT2.2     | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
+| AT2.3     | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
+| AT2.4     | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 |  |  |  |  |  |
 | AT3.1     | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
 | AT3.2.1   | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
@@ -53,8 +53,8 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT4.1     | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
 | AT4.2     | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 |  |  |  |  |  |
-| AT5.1     | Akzeptanztests |  |  |  |
-| AT5.2     | Akzeptanztests |  |  |  |
+| AT5.1     | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
+| AT5.2     | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 |  |  |  |  |  |
 | AT6.1     | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
 | AT6.2     | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
@@ -64,11 +64,11 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT6.3.2.2 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT6.3.2.3 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT6.3.5   | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
-| AT6.3.6   | Akzeptanztests |  |  |  |
-| AT6.3.7   | Akzeptanztests |  |  |  |
-| AT6.3.8.1 | Akzeptanztests |  |  |  |
-| AT6.3.8.2 | Akzeptanztests |  |  |  |
-| AT6.4.1   | Akzeptanztests |  |  |  |
+| AT6.3.6   | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
+| AT6.3.7   | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
+| AT6.3.8.1 | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
+| AT6.3.8.2 | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
+| AT6.4.1   | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 | AT6.4.2.1 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
 | AT6.4.2.2 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
 | AT6.4.2.3 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
@@ -76,40 +76,40 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT6.4.3.3 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
 | AT6.4.3.4 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
 | AT6.4.3.5 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
-| AT6.4.4.1 | Akzeptanztests |  |  |  |
+| AT6.4.4.1 | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 | AT6.4.4.2 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
 | AT6.4.4.3 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
 | AT6.4.5.1 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
-| AT6.4.5.2 | Akzeptanztests |  |  |  |
+| AT6.4.5.2 | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 | AT6.4.5.3 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
 | AT6.4.5.4 | Akzeptanztests | 19.06.2020 | Julia Merettig | Ja |
-| AT6.4.5.5 | Akzeptanztests |  |  |  |
+| AT6.4.5.5 | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 | AT6.4.6.1 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
-| AT6.4.6.2 | Akzeptanztests |  |  |  |
-| AT6.4.7   | Akzeptanztests |  |  |  |
+| AT6.4.6.2 | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
+| AT6.4.7   | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 |  |  |  |  |  |
-| AT7       | Akzeptanztests |  |  |  |
+| AT7       | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 |  |  |  |  |  |
-| AT8       | Akzeptanztests |  |  |  |
-| AT8.1     | Akzeptanztests |  |  |  |
+| AT8       | Akzeptanztests | 28.06.2020 | Jan Stürzel | Nein |
+| AT8.1     | Akzeptanztests | 28.06.2020 | Jan Stürzel | Nein |
 |  |  |  |  |  |
-| AT9.1     | Akzeptanztests |  |  |  |
-| AT9.1.1   | Akzeptanztests |  |  |  |
+| AT9.1     | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
+| AT9.1.1   | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 | AT9.1.2   | Akzeptanztests |  |  |  |
 |  |  |  |  |  |
-| AT10.1    | Akzeptanztests |  |  |  |
+| AT10.1    | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 | AT10.2    | Akzeptanztests |  |  |  |
 | AT10.3    | Akzeptanztests |  |  |  |
 |  |  |  |  |  |
-| AT11.1    | Akzeptanztests |  |  |  |
+| AT11.1    | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 | AT11.2.1  | Akzeptanztests |  |  |  |
 | AT11.2.2  | Akzeptanztests |  |  |  |
 | AT11.2.3  | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT11.2.4  | Akzeptanztests |  |  |  |
 | AT11.2.5  | Akzeptanztests |  |  |  |
 |  |  |  |  |
-| AT12.1    | Akzeptanztests |  |  |
-| AT12.2    | Akzeptanztests |  |  |
+| AT12.1    | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
+| AT12.2    | Akzeptanztests | 28.06.2020 | Jan Stürzel | Ja |
 
 #### Systemtests
 | Testnummer | Dokument | Datum | Tester | Erfolgreich? |
@@ -195,16 +195,16 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 
 | Testnummer | Dokument | Datum | Tester | Erfolgreich? |
 |---------------|----------------|-----------------|-------------|-------------|
-|IT-01 | Integrationstests|  |  |  |
+|IT-01 | Integrationstests| 28.06.2020 | Jan Stürzel | Ja |
 |IT-02 | Integrationstests|  |  |  |
 |IT-03 | Integrationstests| 26.06.2020 | Julia Merettig | Ja |
 |IT-04 | Integrationstests| 26.06.2020 | Julia Merettig | Ja |
-|IT-05 | Integrationstests|  |  |  |
-|IT-06 | Integrationstests|  |  |  |
+|IT-05 | Integrationstests| 28.06.2020 | Jan Stürzel | Ja |
+|IT-06 | Integrationstests| 28.06.2020 | Jan Stürzel | Ja |
 |IT-07 | Integrationstests| 26.06.2020 | Julia Merettig | Ja |
 |IT-08 | Integrationstests| 19.06.2020 | Julia Merettig | Ja |
 |IT-09 | Integrationstests| 19.06.2020 | Julia Merettig | Ja |
 |IT-10 | Integrationstests| 28.06.2020 | Julia Merettig | Ja |
-|IT-11 | Integrationstests|  |  |  |
-|IT-12 | Integrationstests|  |  |  |
+|IT-11 | Integrationstests| 28.06.2020 | Jan Stürzel | Ja |
+|IT-12 | Integrationstests| 28.06.2020 | Jan Stürzel | Ja |
 |IT-13 | Integrationstests| 26.06.2020 | Julia Merettig | Ja |
