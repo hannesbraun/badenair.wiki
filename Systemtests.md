@@ -57,7 +57,7 @@
 | ST6.3.2.1.2 | Personal  | Unter dem Reiter "Urlaubsplanung" stehen die bereits eingetragenen Urlaubstage. | FA6.3.2.1 |
 |           |                | *Arbeitszeiten* |
 | ST6.3.3   | Personal       | Unter dem Reiter "Zeiterfassung" kann der Angestellte zur Erfassung seiner Arbeitszeit Einsatzanfang und -ende eingeben. | FA6.3.3 |
-| ST6.3.6   | Pilot          | Unter dem Reiter "Zeiterfassung" kann der Pilot Start- und Landezeit eingeben. | FA6.3.6 |
+| ST6.3.6   | Pilot          | Unter dem Reiter "Start und Landung" kann der Pilot Start- und Landezeit eingeben. | FA6.3.6 |
 |           |                | *Sonstige Oberflächen* |
 | ST6.3.7   | Pilot          | Die Piloten könne die geschätzte Verzögerung ihres Fluges in Minuten eintragen. Dieser Wert wird im System erfasst und auf den Flugplan angewendet. | FA6.3.7 |
 |           |                | *Kunden* |
