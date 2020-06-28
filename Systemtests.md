@@ -16,7 +16,8 @@
 |---------|------------|-----------------------------------|------------------------------------------------------------|
 | 0.1     | 18.02.2020 | Denis Block, Janes Heuberger      | Ersterstellung                                             |
 | 0.2     | 06.03.2020 | Denis Block, Janes Heuberger      | Ergänzungen                                                |
-| 0.3     | 22.06.2020 | Jan Stürzel, Julia Merettig                       | Anpassung an aktuelle Features und Lastenheft |
+| 0.3     | 22.06.2020 | Jan Stürzel, Julia Merettig       | Anpassung an aktuelle Features und Lastenheft              |
+| 0.4     | 28.06.2020 | Jan Stürzel                       | Kleine Änderungen                                          |
 
 ### Systemtests
 
