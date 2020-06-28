@@ -320,12 +320,13 @@ sind für das Projekt
 | Zeiterfassung geht bei einer Stunde los | DB | 28.06.20 | ja |
 | Flug falsch zugewiesen | DB | 28.06.20 | ja |
 | Kasdadierung bei Delay setzen | FS | 28.06.20 | ja |
-| E-Mails versenden | FS | 28.06.20 | ja |
-| E-Mails versenden | FS | 28.06.20 | ja |
-| E-Mails versenden | FS | 28.06.20 | ja |
-| E-Mails versenden | FS | 28.06.20 | ja |
-| E-Mails versenden | FS | 28.06.20 | ja |
-| E-Mails versenden | FS | 28.06.20 | ja |
+| Buchungen 45 Minuten vor Abflug blockieren | HB | 28.06.20 | ja |
+| Wartung anfragen (Start/Landung) | 28.06.20 | ja |
+| Umstellung von Zurückgelegter Strecke zu Flugstunden | HB | 28.06.20 | ja |
+| Automatische Wartungsanfrage für Flugzeuge implementiert | HB | 28.06.20 | ja |
+| Logout-Bug im Kunden-Frontend | HB, JS | 28.06.20 | ja |
+| Boardingpass: falscher Sitzplatz wurde angezeigt | HB | 28.06.20 | ja |
+
 ## Abgeschlossene Aufgaben diese Woche:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
@@ -441,3 +442,4 @@ sind für das Projekt
 | BA-19.7 | Flugplan | JK | 24.05.20: 50%<br> 07.06.20: 70%<br> 14.06.20: 80%<br> 28.06.20: 100%  | Komplexer als erwartet |
 | BA-20 | Testprotokoll | JM | 21.06.20: 30%<br> 28.06.20: 100% | - |
 | BA-21 | Präsentation für Mittwoch | JM | 28.06.20: 100% | - |
+| BA-22 | Deployment auf Production Server | HB, JS, NS | 28.06.20: 100% | - |
