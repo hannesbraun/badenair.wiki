@@ -7,7 +7,7 @@
 **Teammitglieder:** Hannes Braun (HB), Jonas Kienzle (JK), Jan Stürzel (JS), Friedrich Schmidt (FS), 
 <br>Julia Merettig (JM), Janes Heuberger (JH), Denis Block (DB)
 
-**Datum:** 21.06.2020
+**Datum:** 28.06.2020
 
 **Status:** 
 * **Rot:** Kritisch
@@ -267,13 +267,31 @@ sind für das Projekt
 **Thema:** Vorstellung der neuen Features
 <br>
 
+**Datum:** 22.06.2020 11.00-13:00 Uhr
+
+**Anwesenheit:** NS, JS, HB, FS, JK, JH, DB, JM
+
+**Thema:** Bugfixing und Durchgehen der Dokumente
+<br>
+
+**Datum:** 22.06.2020 18.00-19:00 Uhr
+
+**Anwesenheit:** NS, JS, HB, FS, JK, JH, DB, JM + EN
+
+**Thema:** Vorstellen des Schichtplans
+<br>
+
+**Datum:** 28.06.2020 10.00-13:00 Uhr
+
+**Anwesenheit:** NS, JS, HB, FS, JK, JH, DB, JM
+
+**Thema:** Letzten Fixes und Deployment auf den Server
+<br>
+
 ## Laufende Aufgaben:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
 |------|-------|----------|------------|---------|
-| BA-19 | Implementierung | Alle | 10.05.20: 30%<br> 17.05.20: 50%<br> 24.05.20: 70% | - |
-| BA-19.7 | Flugplan | JK | 24.05.20: 50%<br> 07.06.20: 70%<br> 14.06.20: 80%  | Komplexer als erwartet |
-| BA-20 | Testprotokoll | JM | 21.06.20: 30% | - |
 
 ## Bugs:
 
@@ -287,9 +305,9 @@ sind für das Projekt
 | Datenbank Zeitzone falsch | HB | 07.06.20 | ja |
 | Falsches Datum im Frontend | HB | 07.06.20 | ja |
 | Buchungsproblem wenn eine Fehlschlägt | HB | 07.06.20 | ja |
-| Flüge werden nicht sortiert angezeigt | FS | - | nein |
+| Flüge werden nicht sortiert angezeigt | FS | 28.06.20 | ja |
 | Suche löschen nach Buchung | NS | 14.06.20 | ja |
-| Falsche Sitzplätze werden angezeigt | - | - | nein |
+| Falsche Sitzplätze werden angezeigt | NS | 28.06.20 | ja |
 
 ## Abgeschlossene Aufgaben diese Woche:
 
@@ -402,3 +420,7 @@ sind für das Projekt
 | BA-19.10 | Start/Landung | FS | 24.05.20: 70%<br> 07.06.20: 80%<br> 14.06.20: 100% | - |
 | BA-19.12 | Nächste Flüge für Personal | HB | 14.06.20: 100% | - |
 | BA-19.4 | Tagesstatistik | JH | 31.05.20: 40%<br> 21.06.20: 100% | - |
+| BA-19 | Implementierung | Alle | 10.05.20: 30%<br> 17.05.20: 50%<br> 24.05.20: 70%<br> 28.06.20: 100% | - |
+| BA-19.7 | Flugplan | JK | 24.05.20: 50%<br> 07.06.20: 70%<br> 14.06.20: 80%<br> 28.06.20: 100%  | Komplexer als erwartet |
+| BA-20 | Testprotokoll | JM | 21.06.20: 30%<br> 28.06.20: 100% | - |
+| BA-21 | Präsentation für Mittwoch | JM | 28.06.20: 100% | - |
