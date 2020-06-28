@@ -20,6 +20,7 @@ Testprotokoll
 | 0.5     | 22.06.2020 | Julia Merettig | Anpassungen an Testdokumente            |
 | 0.6     | 26.06.2020 | Julia Merettig | Durchgeführte Tests angemerkt             |
 | 0.7     | 28.06.2020 | Julia Merettig | Durchgeführte Tests angemerkt             |
+| 0.8     | 28.06.2020 | Jan Stürzel    | Durchgeführte Tests angemerkt             |
 
 
 ### Einleitung
@@ -183,7 +184,7 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | ST11.2.1.1 | Systemtests| | |  |
 | ST11.2.1.2 | Systemtests| | | |
 | ST11.2.2  | Systemtests|  |  |  |
-| ST11.2.3  | Systemtests|  |  |  |
+| ST11.2.3  | Systemtests| 28.06.2020 | Jan Stürzel | Ja |
 | ST11.2.4  | Systemtests|  |  |  |
 | ST11.2.5  | Systemtests|  |  |  |
 |           |                |  |  |
