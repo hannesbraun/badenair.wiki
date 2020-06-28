@@ -44,20 +44,20 @@ Dieses Kapitel führt alle durchzuführenden Tests auf, sortiert nach den Dokume
 | AT2.3     | Akzeptanztests |  |  |  |
 | AT2.4     | Akzeptanztests |  |  |  |
 |  |  |  |  |  |
-| AT3.1     | Akzeptanztests |  |  |  |
+| AT3.1     | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
 | AT3.2.1   | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
-| AT3.2.2.1 | Akzeptanztests |  |  |  |
-| AT3.2.2.2 | Akzeptanztests |  |  |  |
+| AT3.2.2.1 | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
+| AT3.2.2.2 | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
 | AT3.2.3   | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
 |  |  |  |  |  |
-| AT4.1     | Akzeptanztests |  |  |  |
+| AT4.1     | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
 | AT4.2     | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 |  |  |  |  |  |
 | AT5.1     | Akzeptanztests |  |  |  |
 | AT5.2     | Akzeptanztests |  |  |  |
 |  |  |  |  |  |
-| AT6.1     | Akzeptanztests |  |  |  |
-| AT6.2     | Akzeptanztests |  |  |  |
+| AT6.1     | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
+| AT6.2     | Akzeptanztests | 28.06.2020 | Julia Merettig | Ja |
 | AT6.3.1.1 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT6.3.1.2 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
 | AT6.3.2.1 | Akzeptanztests | 26.06.2020 | Julia Merettig | Ja |
