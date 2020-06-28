@@ -22,6 +22,7 @@
 | 0.6 | 01.02.2020 | Hannes Braun | Erster Entwurf des Datenmodells hinzugefügt |
 | 0.6.1 | 22.02.2020 | Hannes Braun | Datenmodell an verschiedenen Stellen ergänzt |
 | 0.7 | 22.06.2020 | Jan Stürzel | Anpassung an aktuelle Features |
+| 0.7.1 | 28.06.2020 | Jan Stürzel | Kleine Änderungen |
 
 
 #	Zielbestimmung
@@ -126,8 +127,8 @@ Das Personal soll die Anwendung nutzen können für den internen Datenaustausch.
 ## Betriebsbedingungen
 ### Eckdaten Flugzeuge
 - Die Fluggesellschaft verfügt über 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets
-- Die 5 Dash-8-400er haben ein Fassungsvermögen von maximal 68 Passagieren. Die 3 Dash-8-200er fassen maximal 38 Passagiere
-- Die zwei Boing737-400er Jets fassen ein Maximum von 188 Passagieren
+- Die 5 Dash-8-400er haben ein Fassungsvermögen von maximal 76 Passagieren. Die 3 Dash-8-200er fassen maximal 36 Passagiere
+- Die zwei Boing737-400er Jets fassen ein Maximum von 186 Passagieren
 - Alle drei Arten von Flugzeugen verfügen nur über eine Klasse (Economy)
 - Die Sitzplätze im Inneren der Boing737 sind in zwei Dreierreihen an den Seiten gegliedert. Die Dashs hingegen bestehen nur aus Zweierreihen an den Seiten.
 ### Eckdaten Personal
