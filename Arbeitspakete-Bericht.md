@@ -321,7 +321,7 @@ sind für das Projekt
 | Flug falsch zugewiesen | DB | 28.06.20 | ja |
 | Kasdadierung bei Delay setzen | FS | 28.06.20 | ja |
 | Buchungen 45 Minuten vor Abflug blockieren | HB | 28.06.20 | ja |
-| Wartung anfragen (Start/Landung) | 28.06.20 | ja |
+| Wartung anfragen (Start/Landung) | HB | 28.06.20 | ja |
 | Umstellung von Zurückgelegter Strecke zu Flugstunden | HB | 28.06.20 | ja |
 | Automatische Wartungsanfrage für Flugzeuge implementiert | HB | 28.06.20 | ja |
 | Logout-Bug im Kunden-Frontend | HB, JS | 28.06.20 | ja |
