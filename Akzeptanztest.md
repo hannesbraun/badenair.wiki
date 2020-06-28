@@ -15,7 +15,8 @@
 | Version | Datum      | Autor                             | Änderungsgrund/Bemerkungen                                 |
 |---------|------------|-----------------------------------|------------------------------------------------------------|
 | 0.1     | 09.12.2019 | Denis Block, Janes Heuberger      | Ersterstellung                                             |
-| 0.2     | 22.06.2020 | Jan Stürzel, Julia Merettig       | Anpassung an Lastenheft
+| 0.2     | 22.06.2020 | Jan Stürzel, Julia Merettig       | Anpassung an Lastenheft|
+| 0.3     | 28.06.2020 | Jan Stürzel, Julia Merettig       | Kleine Änderungen|
 
 ### Akzeptanztests
 
@@ -76,7 +77,7 @@
 | AT8       | Der Demo-Modus simuliert einen in einem Zeitraffer ähnlichen Zustand Ablauf der Anwendung. | FA8 |
 | AT8.1     | Die von dem Demo-Modus generierten Daten sind fehlerfrei. | FA8.1 |
 | AT9.1     | Die Fluggesellschaft verfügt über 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets. | FA9.1 |
-| AT9.1.1   | Die 5 Dash-8-400er haben ein Fassungsvermögen von maximal 78 Passagieren. Die 3 Dash-8-200er fassen maximal 36 Passagiere. | FA9.1.1 |
+| AT9.1.1   | Die 5 Dash-8-400er haben ein Fassungsvermögen von maximal 76 Passagieren. Die 3 Dash-8-200er fassen maximal 36 Passagiere. | FA9.1.1 |
 | AT9.1.2   | Die zwei Boing737-400er Jets fassen ein Maximum von 186 Passagieren. | FA9.1.2 |
 | AT10.1    | In allen Flugzeugen gibt es ausschließlich die Economy Klasse. | FA10.2 |
 | AT10.2    | Die Sitzplätze im Inneren der Boing737 sind in zwei Dreierreihen an den Seiten gegliedert. Die Dashs hingegen bestehen nur aus Zweierreihen an den Seiten. | FA10.3 |
