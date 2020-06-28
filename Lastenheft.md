@@ -26,6 +26,7 @@ Lastenheft
 | 1.4     | 26.05.2020 | Julia Merettig                    | Entscheidungen von Discordgespräch übernommen |
 | 1.5     | 22.06.2020 | Hannes Braun                      | Kleine Änderungen zur Anpassung an den aktuellen Stand |
 | 1.6     | 26.06.2020 | Julia Merettig                    | Kleine Änderung |
+| 1.6     | 28.06.2020 | Jan Stürzel                       | Kleine Änderung |
 
 ### 1. Einführung
 
@@ -145,15 +146,15 @@ entwickelt, von der die Navigation zu den einzelnen Teilbereichen führt.
 |           | *Online Gepäckverfolgung*                                                                                                                                                                           |
 | FA6.4.7   | Der Kunde kann nach Antritt des Fluges sein Gepäck online über das Kundenportal verfolgen. Es wird angezeigt, ob das Gepäck noch unterwegs ist, oder an welchem Flughafen es sich befindet.          |
 |           | *System*                                                                                                                                                                                            |
-| FA7       | Jeden Morgen um 04:00 Uhr ist eine volle Tagesstatistik des Vortags (Auslastung, Verfügbarkeit, Rentabilität) und der volle Plan (Ansicht des Flugleiters) des Tages zu erstellen.           |
+| FA7       | Jeden Morgen um 00:00 Uhr ist eine volle Tagesstatistik des Vortags (Auslastung, Verfügbarkeit, Rentabilität) und der volle Plan (Ansicht des Flugleiters) des Tages zu erstellen.           |
 |           | *Demomodus*                                                                                                                                                                                        |
 | FA8       | Der Demomodus soll den Einsatz der Anwendung testen um die Funktionalität zu prüfen. Im Demomodus wird der Ablauf in einem Zeitraffer ähnlichen Zustand abgespielt.  |
 | FA8.1     | Die Flüge sind "unrealistisch" kurz, um einen schnelleren Ablauf zu gewährleisten.                                                                                                                                             |
 | FA8.2     | Urlaub von Mitarbeitern wird generiert, um hier beispielhafte Abläufe zu simulieren. |
 |         | *Eckdaten Flugzeuge*                                                                                                                                       |
 | FA9.1   | Die Fluggesellschaft verfügt über 8 Propeller-Flugzeuge des Typs Dash-8 (5x -400 und 3x -200) und 2 B737-400 Jets                                          |
-| FA9.1.1 | Die 5 Dash-8-400er haben ein Fassungsvermögen von maximal 68 Passagieren. Die 3 Dash-8-200er fassen maximal 38 Passagiere                                  |
-| FA9.1.2 | Die zwei Boing737-400er Jets fassen ein Maximum von 188 Passagieren                                                                                        |
+| FA9.1.1 | Die 5 Dash-8-400er haben ein Fassungsvermögen von maximal 76 Passagieren. Die 3 Dash-8-200er fassen maximal 36 Passagiere                                  |
+| FA9.1.2 | Die zwei Boing737-400er Jets fassen ein Maximum von 186 Passagieren                                                                                        |
 | FA10.1   | Alle drei Arten von Flugzeugen verfügen nur über eine Klasse (Economy)                                                                                     |
 | FA10.2   | Die Sitzplätze im Inneren der Boing737 sind in zwei Dreierreihen an den Seiten gegliedert. Die Dashs hingegen bestehen nur aus Zweierreihen an den Seiten. |
 |         | *Eckdaten Personal*                                                                                                                                        |
