@@ -321,7 +321,11 @@ sind für das Projekt
 | Flug falsch zugewiesen | DB | 28.06.20 | ja |
 | Kasdadierung bei Delay setzen | FS | 28.06.20 | ja |
 | E-Mails versenden | FS | 28.06.20 | ja |
-
+| E-Mails versenden | FS | 28.06.20 | ja |
+| E-Mails versenden | FS | 28.06.20 | ja |
+| E-Mails versenden | FS | 28.06.20 | ja |
+| E-Mails versenden | FS | 28.06.20 | ja |
+| E-Mails versenden | FS | 28.06.20 | ja |
 ## Abgeschlossene Aufgaben diese Woche:
 
 | Nummer | Aufgabe | Bearbeiter | Datum/Status | Bemerkung |
