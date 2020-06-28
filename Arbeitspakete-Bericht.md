@@ -308,6 +308,19 @@ sind für das Projekt
 | Flüge werden nicht sortiert angezeigt | FS | 28.06.20 | ja |
 | Suche löschen nach Buchung | NS | 14.06.20 | ja |
 | Falsche Sitzplätze werden angezeigt | NS | 28.06.20 | ja |
+| Buchung nur 45 Minuten vor Start möglich | HB | 28.06.20 | ja |
+| Flugzeuge auf defekt setzen | HB | 28.06.20 | ja |
+| Bereitschaftsdienst für Piloten und Kabinencrew einbauen | DB | 28.06.20 | ja |
+| Urlaubsplanung Anpassen | JS | 28.06.20 | ja |
+| Check-In | NS | 28.06.20 | ja |
+| Gebuchte Flüge: Preis der Buchung anzeigen | NS | 28.06.20 | ja |
+| Gepäckstatus in gebuchten Flügen anzeigen | NS | 28.06.20 | ja |
+| Gepäckverfolgung geht nicht | HB | 28.06.20 | ja |
+| Falsche Sitzplätze werden angezeigt | NS | 28.06.20 | ja |
+| Zeiterfassung geht bei einer Stunde los | DB | 28.06.20 | ja |
+| Flug falsch zugewiesen | DB | 28.06.20 | ja |
+| Kasdadierung bei Delay setzen | FS | 28.06.20 | ja |
+| E-Mails versenden | FS | 28.06.20 | ja |
 
 ## Abgeschlossene Aufgaben diese Woche:
 
